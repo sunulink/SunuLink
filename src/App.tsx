@@ -13,6 +13,9 @@ import { ScrollToTop } from "@/components/ScrollToTop";
 // Balises SEO par page (titre, description, canonical, Open Graph)
 import Seo from "@/components/Seo";
 
+// Bannière de consentement (mesure d'audience)
+import CookieConsent from "@/components/CookieConsent";
+
 // =========================================================
 // IMPORTS DES PAGES STANDARDS
 // =========================================================
@@ -93,6 +96,7 @@ const App = () => {
         <BrowserRouter>
           <ScrollToTop />
           <Seo />
+          <CookieConsent />
 
           <Routes>
             {/* =====================================================
