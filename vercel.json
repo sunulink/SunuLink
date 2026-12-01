@@ -3,10 +3,43 @@
     {
       "src": "package.json",
       "use": "@vercel/static-build",
-      "config": { "distDir": "dist" }
+      "config": {
+        "distDir": "dist"
+      }
     }
   ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/blog/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/article/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ressources/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/boost-my-pub/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ialinkbusiness/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/pack-pub-ia/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/temoignages/nouveau",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/404.html"
+    }
   ]
 }
