@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser"; // Passage à la version moderne et stable du SDK
 import { Button } from "@/components/ui/button";
@@ -209,6 +210,11 @@ const Contact = () => {
         <div className="container mx-auto px-6 text-center">
           <p className="text-gray-500 font-medium">
             &copy; {new Date().getFullYear()} <span className="text-gray-800 font-bold">SUNULINK CONSULTING</span>. Tous droits réservés.
+          </p>
+          <p className="mt-2 text-sm text-gray-500">
+            <Link to="/agence-communication-dakar" className="hover:text-sunuBlue hover:underline">
+              Agence de communication à Dakar
+            </Link>
           </p>
         </div>
       </div>
