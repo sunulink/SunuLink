@@ -10,6 +10,9 @@ import "aos/dist/aos.css";
 // Import du composant de retour en haut
 import { ScrollToTop } from "@/components/ScrollToTop";
 
+// Balises SEO par page (titre, description, canonical, Open Graph)
+import Seo from "@/components/Seo";
+
 // =========================================================
 // IMPORTS DES PAGES STANDARDS
 // =========================================================
@@ -89,6 +92,7 @@ const App = () => {
 
         <BrowserRouter>
           <ScrollToTop />
+          <Seo />
 
           <Routes>
             {/* =====================================================

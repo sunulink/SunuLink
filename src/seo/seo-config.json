@@ -1,0 +1,204 @@
+{
+  "site": {
+    "name": "SunuLink Consulting",
+    "url": "https://sunulink.sn",
+    "locale": "fr_SN",
+    "image": "/og-image.jpg",
+    "defaultTitle": "SunuLink Consulting · Agence de communication 360° à Dakar",
+    "defaultDescription": "Stratégie, branding, digital, événementiel et IA : SunuLink Consulting accompagne entreprises et institutions au Sénégal pour gagner en visibilité et en clients."
+  },
+  "routes": {
+    "/": {
+      "title": "SunuLink Consulting · Agence de communication 360° à Dakar",
+      "description": "Stratégie, branding, digital, événementiel et IA : SunuLink Consulting accompagne entreprises et institutions au Sénégal pour gagner en visibilité et en clients.",
+      "priority": "1.0"
+    },
+    "/about": {
+      "title": "À propos · Cabinet de conseil et agence 360° à Dakar | SunuLink",
+      "description": "SunuLink Consulting, cabinet de conseil stratégique et agence de communication 360° basé à Dakar, accompagne entreprises, institutions et organisations au Sénégal.",
+      "priority": "0.8"
+    },
+    "/services": {
+      "title": "Nos services · Stratégie, branding, digital, événementiel | SunuLink",
+      "description": "Conseil stratégique, identité visuelle, réseaux sociaux, sites web, SEO, événementiel et production audiovisuelle : des solutions sur mesure à Dakar.",
+      "priority": "0.9"
+    },
+    "/services/audiovisuel": {
+      "title": "Production audiovisuelle et vidéo à Dakar · SunuLink Prod",
+      "description": "Films institutionnels, spots publicitaires, motion design et contenus vidéo pour les réseaux sociaux : SunuLink Prod donne vie à vos messages.",
+      "priority": "0.8"
+    },
+    "/services/evenementiel": {
+      "title": "Agence événementielle à Dakar · SunuLink Events",
+      "description": "Conception et organisation d'événements, activations de marque et expériences sur mesure au Sénégal avec SunuLink Events.",
+      "priority": "0.8"
+    },
+    "/realisations": {
+      "title": "Réalisations · Branding, print, web et vidéo | SunuLink Consulting",
+      "description": "Découvrez les identités visuelles, supports print, packagings, shootings, vidéos et projets digitaux réalisés par SunuLink Consulting pour ses clients.",
+      "priority": "0.8"
+    },
+    "/realisations/logo-identite": {
+      "title": "Création de logo et identité visuelle à Dakar | SunuLink",
+      "description": "Logos et identités visuelles conçus par SunuLink Consulting : des marques cohérentes, mémorables et adaptées à leur marché.",
+      "priority": "0.7"
+    },
+    "/realisations/branding-complet": {
+      "title": "Branding complet · Projets d'identité de marque | SunuLink",
+      "description": "Plateformes de marque, chartes graphiques et déclinaisons complètes réalisées par SunuLink Consulting pour des entreprises au Sénégal.",
+      "priority": "0.7"
+    },
+    "/realisations/print-affiches": {
+      "title": "Affiches et supports print · Réalisations | SunuLink",
+      "description": "Affiches, flyers, brochures et supports imprimés conçus par SunuLink Consulting pour des campagnes efficaces et cohérentes.",
+      "priority": "0.6"
+    },
+    "/realisations/design-packaging": {
+      "title": "Design packaging à Dakar · Réalisations | SunuLink",
+      "description": "Packagings conçus par SunuLink Consulting pour valoriser des produits en rayon et renforcer l'identité des marques.",
+      "priority": "0.6"
+    },
+    "/realisations/photo-shooting": {
+      "title": "Shooting photo professionnel à Dakar · Réalisations | SunuLink",
+      "description": "Shootings photo produits, corporate et lifestyle réalisés par SunuLink Consulting pour des marques au Sénégal.",
+      "priority": "0.6"
+    },
+    "/realisations/video-animation": {
+      "title": "Vidéo et motion design · Réalisations | SunuLink",
+      "description": "Vidéos promotionnelles, animations et motion design produits par SunuLink Consulting pour ses clients.",
+      "priority": "0.6"
+    },
+    "/realisations/web-digital": {
+      "title": "Sites web et projets digitaux · Réalisations | SunuLink",
+      "description": "Sites internet, interfaces et dispositifs digitaux conçus par SunuLink Consulting pour des entreprises au Sénégal.",
+      "priority": "0.6"
+    },
+    "/boost-my-pub": {
+      "title": "Boost My Pub · Packs de publicité digitale au Sénégal",
+      "description": "Teranga, Xeewal, Buur : des packs de communication digitale clés en main pour développer votre visibilité et votre audience sur les réseaux sociaux.",
+      "priority": "0.8"
+    },
+    "/boost-my-pub/teranga": {
+      "title": "Pack Teranga · Boost My Pub | SunuLink Consulting",
+      "description": "Pack Teranga : lancer sa communication proprement et efficacement, avec une présence digitale professionnelle, claire, régulière et cohérente.",
+      "priority": "0.6"
+    },
+    "/boost-my-pub/xeewal": {
+      "title": "Pack Xeewal · Boost My Pub | SunuLink Consulting",
+      "description": "Pack Xeewal : accélérer sa croissance et renforcer son image en développant sa visibilité et une audience engagée.",
+      "priority": "0.6"
+    },
+    "/boost-my-pub/buur": {
+      "title": "Pack Buur · Boost My Pub | SunuLink Consulting",
+      "description": "Pack Buur : dominer son marché et devenir une référence en externalisant sa direction marketing pour construire une marque forte.",
+      "priority": "0.6"
+    },
+    "/ialinkbusiness": {
+      "title": "Link IA Business · Solutions d'intelligence artificielle à Dakar",
+      "description": "Automatisation marketing, commerciale, administrative et RH, formation et conseil : intégrez l'intelligence artificielle dans votre entreprise avec SunuLink.",
+      "priority": "0.8"
+    },
+    "/ialinkbusiness/automatisation-marketing": {
+      "title": "Automatisation marketing par l'IA · Link IA Business | SunuLink",
+      "description": "CRM intelligent, campagnes automatisées, segmentation et reporting prédictif : automatisez votre marketing avec l'intelligence artificielle.",
+      "priority": "0.6"
+    },
+    "/ialinkbusiness/automatisation-commerciale": {
+      "title": "Automatisation commerciale par l'IA · Link IA Business | SunuLink",
+      "description": "Prospection intelligente, suivi des ventes, prévisions et relances automatisées : boostez votre performance commerciale avec l'IA.",
+      "priority": "0.6"
+    },
+    "/ialinkbusiness/automatisation-administrative": {
+      "title": "Automatisation administrative par l'IA · Link IA Business | SunuLink",
+      "description": "Réduisez les tâches répétitives, limitez les erreurs et libérez du temps pour vos équipes grâce à l'automatisation administrative.",
+      "priority": "0.6"
+    },
+    "/ialinkbusiness/automatisation-rh": {
+      "title": "Automatisation RH par l'IA · Link IA Business | SunuLink",
+      "description": "Optimisez la gestion de votre capital humain : l'IA libère vos équipes RH des tâches répétitives pour qu'elles se concentrent sur les talents et la stratégie.",
+      "priority": "0.6"
+    },
+    "/ialinkbusiness/formation-conseil-ia-360": {
+      "title": "Formation et conseil en IA · Link IA Business | SunuLink",
+      "description": "Formation et conseil IA 360° : SunuLink accompagne votre transformation par l'intelligence artificielle de A à Z, au Sénégal et en Afrique.",
+      "priority": "0.6"
+    },
+    "/pack-pub-ia": {
+      "title": "Packs Pub IA · Link IA Start, Growth, Transformation | SunuLink",
+      "description": "Trois packs pour intégrer l'IA à votre communication et à votre activité : Link IA Start, Link IA Growth et Link IA Transformation.",
+      "priority": "0.7"
+    },
+    "/pack-pub-ia/link-ia-start": {
+      "title": "Pack Link IA Start · SunuLink Consulting",
+      "description": "Link IA Start : structurer son entreprise et automatiser l'essentiel grâce à l'intelligence artificielle, avec SunuLink Consulting.",
+      "priority": "0.5"
+    },
+    "/pack-pub-ia/link-ia-growth": {
+      "title": "Pack Link IA Growth · SunuLink Consulting",
+      "description": "Link IA Growth : automatiser ses processus pour accélérer sa croissance grâce à l'intelligence artificielle, avec SunuLink Consulting.",
+      "priority": "0.5"
+    },
+    "/pack-pub-ia/link-ia-transformation": {
+      "title": "Pack Link IA Transformation · SunuLink Consulting",
+      "description": "Link IA Transformation : transformer votre entreprise grâce à l'IA, avec un accompagnement complet de SunuLink Consulting.",
+      "priority": "0.5"
+    },
+    "/blog": {
+      "title": "SunuLink Insights · E-books et conseils marketing, communication, IA",
+      "description": "La bibliothèque stratégique SunuLink : e-books, analyses et conseils en marketing, communication, branding, digital, SEO et intelligence artificielle.",
+      "priority": "0.8"
+    },
+    "/ressources": {
+      "title": "Ressources · E-books gratuits SunuLink Insights",
+      "description": "Téléchargez les e-books SunuLink Insights pour mieux comprendre le marketing, la communication, le branding, le digital et l'IA.",
+      "priority": "0.7"
+    },
+    "/faq": {
+      "title": "FAQ · Questions fréquentes | SunuLink Consulting",
+      "description": "Services, déroulement d'une collaboration, travail à distance, tarifs : toutes les réponses à vos questions sur SunuLink Consulting.",
+      "priority": "0.6"
+    },
+    "/contact": {
+      "title": "Contact · SunuLink Consulting, Dakar, Sénégal",
+      "description": "Une question ou un projet ? Écrivez-nous, appelez-nous ou contactez-nous sur WhatsApp. SunuLink Consulting vous répond rapidement.",
+      "priority": "0.7"
+    },
+    "/devis": {
+      "title": "Demander un devis gratuit · SunuLink Consulting",
+      "description": "Décrivez votre projet et recevez une proposition personnalisée de SunuLink Consulting : stratégie, branding, digital, événementiel ou IA.",
+      "priority": "0.7"
+    },
+    "/temoignages/nouveau": {
+      "title": "Laisser un témoignage · SunuLink Consulting",
+      "description": "Partagez votre expérience avec SunuLink Consulting.",
+      "noindex": true
+    }
+  },
+  "ebooks": {
+    "pathPrefix": "/ressources/",
+    "titleSuffix": " · E-book gratuit | SunuLink Insights",
+    "descriptionTemplate": "E-book SunuLink Insights « {title} » : un guide pratique et stratégique à télécharger gratuitement.",
+    "items": {
+      "conseils-astuces-marketing": "Conseils & Astuces Marketing",
+      "tendances-actualites": "Tendances & Actualités",
+      "strategies-communication": "Stratégies de Communication",
+      "entrepreneuriat-business": "Entrepreneuriat & Business",
+      "branding-identite-visuelle": "Branding & Identité Visuelle",
+      "communication-africaine": "Communication Africaine",
+      "communication-360-strategie-globale": "Communication 360° & Stratégie globale",
+      "communication-corporate-institutionnelle": "Communication Corporate & Institutionnelle",
+      "marketing-digital-seo": "Marketing Digital & SEO",
+      "reseaux-sociaux": "Réseaux Sociaux",
+      "creation-contenu-storytelling": "Création de contenu & Storytelling",
+      "design-graphique-creation-visuelle": "Design Graphique & Création Visuelle",
+      "innovation-ia": "Innovation & IA",
+      "publicite-media-buying": "Publicité & Média Buying",
+      "audiovisuel-motion-design": "Audiovisuel & Motion Design",
+      "evenementiel-activation-marque": "Événementiel & Activation de Marque",
+      "success-stories": "Success Stories",
+      "interviews-portraits": "Interviews & Portraits",
+      "tutoriels-guides": "Tutoriels & Guides",
+      "communication-crise-reputation": "Communication de Crise & Réputation"
+    }
+  }
+}
