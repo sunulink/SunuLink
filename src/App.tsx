@@ -24,6 +24,7 @@ import Home from "./pages/Home";
 import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
 import AgenceCommunicationDakarPage from "./pages/AgenceCommunicationDakarPage";
+import LocalLandingPage from "./pages/landing/LocalLandingPage";
 import ArticlePage from "./pages/ArticlePage";
 import BoostMyPubPage from "./pages/BoostMyPubPage";
 import BoostMyPubDetailPage from "./pages/BoostMyPubDetailPage";
@@ -111,6 +112,10 @@ const App = () => {
             <Route path="/services" element={<ServicesPage />} />
 
             <Route path="/agence-communication-dakar" element={<AgenceCommunicationDakarPage />} />
+            <Route path="/creation-logo-dakar" element={<LocalLandingPage />} />
+            <Route path="/creation-site-web-dakar" element={<LocalLandingPage />} />
+            <Route path="/community-management-dakar" element={<LocalLandingPage />} />
+            <Route path="/marketing-digital-senegal" element={<LocalLandingPage />} />
 
             <Route path="/contact" element={<ContactPage />} />
 

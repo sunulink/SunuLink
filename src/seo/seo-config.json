@@ -28,6 +28,26 @@
       "description": "Agence de communication 360° à Dakar : stratégie, branding, digital, web, événementiel, audiovisuel et IA. SunuLink Consulting accompagne entreprises et institutions au Sénégal.",
       "priority": "0.9"
     },
+    "/creation-logo-dakar": {
+      "title": "Création de logo et identité visuelle à Dakar · SunuLink Consulting",
+      "description": "Création de logo, charte graphique et identité visuelle à Dakar. SunuLink Consulting conçoit des marques cohérentes et durables, en 7 à 15 jours ouvrés.",
+      "priority": "0.8"
+    },
+    "/creation-site-web-dakar": {
+      "title": "Création de site web à Dakar · SunuLink Consulting",
+      "description": "Création de sites vitrines rapides, adaptés au mobile et optimisés pour Google à Dakar. SunuLink Consulting livre votre site en 2 à 4 semaines.",
+      "priority": "0.8"
+    },
+    "/community-management-dakar": {
+      "title": "Community management et réseaux sociaux à Dakar · SunuLink Consulting",
+      "description": "Gestion de vos réseaux sociaux à Dakar : stratégie, création de contenus, animation et publicité sur Facebook, Instagram et LinkedIn.",
+      "priority": "0.8"
+    },
+    "/marketing-digital-senegal": {
+      "title": "Agence de marketing digital au Sénégal · SunuLink Consulting",
+      "description": "Stratégie digitale, publicité en ligne, référencement et automatisation par l'IA. SunuLink Consulting développe la visibilité des entreprises au Sénégal.",
+      "priority": "0.8"
+    },
     "/services/audiovisuel": {
       "title": "Production audiovisuelle et vidéo à Dakar · SunuLink Prod",
       "description": "Films institutionnels, spots publicitaires, motion design et contenus vidéo pour les réseaux sociaux : SunuLink Prod donne vie à vos messages.",

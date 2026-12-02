@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
+import { localLinks } from "./landing/localPages";
 import {
   ArrowRight,
   Briefcase,
@@ -349,7 +350,7 @@ const AgenceCommunicationDakarPage = () => {
         </section>
 
         {/* CTA */}
-        <section className="px-5 pb-16 sm:px-6">
+        <section className="px-5 pb-10 sm:px-6">
           <div className="mx-auto max-w-7xl rounded-3xl bg-gradient-to-br from-[#1178B7] to-[#1178B7] px-6 py-10 text-center text-white shadow-xl sm:px-12">
             <h2 className="mb-4 text-3xl font-black md:text-4xl">
               Vous avez un projet de communication à Dakar ?
@@ -373,6 +374,26 @@ const AgenceCommunicationDakarPage = () => {
               >
                 Écrire sur WhatsApp
               </a>
+            </div>
+          </div>
+        </section>
+
+        {/* AUTRES EXPERTISES (maillage interne) */}
+        <section className="px-5 pb-16 sm:px-6">
+          <div className="mx-auto max-w-7xl">
+            <p className="mb-3 text-sm font-extrabold uppercase tracking-[0.2em] text-[#F59C27]">Nos expertises à Dakar</p>
+            <div className="flex flex-wrap gap-3">
+              {localLinks
+                .filter((l) => l.to !== "/agence-communication-dakar")
+                .map((l) => (
+                  <Link
+                    key={l.to}
+                    to={l.to}
+                    className="rounded-full border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 transition-colors hover:border-[#1178B7] hover:text-[#1178B7]"
+                  >
+                    {l.label}
+                  </Link>
+                ))}
             </div>
           </div>
         </section>
