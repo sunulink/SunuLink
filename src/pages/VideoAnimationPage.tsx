@@ -105,11 +105,11 @@ const VideoAnimationPage = () => {
             </p>
             <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
               <a
-                href="#video-principale"
+                href="#videos"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-sunuOrange px-6 py-3 text-sm font-extrabold text-white shadow-lg shadow-sunuOrange/20 transition-colors hover:bg-white hover:text-sunuBlue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunuOrange focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0a] sm:min-h-14 sm:px-8 sm:text-base"
               >
                 <Play className="h-4 w-4 fill-current" aria-hidden="true" />
-                Voir la réalisation
+                Voir nos vidéos
               </a>
               <a
                 href={`${YOUTUBE_CHANNEL_URL}/videos`}
@@ -125,49 +125,13 @@ const VideoAnimationPage = () => {
           </div>
         </section>
 
-        {/* VIDÉO PRINCIPALE — conteneur plus compact, encadré et responsive */}
-        <section id="video-principale" className="scroll-mt-24 px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto w-full max-w-[1040px] overflow-hidden rounded-2xl border border-sunuOrange/35 bg-black shadow-[0_24px_70px_rgba(0,0,0,0.45)] sm:rounded-3xl">
-            <div className="h-[260px] w-full bg-black sm:h-[360px] lg:h-[460px]">
-              <video
-                className="h-full w-full object-contain"
-                controls
-                playsInline
-                preload="metadata"
-                poster="/portfolio/video-anime-nataa-thumb.jpg"
-                aria-label="Animation vidéo Nataa"
-              >
-                <source src="/portfolio/video-anime-nataa.mp4" type="video/mp4" />
-                Votre navigateur ne prend pas en charge la lecture vidéo.
-              </video>
-            </div>
-          </div>
-          <div className="mx-auto flex max-w-[1040px] flex-col gap-3 px-5 py-5 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10">
-            <div>
-              <p className="mb-1 text-xs font-bold uppercase tracking-[0.22em] text-sunuOrange">
-                Réalisation à la une
-              </p>
-              <h2 className="text-xl font-extrabold sm:text-2xl">Animation Nataa</h2>
-              <p className="mt-1 text-sm text-gray-400">Production vidéo · Nataa</p>
-            </div>
-            <a
-              href={`${YOUTUBE_CHANNEL_URL}/videos`}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex w-fit items-center gap-2 text-sm font-bold text-sunuBlue transition-colors hover:text-sunuOrange"
-            >
-              Plus de vidéos sur YouTube <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </a>
-          </div>
-        </section>
-
         {/* AUTRES VIDÉOS — chargées depuis YouTube, pas depuis le serveur du site */}
-        <section className="px-5 py-14 sm:px-8 sm:py-20 lg:px-10">
+        <section id="videos" className="scroll-mt-24 px-5 py-14 sm:px-8 sm:py-20 lg:px-10">
           <div className="mx-auto max-w-7xl">
             <div className="mb-8 flex flex-col gap-3 sm:mb-10 sm:flex-row sm:items-end sm:justify-between">
               <div>
                 <p className="mb-2 text-xs font-bold uppercase tracking-[0.22em] text-sunuBlue">
-                  Nos autres réalisations
+                  Nos réalisations
                 </p>
                 <h2 className="text-3xl font-black uppercase sm:text-4xl">
                   Vidéos <span className="text-sunuOrange">& animations</span>
