@@ -9,6 +9,8 @@ type YouTubeVideo = {
   title: string;
   client?: string;
   url: string;
+  /** Format vertical (YouTube Shorts). */
+  vertical?: boolean;
 };
 
 const YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@sunulinkconsulting";
@@ -18,8 +20,18 @@ const YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@sunulinkconsulting";
  * Le lecteur les intégrera à la demande, uniquement après le clic de l'utilisateur.
  */
 const youtubeVideos: YouTubeVideo[] = [
-  // Exemple de structure à compléter avec les liens vidéo transmis :
-  // { title: "Titre de la réalisation", client: "Client", url: "https://www.youtube.com/watch?v=VIDEO_ID" },
+  { title: "Identité visuelle et déploiement de marque", client: "Cas client · BDA Service", url: "https://www.youtube.com/shorts/Gl6bj2_UXNA", vertical: true },
+  { title: "Branding, identité visuelle & packaging", client: "Cas client · Miss Mbouraké", url: "https://www.youtube.com/shorts/cyznfeJC3rA", vertical: true },
+  { title: "Identité visuelle et univers de marque", client: "Cas client · NATAA", url: "https://www.youtube.com/shorts/z_wX4tXqE-c", vertical: true },
+  { title: "La fraîcheur qui suit ton rythme", client: "Spot publicitaire · FreshUP", url: "https://www.youtube.com/shorts/RVuSIJHn_GM", vertical: true },
+  { title: "Octobre rose", client: "Campagne de sensibilisation", url: "https://www.youtube.com/shorts/9rx2wN20fKQ", vertical: true },
+  { title: "Plus qu'un lien : un levier de Progrès, d'Impact et de Confiance", client: "Film de marque · SunuLink", url: "https://www.youtube.com/shorts/rao_B4uOEHc", vertical: true },
+  { title: "Découvrez les 6 services de SunuLink Consulting", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/rAWVxxwvgqc", vertical: true },
+  { title: "Branding & identité visuelle", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/4RIvCcVhzrE", vertical: true },
+  { title: "Digital, web & référencement", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/dkoBrLf8WJw", vertical: true },
+  { title: "Création visuelle & contenus publicitaires", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/4BWryKjCU88", vertical: true },
+  { title: "Link IA Business", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/o3OGxB09wcw", vertical: true },
+  { title: "Boost My Pub", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/kQYqjJNMG5U", vertical: true },
 ];
 
 function getYouTubeId(url: string): string | null {
@@ -122,7 +134,7 @@ const VideoAnimationPage = () => {
                 controls
                 playsInline
                 preload="metadata"
-                poster="/portfolio/video-anime-nataa-thumb.png"
+                poster="/portfolio/video-anime-nataa-thumb.jpg"
                 aria-label="Animation vidéo Nataa"
               >
                 <source src="/portfolio/video-anime-nataa.mp4" type="video/mp4" />
@@ -162,12 +174,12 @@ const VideoAnimationPage = () => {
                 </h2>
               </div>
               <p className="max-w-xl text-sm leading-relaxed text-gray-400 sm:text-base">
-                Retrouvez nos autres projets audiovisuels sur la chaîne SunuLink Consulting.
+                Cas clients, spots publicitaires et motion design. Les vidéos se chargent depuis YouTube, uniquement quand vous appuyez sur lecture.
               </p>
             </div>
 
             {youtubeVideos.length > 0 ? (
-              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4">
                 {youtubeVideos.map((video) => {
                   const youtubeId = getYouTubeId(video.url);
                   if (!youtubeId) return null;
@@ -180,11 +192,12 @@ const VideoAnimationPage = () => {
                       className="group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] text-left transition-colors hover:border-sunuOrange/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunuOrange"
                       aria-label={`Lire la vidéo ${video.title}`}
                     >
-                      <div className="relative aspect-video overflow-hidden bg-black">
+                      <div className={`relative overflow-hidden bg-black ${video.vertical ? "aspect-[9/16]" : "aspect-video"}`}>
                         <img
                           src={`https://img.youtube.com/vi/${youtubeId}/hqdefault.jpg`}
-                          alt=""
+                          alt={`Aperçu de la vidéo ${video.title}`}
                           loading="lazy"
+                          decoding="async"
                           className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03] group-hover:opacity-90"
                         />
                         <span className="absolute inset-0 flex items-center justify-center bg-black/20 transition group-hover:bg-black/5">
@@ -193,22 +206,37 @@ const VideoAnimationPage = () => {
                           </span>
                         </span>
                       </div>
-                      <div className="p-4 sm:p-5">
+                      <div className="p-3 sm:p-5">
                         {video.client && (
                           <p className="mb-2 text-[11px] font-extrabold uppercase tracking-[0.18em] text-sunuBlue">
                             {video.client}
                           </p>
                         )}
-                        <h3 className="text-lg font-extrabold leading-snug group-hover:text-sunuOrange">
+                        <h3 className="text-sm font-extrabold leading-snug group-hover:text-sunuOrange sm:text-lg">
                           {video.title}
                         </h3>
-                        <p className="mt-2 text-sm text-gray-500">Lire sur le lecteur intégré</p>
+                        <p className="mt-2 hidden text-sm text-gray-500 sm:block">Lire la vidéo</p>
                       </div>
                     </button>
                   );
                 })}
               </div>
-            ) : (
+            ) : null}
+            {youtubeVideos.length > 0 && (
+              <div className="mt-8 text-center">
+                <a
+                  href={`${YOUTUBE_CHANNEL_URL}/shorts`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border border-sunuBlue px-6 py-3 text-sm font-extrabold text-white transition-colors hover:bg-sunuBlue"
+                >
+                  <Youtube className="h-5 w-5" aria-hidden="true" />
+                  Toutes nos vidéos sur YouTube
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </a>
+              </div>
+            )}
+            {youtubeVideos.length === 0 && (
               <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-sunuBlue/10 to-sunuOrange/5 px-5 py-8 text-center sm:px-10 sm:py-12">
                 <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border border-sunuBlue/40 bg-sunuBlue/10">
                   <Youtube className="h-7 w-7 text-sunuBlue" aria-hidden="true" />
@@ -268,10 +296,12 @@ const VideoAnimationPage = () => {
             Fermer <span aria-hidden="true">×</span>
           </button>
           <div
-            className="w-full max-w-6xl overflow-hidden rounded-xl border border-white/10 bg-black shadow-2xl sm:rounded-2xl"
+            className={`w-full overflow-hidden rounded-xl border border-white/10 bg-black shadow-2xl sm:rounded-2xl ${
+              selectedVideo.vertical ? "max-w-[min(420px,calc((100vh-6rem)*9/16))]" : "max-w-6xl"
+            }`}
             onClick={(event) => event.stopPropagation()}
           >
-            <div className="aspect-video w-full">
+            <div className={`w-full ${selectedVideo.vertical ? "aspect-[9/16]" : "aspect-video"}`}>
               <iframe
                 className="h-full w-full"
                 src={`https://www.youtube-nocookie.com/embed/${getYouTubeId(selectedVideo.url)}?autoplay=1&rel=0`}
