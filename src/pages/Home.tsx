@@ -22,7 +22,6 @@ const Home = () => {
       <main>
         {/* Sections d'introduction */}
         <HeroSection />
-        <PartnersSection />
         <ServicesSection />
         <CasClientsSection />
         <ProjectsSection />
@@ -88,6 +87,7 @@ const Home = () => {
 
         {/* Sections de réassurance et partenaires */}
         <TestimonialsSection />
+        <PartnersSection />
       </main>
       <Footer />
 
