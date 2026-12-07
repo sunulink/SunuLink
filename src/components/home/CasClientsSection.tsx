@@ -39,23 +39,14 @@ const casClients = [
 const CasClientsSection = () => (
   <section className="bg-white px-4 py-12 sm:px-6 sm:py-16">
     <div className="mx-auto max-w-7xl">
-      <div className="mb-8 flex flex-col gap-4 sm:mb-10 md:flex-row md:items-end md:justify-between">
-        <div className="max-w-2xl">
-          <p className="mb-3 text-xs font-extrabold uppercase tracking-[0.2em] text-sunuOrange sm:text-sm">
-            Cas clients
-          </p>
-          <h2 className="text-2xl font-black leading-tight tracking-tight text-slate-900 sm:text-3xl md:text-4xl">
-            Des marques que nous avons <span className="text-sunuBlue">construites</span>
-          </h2>
-        </div>
-        <Link
-          to="/realisations/video-animation"
-          className="inline-flex w-fit items-center gap-2 text-sm font-bold text-sunuBlue transition-colors hover:text-sunuOrange"
-        >
-          <PlayCircle className="h-5 w-5" aria-hidden="true" />
-          Voir les cas clients en vidéo
-        </Link>
-      </div>
+      <h2
+        className="mb-10 px-2 text-center text-2xl font-black leading-tight text-[#1178B7] sm:text-3xl md:mb-16 md:text-4xl lg:text-5xl"
+        data-aos="fade-up"
+      >
+        DES MARQUES
+        <br />
+        <span className="text-[#F59C27]">QUE NOUS AVONS CONSTRUITES</span>
+      </h2>
 
       <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
         {casClients.map((c) => (
@@ -86,6 +77,16 @@ const CasClientsSection = () => (
             </div>
           </Link>
         ))}
+      </div>
+
+      <div className="mt-8 text-center">
+        <Link
+          to="/realisations/video-animation"
+          className="inline-flex items-center gap-2 text-sm font-bold text-sunuBlue transition-colors hover:text-sunuOrange"
+        >
+          <PlayCircle className="h-5 w-5" aria-hidden="true" />
+          Voir les cas clients en vidéo
+        </Link>
       </div>
     </div>
   </section>
