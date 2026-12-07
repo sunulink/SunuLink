@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card } from "@/components/ui/card";
-import { Mail, Phone, Send, Loader2 } from "lucide-react";
+import { Mail, Phone, Send, Loader2, MapPin } from "lucide-react";
 import SocialLinksBlock from "./SocialLinksBlock"; 
 
 const Contact = () => {
@@ -61,6 +61,12 @@ const Contact = () => {
       value: "+221 76 973 00 00",
       link: "tel:+221769730000",
     },
+    {
+      icon: MapPin,
+      title: "Adresse",
+      value: "Sacré-Cœur 3 VDN, Extension Résidences, Villa n° 10549, Dakar, Sénégal",
+      link: "https://www.google.com/maps/search/?api=1&query=SunuLink+Consulting+Sacr%C3%A9-C%C5%93ur+3+VDN+Dakar",
+    },
   ];
 
   return (
@@ -98,8 +104,8 @@ const Contact = () => {
                   <a
                     key={index}
                     href={info.link}
-                    target={info.title.includes("WhatsApp") ? "_blank" : undefined}
-                    rel={info.title.includes("WhatsApp") ? "noopener noreferrer" : undefined}
+                    target={info.link.startsWith("http") ? "_blank" : undefined}
+                    rel={info.link.startsWith("http") ? "noopener noreferrer" : undefined}
                     className="flex items-start space-x-4 p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 hover:border-sunuOrange group"
                   >
                     <div className="bg-gradient-to-br from-sunuBlue to-sunuCyan w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
