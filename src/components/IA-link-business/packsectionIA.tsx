@@ -47,7 +47,7 @@ export const PackSectionIA = () => {
           </h2>
 
           <p className="mb-2 mt-4 text-base font-bold text-slate-700 sm:text-lg">
-            Votre visibilité. Notre puissance.
+            L'intelligence artificielle au service de votre entreprise.
           </p>
 
           <p className="mx-auto max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base md:text-lg">

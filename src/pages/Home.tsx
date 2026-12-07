@@ -8,6 +8,7 @@ import PacksSection from "@/components/home/PacksSection"; // Boost My Pub
 import PacksSectionIA from "@/components/IA-link-business/packsectionIA"; // Link IA Business
 import TestimonialsSection from "@/components/home/TestimonialsSection";
 import PartnersSection from "@/components/home/PartnersSection";
+import CasClientsSection from "@/components/home/CasClientsSection";
 import FormulaireTemoignage from "@/components/temoignages/FormulaireTemoignage";
 import { MessageSquarePlus, Sparkles } from "lucide-react";
 import "../components/Hero_2.css";
@@ -22,6 +23,7 @@ const Home = () => {
         {/* Sections d'introduction */}
         <HeroSection />
         <ServicesSection />
+        <CasClientsSection />
         <ProjectsSection />
         
         {/* ========================================================= */}

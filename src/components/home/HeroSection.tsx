@@ -58,7 +58,7 @@ export const HeroSection = () => {
                 </h1>
 
                 <p className="mb-4 text-lg font-medium leading-relaxed text-white sm:text-xl">
-                  Plus qu'une agence, votre partenaire de croissance 360°
+                  Le lien qui transforme vos ambitions en impact.
                 </p>
 
                 <p className="max-w-xl text-base font-medium leading-relaxed text-white/95 sm:text-lg">
