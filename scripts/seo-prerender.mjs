@@ -57,7 +57,14 @@ const renderPage = (page) => {
     `<meta name="twitter:title" content="${title}" />`,
     `<meta name="twitter:description" content="${description}" />`,
   ].join("\n    ");
-  return baseHead.replace(/<\/head>/i, `    ${tags}\n  </head>`);
+  let html = baseHead.replace(/<\/head>/i, `    ${tags}\n  </head>`);
+  // Pages en anglais : langue du document et locale Open Graph.
+  if (page.lang === "en") {
+    html = html
+      .replace(/<html lang="fr">/i, '<html lang="en">')
+      .replace(/<meta property="og:locale" content="fr_SN" \/>/i, '<meta property="og:locale" content="en_US" />');
+  }
+  return html;
 };
 
 for (const page of pages) {
