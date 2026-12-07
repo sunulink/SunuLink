@@ -220,7 +220,7 @@ const AboutPage = () => {
     <div className="min-h-screen bg-white text-gray-800">
       <Header />
 
-      <main className="pb-20">
+      <main className="overflow-x-hidden pb-20">
         {/* HERO À PROPOS */}
         <section className="relative isolate h-[520px] w-full overflow-hidden bg-[#1178B7] sm:h-[580px] lg:h-[640px]">
           <img
