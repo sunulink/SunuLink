@@ -118,7 +118,7 @@ export const packsPub: Pack[] = [
   {
     slug: "teranga",
     name: "PACK TERANGA",
-    duration: "Engagement : 3 mois recommandé",
+    duration: "Engagement recommandé : 3 mois",
     price: "450 000 FCFA",
     period: "/ mois",
     tagline: "Lancer sa communication proprement et efficacement.",
@@ -129,7 +129,7 @@ export const packsPub: Pack[] = [
     badge: "Débuter",
     features: [
       "Mini stratégie digitale",
-      "Création contenus premium",
+      "Création de contenus premium",
       "Gestion Facebook & Instagram",
       "Calendrier éditorial",
       "Reporting mensuel"
@@ -138,7 +138,7 @@ export const packsPub: Pack[] = [
   {
     slug: "xeewal",
     name: "PACK XEEWAL",
-    duration: "Engagement : 6 mois recommandé",
+    duration: "Engagement recommandé : 6 mois",
     price: "750 000 FCFA",
     period: "/ mois",
     tagline: "Accélérer sa croissance et renforcer son image.",
@@ -150,7 +150,7 @@ export const packsPub: Pack[] = [
     badge: "Le plus choisi",
     features: [
       "Stratégie marketing avancée",
-      "Création contenus premium",
+      "Création de contenus premium",
       "Gestion multi-réseaux",
       "Shooting contenu",
       "Publicité digitale"
@@ -159,7 +159,7 @@ export const packsPub: Pack[] = [
   {
     slug: "buur",
     name: "PACK BUUR",
-    duration: "Engagement : 12 mois recommandé",
+    duration: "Engagement recommandé : 12 mois",
     price: "1 750 000 FCFA",
     period: "/ mois",
     tagline: "Dominer son marché et devenir une référence.",
@@ -183,21 +183,51 @@ export const packs = packsPub;
 
 export const testimonials: Testimonial[] = [
   {
-    name: "Amadou Diallo",
-    company: "CEO, TechStart Sénégal",
-    text: "SUNULINK CONSULTING a transformé notre présence digitale. Leur approche stratégique et leur créativité ont dépassé nos attentes.",
+    name: "BDA SERVICE",
+    company: "Client de SunuLink Consulting",
+    text: "Nous avons eu le plaisir de bénéficier de l’accompagnement de SunuLink Consulting dans le développement et la structuration de notre marque BDA Service. Leur approche professionnelle, leur écoute et leur compréhension de nos besoins nous ont permis de mieux valoriser notre identité et notre positionnement. Une collaboration enrichissante que nous apprécions particulièrement.",
     rating: 5
   },
   {
-    name: "Fatou Seck",
-    company: "Directrice Marketing, Fashion Group",
-    text: "Une équipe professionnelle et réactive. Nos campagnes n'ont jamais eu autant d'impact depuis que nous travaillons avec eux.",
+    name: "BABELLE ACCUEIL",
+    company: "Client de SunuLink Consulting",
+    text: "SunuLink Consulting nous a accompagnés dans la valorisation de notre marque avec une approche créative et professionnelle. Nous avons particulièrement apprécié leur capacité à comprendre notre vision, à proposer des solutions adaptées et à traduire nos ambitions en une image de marque plus cohérente et attractive.",
     rating: 5
   },
   {
-    name: "Moussa Kane",
-    company: "Fondateur, EcoSolutions",
-    text: "Le meilleur investissement pour notre marque. Ils ont su comprendre notre vision et la traduire en résultats concrets.",
+    name: "NATAA",
+    company: "Client de SunuLink Consulting",
+    text: "Collaborer avec SunuLink Consulting, c’est bénéficier d’une équipe à l’écoute, engagée et orientée vers les résultats. Leur accompagnement, leur créativité et leur volonté de comprendre les enjeux de notre activité constituent de véritables atouts. Nous apprécions cette collaboration et leur professionnalisme.",
+    rating: 5
+  },
+  {
+    name: "FRESHUP",
+    company: "Client de SunuLink Consulting",
+    text: "SunuLink Consulting a su apporter une vision professionnelle à notre projet. Leur accompagnement nous a permis de mieux valoriser notre marque et de disposer d’une communication plus cohérente avec nos ambitions. Nous avons particulièrement apprécié leur créativité, leur disponibilité et leur souci du détail.",
+    rating: 5
+  },
+  {
+    name: "FEMEZON",
+    company: "Client de SunuLink Consulting",
+    text: "Nous avons apprécié l’approche de SunuLink Consulting, qui a su comprendre l’essence de notre projet et proposer des solutions adaptées à notre identité. Leur travail témoigne d’une réelle volonté de qualité et d’une bonne compréhension des enjeux de communication et de positionnement.",
+    rating: 5
+  },
+  {
+    name: "ZAMI",
+    company: "Client de SunuLink Consulting",
+    text: "L’accompagnement de SunuLink Consulting a contribué à donner une meilleure expression visuelle à notre projet. Nous avons particulièrement apprécié leur sens de la créativité, leur professionnalisme et leur capacité à transformer une idée en une proposition concrète et structurée.",
+    rating: 5
+  },
+  {
+    name: "SOUFFLE DE VIE",
+    company: "Client de SunuLink Consulting",
+    text: "SunuLink Consulting a démontré une véritable capacité à comprendre notre vision et à la traduire en une communication adaptée à notre projet. Leur engagement, leur écoute et leur attention aux détails ont été des éléments particulièrement appréciables dans cette collaboration.",
+    rating: 5
+  },
+  {
+    name: "FADDECO",
+    company: "Client de SunuLink Consulting",
+    text: "Nous retenons de notre collaboration avec SunuLink Consulting une approche sérieuse, créative et orientée vers la satisfaction du client. Leur capacité à proposer des solutions adaptées et à accorder de l’importance à chaque détail constitue une réelle valeur ajoutée.",
     rating: 5
   }
 ];
@@ -250,7 +280,7 @@ export const packsIA: Pack[] = [
   {
     slug: "link-ia-start",
     name: "LINK IA START",
-    duration: "Engagement : 3 mois recommandé",
+    duration: "Engagement recommandé : 3 mois",
     price: "500 000 FCFA",
     period: "/ mois",
     tagline: "Structurer son entreprise et automatiser l’essentiel.",
@@ -263,7 +293,7 @@ export const packsIA: Pack[] = [
     features: [
       "Audit IA",
       "CRM simple",
-      "Automatisation tâches",
+      "Automatisation des tâches",
       "Assistant IA",
       "Formation équipe"
     ]
@@ -271,7 +301,7 @@ export const packsIA: Pack[] = [
   {
     slug: "link-ia-growth",
     name: "LINK IA GROWTH",
-    duration: "Engagement : 6 mois recommandé",
+    duration: "Engagement recommandé : 6 mois",
     price: "900 000 FCFA",
     period: "/ mois",
     tagline: "Automatiser ses processus pour accélérer.",
@@ -285,8 +315,8 @@ export const packsIA: Pack[] = [
       "CRM avancé",
       "Marketing automation",
       "Chatbot intelligent",
-      "Analyse données",
-      "Process automatisés"
+      "Analyse de données",
+      "Processus automatisés"
     ]
   },
   {

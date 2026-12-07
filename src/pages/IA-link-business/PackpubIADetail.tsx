@@ -18,7 +18,7 @@ const packsIA = [
   {
     slug: "link-ia-start",
     name: "LINK IA START",
-    duration: "Engagement : 3 mois recommandé",
+    duration: "Engagement recommandé : 3 mois",
     price: "500 000 FCFA",
     period: "/ mois",
     tagline: "Structurer son entreprise et automatiser l’essentiel.",
@@ -52,7 +52,7 @@ const packsIA = [
   {
     slug: "link-ia-growth",
     name: "LINK IA GROWTH",
-    duration: "Engagement : 6 mois recommandé",
+    duration: "Engagement recommandé : 6 mois",
     price: "900 000 FCFA",
     period: "/ mois",
     tagline: "Automatiser ses processus pour accélérer.",
@@ -64,8 +64,8 @@ const packsIA = [
       "CRM avancé",
       "Marketing automation",
       "Chatbot intelligent",
-      "Analyse données",
-      "Process automatisés",
+      "Analyse de données",
+      "Processus automatisés",
     ],
     detailedFeatures: [
       "CRM avancé",
@@ -106,7 +106,7 @@ const packsIA = [
       "Feuille de route IA",
       "Automatisation avancée",
       "Optimisation processus",
-      "Analyse données",
+      "Analyse de données",
       "Formation équipes",
       "Accompagnement direction",
     ],

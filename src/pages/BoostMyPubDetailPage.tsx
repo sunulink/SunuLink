@@ -19,7 +19,7 @@ const packsData = [
   {
     slug: "teranga",
     name: "PACK TERANGA",
-    duration: "Engagement : 3 mois recommandé",
+    duration: "Engagement recommandé : 3 mois",
     price: "450 000 FCFA / mois",
     tagline: "Lancer sa communication proprement et efficacement.",
     description:
@@ -47,7 +47,7 @@ const packsData = [
   {
     slug: "xeewal",
     name: "PACK XEEWAL",
-    duration: "Engagement : 6 mois recommandé",
+    duration: "Engagement recommandé : 6 mois",
     price: "750 000 FCFA / mois",
     tagline: "Accélérer sa croissance et renforcer son image.",
     description:
@@ -73,7 +73,7 @@ const packsData = [
   {
     slug: "buur",
     name: "PACK BUUR",
-    duration: "Engagement : 12 mois recommandé",
+    duration: "Engagement recommandé : 12 mois",
     price: "1 750 000 FCFA / mois",
     tagline: "Dominer son marché et devenir une référence.",
     description:

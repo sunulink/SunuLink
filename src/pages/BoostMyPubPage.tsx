@@ -24,7 +24,7 @@ const BoostMyPubPage = () => {
     {
       slug: "teranga",
       name: "PACK TERANGA",
-      duration: "Engagement : 3 mois recommandé",
+      duration: "Engagement recommandé : 3 mois",
       price: "450 000 FCFA",
       period: "/ mois",
       tagline: "Lancer sa communication proprement et efficacement.",
@@ -35,7 +35,7 @@ const BoostMyPubPage = () => {
       recommended: false,
       features: [
         "Mini stratégie digitale",
-        "Création contenus premium",
+        "Création de contenus premium",
         "Gestion Facebook & Instagram",
         "Calendrier éditorial",
         "Reporting mensuel",
@@ -44,7 +44,7 @@ const BoostMyPubPage = () => {
     {
       slug: "xeewal",
       name: "PACK XEEWAL",
-      duration: "Engagement : 6 mois recommandé",
+      duration: "Engagement recommandé : 6 mois",
       price: "750 000 FCFA",
       period: "/ mois",
       tagline: "Accélérer sa croissance et renforcer son image.",
@@ -55,7 +55,7 @@ const BoostMyPubPage = () => {
       badge: "Le plus choisi",
       features: [
         "Stratégie marketing avancée",
-        "Création contenus premium",
+        "Création de contenus premium",
         "Gestion multi-réseaux",
         "Shooting contenu",
         "Publicité digitale",
@@ -64,7 +64,7 @@ const BoostMyPubPage = () => {
     {
       slug: "buur",
       name: "PACK BUUR",
-      duration: "Engagement : 12 mois recommandé",
+      duration: "Engagement recommandé : 12 mois",
       price: "1 750 000 FCFA",
       period: "/ mois",
       tagline: "Dominer son marché et devenir une référence.",

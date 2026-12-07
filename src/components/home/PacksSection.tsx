@@ -47,7 +47,7 @@ export const PacksSection = () => {
           </h2>
 
           <p className="mb-2 mt-4 text-base font-bold text-slate-700 sm:text-lg">
-            Votre visibilité. Notre puissance.
+            Votre marque mérite de rayonner.
           </p>
 
           <p className="mx-auto max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base md:text-lg">

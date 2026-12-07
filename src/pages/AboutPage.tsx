@@ -20,6 +20,7 @@ import {
   Flag,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+import DirectionSection from "@/components/about/DirectionSection";
 
 const AboutPage = () => {
   const [isFounderExpanded, setIsFounderExpanded] = useState(false);
@@ -274,13 +275,16 @@ const AboutPage = () => {
           </div>
         </section>
 
+        {/* DIRECTION GÉNÉRALE */}
+        <DirectionSection />
+
         {/* MOTS DU FONDATEUR */}
         <section className="border-y border-slate-200 bg-gradient-to-b from-slate-50 via-white to-slate-50 px-3 py-12 sm:px-5 md:px-6 md:py-20">
           <div className="mx-auto w-full max-w-[1440px]">
             <div className="mb-5 flex justify-center">
               <span className="inline-flex items-center gap-2 rounded-full border border-sunuBlue/20 bg-sunuBlue/10 px-4 py-2 text-xs font-bold uppercase tracking-wider text-sunuBlue">
                 <Quote className="h-4 w-4 text-sunuOrange" />
-                Vision & Inception
+                Vision & Genèse
               </span>
             </div>
 
