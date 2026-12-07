@@ -197,6 +197,56 @@
       "title": "Laisser un témoignage · SunuLink Consulting",
       "description": "Partagez votre expérience avec SunuLink Consulting.",
       "noindex": true
+    },
+    "/agence-communication-afrique": {
+      "title": "Agence de communication 360° en Afrique et à l'international · SunuLink Consulting",
+      "description": "Agence de communication 360° basée à Dakar : stratégie, communication corporate, digital, production et événementiel pour les entreprises en Afrique et à l'international.",
+      "priority": "0.7"
+    },
+    "/cabinet-conseil-strategique-afrique": {
+      "title": "Cabinet de conseil stratégique en Afrique · SunuLink Consulting",
+      "description": "Conseil en stratégie d'entreprise, développement commercial et accompagnement des dirigeants en Afrique. Un cabinet basé à Dakar, du diagnostic au plan d'action.",
+      "priority": "0.7"
+    },
+    "/intelligence-artificielle-entreprises": {
+      "title": "Solutions d'intelligence artificielle pour entreprises · SunuLink Consulting",
+      "description": "Audit IA, automatisation des processus, assistants et transformation digitale pour les PME et institutions, avec Link IA Business.",
+      "priority": "0.7"
+    },
+    "/referencement-seo-international": {
+      "title": "Référencement naturel SEO au Sénégal et à l'international · SunuLink Consulting",
+      "description": "Audit SEO, référencement local et international, pages optimisées et suivi Search Console pour être trouvé par vos clients sur Google.",
+      "priority": "0.7"
+    },
+    "/en/digital-marketing-agency-africa": {
+      "title": "Digital Marketing Agency in Africa · SunuLink Consulting",
+      "description": "Integrated marketing communications agency in Dakar, Senegal: website design, SEO, social media management and online advertising for companies in Africa and beyond.",
+      "priority": "0.7",
+      "lang": "en"
+    },
+    "/en/branding-agency-africa": {
+      "title": "Branding Agency in Africa · Logo & Brand Identity Design · SunuLink Consulting",
+      "description": "Brand strategy, logo design, brand identity and corporate branding for companies in Senegal, West Africa and internationally.",
+      "priority": "0.7",
+      "lang": "en"
+    },
+    "/en/strategic-consulting-africa": {
+      "title": "Strategic & Business Consulting Firm in Africa · SunuLink Consulting",
+      "description": "Business strategy, business development and strategic advisory for SMEs, start-ups and institutions in Africa, from diagnosis to action plan.",
+      "priority": "0.7",
+      "lang": "en"
+    },
+    "/en/ai-consulting-africa": {
+      "title": "AI Consulting & Automation Agency in Africa · SunuLink Consulting",
+      "description": "AI audit, business process automation, AI assistants and digital transformation for companies in Africa, with Link IA Business.",
+      "priority": "0.7",
+      "lang": "en"
+    },
+    "/en/video-event-production-africa": {
+      "title": "Video Production & Event Management in Africa · SunuLink Consulting",
+      "description": "Corporate video, motion design and corporate event management in Senegal with SunuLink Prod and SunuLink Events.",
+      "priority": "0.7",
+      "lang": "en"
     }
   },
   "ebooks": {

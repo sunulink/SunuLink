@@ -116,6 +116,15 @@ const App = () => {
             <Route path="/creation-site-web-dakar" element={<LocalLandingPage />} />
             <Route path="/community-management-dakar" element={<LocalLandingPage />} />
             <Route path="/marketing-digital-senegal" element={<LocalLandingPage />} />
+            <Route path="/agence-communication-afrique" element={<LocalLandingPage />} />
+            <Route path="/cabinet-conseil-strategique-afrique" element={<LocalLandingPage />} />
+            <Route path="/intelligence-artificielle-entreprises" element={<LocalLandingPage />} />
+            <Route path="/referencement-seo-international" element={<LocalLandingPage />} />
+            <Route path="/en/digital-marketing-agency-africa" element={<LocalLandingPage />} />
+            <Route path="/en/branding-agency-africa" element={<LocalLandingPage />} />
+            <Route path="/en/strategic-consulting-africa" element={<LocalLandingPage />} />
+            <Route path="/en/ai-consulting-africa" element={<LocalLandingPage />} />
+            <Route path="/en/video-event-production-africa" element={<LocalLandingPage />} />
 
             <Route path="/contact" element={<ContactPage />} />
 

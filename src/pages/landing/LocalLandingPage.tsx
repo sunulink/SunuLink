@@ -1,14 +1,50 @@
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, CheckCircle, Mail, MapPin } from "lucide-react";
 import { localLinks, localPages } from "./localPages";
+import { expertiseLinksEn, expertiseLinksFr, expertisePages, type ExpertisePage } from "./expertisePages";
+
+const LABELS = {
+  fr: {
+    quote: "Demander un devis",
+    expert: "Parler à un expert",
+    faq: "Questions fréquentes",
+    ctaText:
+      "Parlons de vos objectifs. Nous vous proposons une approche adaptée à votre contexte, à vos délais et à votre budget.",
+    whatsapp: "Écrire sur WhatsApp",
+    others: "Nos autres expertises",
+  },
+  en: {
+    quote: "Request a quote",
+    expert: "Talk to an expert",
+    faq: "Frequently asked questions",
+    ctaText: "Tell us about your goals. We will suggest an approach that fits your context, timeline and budget.",
+    whatsapp: "Message us on WhatsApp",
+    others: "Our other services",
+  },
+};
 
 /** Modèle commun des pages d'atterrissage SEO locales. */
 const LocalLandingPage = () => {
   const { pathname } = useLocation();
-  const page = localPages.find((p) => p.slug === pathname.replace(/\/$/, ""));
+  const slug = pathname.replace(/\/$/, "");
+  const page: ExpertisePage | undefined =
+    localPages.find((p) => p.slug === slug) ?? expertisePages.find((p) => p.slug === slug);
+  const lang = page?.lang ?? "fr";
+
+  // Langue de la page pour Google et les lecteurs d'écran.
+  useEffect(() => {
+    document.documentElement.lang = lang;
+    return () => {
+      document.documentElement.lang = "fr";
+    };
+  }, [lang]);
+
   if (!page) return null;
+  const t = LABELS[lang];
+  const links = lang === "en" ? expertiseLinksEn : [...localLinks, ...expertiseLinksFr];
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -53,13 +89,13 @@ const LocalLandingPage = () => {
                   to="/devis"
                   className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#F59C27] px-7 py-3 font-bold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#1178B7]"
                 >
-                  Demander un devis <ArrowRight size={18} />
+                  {t.quote} <ArrowRight size={18} />
                 </Link>
                 <Link
                   to="/contact"
                   className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border-2 border-white/70 px-7 py-3 font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:border-[#F59C27] hover:bg-[#F59C27]"
                 >
-                  <Mail size={18} /> Parler à un expert
+                  <Mail size={18} /> {t.expert}
                 </Link>
               </div>
             </div>
@@ -144,7 +180,7 @@ const LocalLandingPage = () => {
         <section className="px-5 py-12 sm:px-6 md:py-16">
           <div className="mx-auto max-w-3xl">
             <h2 className="mb-8 text-center text-3xl font-black leading-tight text-[#1178B7] md:text-4xl">
-              Questions fréquentes
+              {t.faq}
             </h2>
             <div className="space-y-3">
               {page.faq.map((item) => (
@@ -168,16 +204,13 @@ const LocalLandingPage = () => {
         <section className="px-5 pb-10 sm:px-6">
           <div className="mx-auto max-w-7xl rounded-3xl bg-[#1178B7] px-6 py-10 text-center text-white shadow-xl sm:px-12">
             <h2 className="mb-4 text-3xl font-black md:text-4xl">{page.ctaTitle}</h2>
-            <p className="mx-auto mb-6 max-w-2xl text-white/90 md:text-lg">
-              Parlons de vos objectifs. Nous vous proposons une approche adaptée à votre contexte, à vos délais et à
-              votre budget.
-            </p>
+            <p className="mx-auto mb-6 max-w-2xl text-white/90 md:text-lg">{t.ctaText}</p>
             <div className="flex flex-col justify-center gap-3 sm:flex-row">
               <Link
                 to="/devis"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#F59C27] px-8 py-3 font-extrabold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#1178B7]"
               >
-                Demander un devis <ArrowRight size={18} />
+                {t.quote} <ArrowRight size={18} />
               </Link>
               <a
                 href="https://wa.me/221710085915"
@@ -185,7 +218,7 @@ const LocalLandingPage = () => {
                 rel="noopener noreferrer"
                 className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border-2 border-white px-8 py-3 font-extrabold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#1178B7]"
               >
-                Écrire sur WhatsApp
+                {t.whatsapp}
               </a>
             </div>
           </div>
@@ -194,9 +227,9 @@ const LocalLandingPage = () => {
         {/* AUTRES EXPERTISES (maillage interne) */}
         <section className="px-5 pb-16 sm:px-6">
           <div className="mx-auto max-w-7xl">
-            <p className="mb-3 text-sm font-extrabold uppercase tracking-[0.2em] text-[#F59C27]">Nos autres expertises</p>
+            <p className="mb-3 text-sm font-extrabold uppercase tracking-[0.2em] text-[#F59C27]">{t.others}</p>
             <div className="flex flex-wrap gap-3">
-              {localLinks
+              {links
                 .filter((l) => l.to !== page.slug)
                 .map((l) => (
                   <Link
