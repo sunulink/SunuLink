@@ -85,7 +85,7 @@ const resources = [
   {
     id: "agence-360",
     number: "02",
-    title: "Pourquoi choisir une agence 360",
+    title: "Pourquoi choisir une agence 360°",
     category: "Stratégie & communication",
     description:
       "Découvrez le principe d’une approche globale et la complémentarité des expertises en communication.",
