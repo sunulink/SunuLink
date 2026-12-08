@@ -8,22 +8,33 @@ import {
 } from "@/components/ui/carousel";
 import { heroImages } from "@/data/homeData";
 
-/** Découpe un mot en lettres animées une à une (entrée fluide, sans gêner la lecture). */
-const Letters = ({ text, start = 0, step = 55 }: { text: string; start?: number; step?: number }) => (
-  <span aria-hidden="true" className="inline-block whitespace-nowrap">
-    {text.split("").map((char, i) => (
-      <span
-        key={i}
-        className="sl-letter inline-block"
-        style={{ animationDelay: `${start + i * step}ms` }}
-      >
-        {char === " " ? "\u00A0" : char}
-      </span>
-    ))}
-  </span>
-);
-
 const fade = (delay: number) => ({ animationDelay: `${delay}ms` });
+
+/** Vitesse d'écriture du slogan (ms par caractère). */
+const TYPE_STEP = 38;
+
+/** Écrit un texte lettre par lettre, sans jamais couper un mot en fin de ligne. */
+const Typewriter = ({ text, start = 0 }: { text: string; start?: number }) => {
+  let index = 0;
+  return (
+    <span>
+      {text.split(" ").map((word, w) => {
+        const wordStart = index;
+        index += word.length + 1;
+        return (
+          <span key={w} className="inline-block whitespace-nowrap">
+            {word.split("").map((char, i) => (
+              <span key={i} className="sl-type" style={{ animationDelay: `${start + (wordStart + i) * TYPE_STEP}ms` }}>
+                {char}
+              </span>
+            ))}
+            {w < text.split(" ").length - 1 ? "\u00A0" : null}
+          </span>
+        );
+      })}
+    </span>
+  );
+};
 
 export const HeroSection = () => {
   const [showFirstBlock, setShowFirstBlock] = useState(true);
@@ -70,29 +81,21 @@ export const HeroSection = () => {
                   }`}
               >
                 <div key={`b1-${cycle}`}>
-                  <h1 aria-label="SunuLink Consulting" className="mb-5 text-white">
-                    <span className="block text-[3.25rem] font-black leading-[0.95] tracking-tight sm:text-7xl lg:text-[5.5rem]">
-                      <Letters text="SunuLink" />
+                  <h1 className="mb-5 text-[2.15rem] font-black leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.6rem]">
+                    <span className="sr-only">SunuLink Consulting : </span>
+                    <Typewriter text="Le lien qui transforme vos ambitions en" />{" "}
+                    <span className="text-[#FFB547]">
+                      <Typewriter text="impact." start={38 * TYPE_STEP} />
                     </span>
-                    <span
-                      aria-hidden="true"
-                      className="sl-track mt-2 block text-lg font-normal uppercase text-[#FFB547] sm:text-xl lg:text-2xl"
-                      style={fade(520)}
-                    >
-                      Consulting
-                    </span>
-                    <span
-                      aria-hidden="true"
-                      className="sl-line mt-4 block h-[3px] w-24 origin-left rounded-full bg-gradient-to-r from-[#F59C27] to-white/70"
-                      style={fade(900)}
-                    />
+                    <span aria-hidden="true" className="sl-caret" style={fade(46 * TYPE_STEP)} />
                   </h1>
+                  <span
+                    aria-hidden="true"
+                    className="sl-line mb-5 block h-[3px] w-24 origin-left rounded-full bg-gradient-to-r from-[#F59C27] to-white/70"
+                    style={fade(46 * TYPE_STEP + 150)}
+                  />
 
-                  <p className="sl-fade mb-3 text-lg font-semibold leading-relaxed text-white sm:text-xl" style={fade(1050)}>
-                    Le lien qui transforme vos ambitions en impact.
-                  </p>
-
-                  <p className="sl-fade max-w-xl text-base font-medium leading-relaxed text-white/90 sm:text-lg" style={fade(1250)}>
+                  <p className="sl-fade max-w-xl text-base font-medium leading-relaxed text-white/90 sm:text-lg" style={fade(46 * TYPE_STEP + 300)}>
                     Nous transformons vos idées en stratégies, vos projets en
                     résultats, et votre présence en véritable impact.
                   </p>
