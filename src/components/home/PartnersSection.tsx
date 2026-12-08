@@ -27,11 +27,11 @@ export const PartnersSection = () => {
 
           {/* Partners Logos Grid */}
           <div className="relative overflow-hidden rounded-xl md:rounded-2xl bg-white/10 backdrop-blur-sm p-4 sm:p-6 md:p-10">
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6 lg:gap-8">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3 sm:gap-4 md:gap-5">
               {collaborateurs.map((collab, index) => (
                 <div
                   key={index}
-                  className="bg-white rounded-lg md:rounded-xl p-4 sm:p-6 md:p-8 flex items-center justify-center h-24 sm:h-28 md:h-32 hover:scale-110 hover:-translate-y-2 hover:shadow-xl transition-all duration-500 shadow-md animate-fade-in"
+                  className="sl-logo-frame rounded-xl md:rounded-2xl p-[3px] hover:scale-105 hover:-translate-y-1.5 transition-transform duration-500 animate-fade-in"
                   data-aos="zoom-in"
                   data-aos-delay={index * 100}
                   style={{
@@ -40,13 +40,15 @@ export const PartnersSection = () => {
                   }}
                 >
                   {/* Pour ajouter d'autres images ou logos de partenaires, rendez-vous src/data/homeData */}
-                  <img
-                    src={collab.logo}
-                    alt={collab.name}
-                    loading="lazy"
-                    decoding="async"
-                    className="max-w-full max-h-full object-contain"
-                  />
+                  <div className="flex h-28 items-center justify-center rounded-[calc(0.75rem-3px)] bg-white p-3 shadow-md sm:h-32 md:h-36 md:rounded-[calc(1rem-3px)] md:p-4">
+                    <img
+                      src={collab.logo}
+                      alt={collab.name}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-contain [filter:contrast(1.12)_saturate(1.15)]"
+                    />
+                  </div>
                 </div>
               ))}
             </div>
