@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import AnimatedLogo from "@/components/AnimatedLogo";
+import HeaderLogo from "@/components/HeaderLogo";
 
 const navLinks = [
   { href: "/", label: "Accueil" },
@@ -25,7 +25,7 @@ const Header = () => {
           {/* Logo */}
           <div className="flex items-center space-x-3">
             <Link to="/" className="flex items-center space-x-2 hover:opacity-90 transition-opacity">
-              <AnimatedLogo className="h-12" />
+              <HeaderLogo />
               {/* <div className="hidden md:block">
                 <h1 className="text-xl font-black tracking-tight">SUNU LINK</h1>
                 <p className="text-xs opacity-90 -mt-1">Progrès • Impact • Confiance</p>

@@ -1,11 +1,6 @@
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 import LogoCarousel from "@/components/LogoCarousel";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel";
 import { heroImages } from "@/data/homeData";
 
 const fade = (delay: number) => ({ animationDelay: `${delay}ms` });
@@ -40,6 +35,8 @@ export const HeroSection = () => {
   const [showFirstBlock, setShowFirstBlock] = useState(true);
   // Incrémenté à chaque changement de bloc pour rejouer l'animation d'entrée.
   const [cycle, setCycle] = useState(0);
+  // Carte image : se retourne au toucher pour afficher le texte.
+  const [flipped, setFlipped] = useState(false);
 
   useEffect(() => {
     const interval = window.setInterval(() => {
@@ -156,42 +153,41 @@ export const HeroSection = () => {
 
           {/* CÔTÉ DROIT : CARROUSEL D'IMAGES */}
           <div className="flex min-w-0 w-full items-center justify-center md:justify-end">
-            <div className="sl-frame w-full max-w-[440px] rounded-[1.9rem] p-[4px]">
-              <Carousel
-                opts={{
-                  loop: true,
-                  align: "start",
-                }}
-                className="w-full overflow-hidden rounded-3xl ring-1 ring-white/30"
-              >
-                <CarouselContent className="ml-0">
-                  {heroImages.map((img, index) => (
-                    <CarouselItem
-                      key={index}
-                      className="min-w-0 basis-full pl-0"
-                    >
-                      {/* Ratio 4:5 sur mobile et ordinateur */}
-                      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl">
-                        <img
-                          src={img.src}
-                          alt={img.alt}
-                          loading={index === 0 ? "eager" : "lazy"}
-                          fetchPriority={index === 0 ? "high" : "auto"}
-                          draggable={false}
-                          className="absolute inset-0 block h-full w-full rounded-3xl object-cover object-center"
-                          onError={(event) => {
-                            console.error(
-                              "Impossible de charger l'image du héros :",
-                              img.src
-                            );
-                            event.currentTarget.style.visibility = "hidden";
-                          }}
-                        />
-                      </div>
-                    </CarouselItem>
-                  ))}
-                </CarouselContent>
-              </Carousel>
+            <div
+              className={`sl-frame w-full max-w-[440px] rounded-[1.9rem] p-[4px] ${flipped ? "is-active" : ""}`}
+            >
+              {heroImages.slice(0, 1).map((img) => (
+                <button
+                  key={img.src}
+                  type="button"
+                  onClick={() => setFlipped((f) => !f)}
+                  aria-pressed={flipped}
+                  aria-label={flipped ? "Revoir l'image" : "Découvrir notre approche de l'intelligence artificielle"}
+                  className="sl-flip block w-full cursor-pointer rounded-[calc(1.9rem-4px)] text-left focus:outline-none focus-visible:ring-4 focus-visible:ring-white/50"
+                >
+                  <span className={`sl-flip-inner relative block aspect-[4/5] w-full ${flipped ? "is-flipped" : ""}`}>
+                    {/* Recto : image */}
+                    <span className="sl-flip-face absolute inset-0 overflow-hidden rounded-[calc(1.9rem-4px)]">
+                      <img
+                        src={img.src}
+                        alt={img.alt}
+                        loading="eager"
+                        fetchPriority="high"
+                        draggable={false}
+                        className="block h-full w-full object-cover object-center"
+                      />
+                    </span>
+                    {/* Verso : texte */}
+                    <span className="sl-flip-face sl-flip-back absolute inset-0 flex flex-col items-center justify-center overflow-hidden rounded-[calc(1.9rem-4px)] bg-gradient-to-br from-[#0b5e93] via-[#1178B7] to-[#0a4a75] p-8 text-center text-white">
+                      <span className="mb-4 text-xs font-extrabold uppercase tracking-[0.3em] text-[#FFB547]">
+                        Intelligence artificielle
+                      </span>
+                      <span className="text-xl font-medium leading-relaxed sm:text-2xl">{img.text}</span>
+                      <span className="mt-6 h-[3px] w-16 rounded-full bg-[#F59C27]" />
+                    </span>
+                  </span>
+                </button>
+              ))}
             </div>
           </div>
         </div>
