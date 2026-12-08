@@ -68,7 +68,7 @@ const CasClientsSection = () => (
               <p className="mb-1 text-[11px] font-extrabold uppercase tracking-[0.18em] text-sunuOrange">
                 {c.secteur}
               </p>
-              <h3 className="text-xl font-black text-slate-900">{c.client}</h3>
+              <h3 className="text-xl font-black text-[#1178B7]">{c.client}</h3>
               <p className="mt-1 text-sm font-bold text-sunuBlue">{c.mission}</p>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-600">{c.detail}</p>
               <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-sunuBlue group-hover:text-sunuOrange">

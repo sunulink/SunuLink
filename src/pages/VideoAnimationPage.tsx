@@ -81,7 +81,7 @@ const VideoAnimationPage = () => {
   }, [selectedVideo]);
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-white text-gray-900">
+    <div className="min-h-screen overflow-x-hidden bg-white text-slate-700">
       <Header />
 
       <main className="bg-[#0a0a0a] pt-24 pb-16 text-white sm:pt-28">

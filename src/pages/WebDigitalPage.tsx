@@ -108,7 +108,7 @@ const WebDigitalPage = () => {
   }, [selectedMockup]);
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-white text-slate-800">
+    <div className="min-h-screen overflow-x-hidden bg-white text-slate-700">
       <Header />
 
       <main className="pt-20">
@@ -124,7 +124,7 @@ const WebDigitalPage = () => {
                 <Code2 size={16} className="text-[#F59C27]" />
                 Portfolio Web & ingénierie digitale
               </span>
-              <h1 className="text-3xl font-black leading-tight tracking-tight text-slate-900 sm:text-5xl md:text-6xl lg:text-7xl">
+              <h1 className="text-3xl font-black leading-tight tracking-tight text-[#1178B7] sm:text-5xl md:text-6xl lg:text-7xl">
                 Un projet web, <span className="text-[#1178B7]">une identité forte.</span>
               </h1>
               <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-slate-600 sm:mt-6 sm:text-lg md:text-xl">
@@ -169,7 +169,7 @@ const WebDigitalPage = () => {
                 <span className="mb-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.2em] text-[#F59C27]">
                   <Sparkles size={16} /> Étude de projet
                 </span>
-                <h2 className="text-2xl font-black leading-tight text-slate-900 sm:text-3xl md:text-4xl">
+                <h2 className="text-2xl font-black leading-tight text-[#1178B7] sm:text-3xl md:text-4xl">
                   Agence <span className="text-[#1178B7]">Babelle</span>
                 </h2>
                 <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base md:text-lg">
@@ -207,7 +207,7 @@ const WebDigitalPage = () => {
                   <span className="inline-flex rounded-full bg-[#F59C27]/10 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#C87509] sm:text-xs">
                     Site événementiel & corporate
                   </span>
-                  <h3 className="mt-5 text-2xl font-black leading-tight text-slate-900 sm:text-3xl">
+                  <h3 className="mt-5 text-2xl font-black leading-tight text-[#1178B7] sm:text-3xl">
                     Une présence digitale professionnelle
                   </h3>
                   <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base">
@@ -243,7 +243,7 @@ const WebDigitalPage = () => {
                   <div className="flex items-center justify-between gap-4 border-t border-slate-100 px-5 py-4 sm:px-6">
                     <div>
                       <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#F59C27]">{mockup.category}</p>
-                      <h3 className="mt-1 text-base font-extrabold text-slate-900 sm:text-lg">{mockup.title}</h3>
+                      <h3 className="mt-1 text-base font-extrabold text-[#1178B7] sm:text-lg">{mockup.title}</h3>
                     </div>
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#1178B7]/5 text-[#1178B7] transition group-hover:bg-[#F59C27] group-hover:text-white">
                       <ZoomIn size={18} />
@@ -262,7 +262,7 @@ const WebDigitalPage = () => {
               <span className="mb-3 inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.2em] text-[#F59C27]">
                 <Layers3 size={16} /> Déclinaisons de marque
               </span>
-              <h2 className="text-2xl font-black leading-tight text-slate-900 sm:text-3xl md:text-4xl">
+              <h2 className="text-2xl font-black leading-tight text-[#1178B7] sm:text-3xl md:text-4xl">
                 Un univers cohérent, <span className="text-[#1178B7]">sur plusieurs supports.</span>
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-slate-600 sm:text-base md:text-lg">
@@ -289,7 +289,7 @@ const WebDigitalPage = () => {
                   </div>
                   <div className="border-t border-slate-100 p-4 sm:p-5">
                     <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-[#F59C27]">{mockup.category}</p>
-                    <h3 className="mt-1 text-base font-extrabold text-slate-900">{mockup.title}</h3>
+                    <h3 className="mt-1 text-base font-extrabold text-[#1178B7]">{mockup.title}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-slate-500">{mockup.description}</p>
                   </div>
                 </button>
@@ -352,7 +352,7 @@ const WebDigitalPage = () => {
             <div className="flex flex-col gap-1 border-t border-slate-200 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
               <div>
                 <p className="text-[10px] font-extrabold uppercase tracking-[0.15em] text-[#F59C27]">{selectedMockup.category}</p>
-                <p className="font-extrabold text-slate-900">{selectedMockup.title}</p>
+                <p className="font-extrabold text-[#1178B7]">{selectedMockup.title}</p>
               </div>
               <p className="text-xs text-slate-500">Cliquer en dehors de l’image ou appuyer sur Échap pour fermer.</p>
             </div>

@@ -30,7 +30,7 @@ const ArticleCard = ({ article, isFeatured = false }: { article: any; isFeatured
           </span>
         </div>
         
-        <h3 className={`${isFeatured ? 'text-2xl md:text-3xl' : 'text-xl'} font-black text-gray-900 mb-4 leading-tight group-hover:text-sunuOrange transition-colors`}>
+        <h3 className={`${isFeatured ? 'text-2xl md:text-3xl' : 'text-xl'} font-black text-[#1178B7] mb-4 leading-tight group-hover:text-sunuOrange transition-colors`}>
           {article.title}
         </h3>
         
@@ -356,7 +356,7 @@ const BlogDetailPage = () => {
                 <Icon className="w-8 h-8 text-white" />
               </div>
               <div className="text-center md:text-left">
-                <h1 className="text-3xl md:text-4xl font-black text-gray-900 mb-2 leading-tight">
+                <h1 className="text-3xl md:text-4xl font-black text-[#1178B7] mb-2 leading-tight">
                   {category.title}
                 </h1>
                 <p className="text-gray-500 text-base md:text-lg max-w-2xl font-medium">
@@ -372,7 +372,7 @@ const BlogDetailPage = () => {
           <div className="container mx-auto max-w-5xl">
             {featuredArticles.length > 0 && (
               <div className="mb-12">
-                <h2 className="text-xl font-black text-gray-900 mb-6 flex items-center gap-2">
+                <h2 className="text-xl font-black text-[#1178B7] mb-6 flex items-center gap-2">
                    <div className="w-2 h-6 bg-sunuOrange rounded-full"></div> Analyses Stratégiques
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -385,7 +385,7 @@ const BlogDetailPage = () => {
             
             {regularArticles.length > 0 && (
               <div>
-                <h2 className="text-xl font-black text-gray-900 mb-6 flex items-center gap-2">
+                <h2 className="text-xl font-black text-[#1178B7] mb-6 flex items-center gap-2">
                    <div className="w-2 h-6 bg-sunuBlue rounded-full"></div> Notes de Cabinet
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

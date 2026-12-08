@@ -98,7 +98,7 @@ const ResourceDetailPage = () => {
                 <span className="bg-sunuBlue text-white px-8 py-2 rounded-full text-xs font-black uppercase tracking-[0.3em] mb-8 inline-block">
                   Expertise Agence
                 </span>
-                <h1 className="text-5xl md:text-8xl font-black text-gray-900 tracking-tighter leading-[0.9] mb-10">
+                <h1 className="text-5xl md:text-8xl font-black text-[#1178B7] tracking-tighter leading-[0.9] mb-10">
                   COMMUNICATION <br /> <span className="text-sunuOrange">360 DEGRÉS.</span>
                 </h1>
                 <p className="text-2xl text-gray-400 max-w-3xl leading-relaxed font-medium">
@@ -133,7 +133,7 @@ const ResourceDetailPage = () => {
                         <span className="w-2 h-2 rounded-full bg-gray-200"></span>
                         <span className="text-gray-400 font-bold text-xs uppercase tracking-widest">Article Premium</span>
                       </div>
-                      <h2 className="text-3xl md:text-5xl font-black text-gray-900 group-hover:text-sunuBlue transition-colors leading-tight uppercase italic">
+                      <h2 className="text-3xl md:text-5xl font-black text-[#1178B7] group-hover:text-sunuBlue transition-colors leading-tight uppercase italic">
                         {article.title}
                       </h2>
                       <p className="text-xl text-gray-500 mt-6 font-medium max-w-2xl">{article.desc}</p>
@@ -150,7 +150,7 @@ const ResourceDetailPage = () => {
                     <div className="px-12 pb-20 md:px-24 md:pb-24 animate-in fade-in slide-in-from-bottom-10 duration-700">
                       <div className="h-px w-full bg-gray-100 mb-20"></div>
                       <div className="max-w-4xl">
-                        <p className="text-2xl md:text-4xl text-gray-800 leading-[1.2] font-black mb-20 border-l-[12px] border-sunuOrange pl-12">
+                        <p className="text-2xl md:text-4xl text-[#1178B7] leading-[1.2] font-black mb-20 border-l-[12px] border-sunuOrange pl-12">
                           "{article.intro}"
                         </p>
 

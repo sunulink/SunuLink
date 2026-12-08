@@ -1261,7 +1261,7 @@ const SunuLinkProd = () => {
       </main>
 
       {/* CORRECTION 3 : Footer ré-isolé dans un fond blanc uni pure */}
-      <div className="bg-white text-gray-800">
+      <div className="bg-white text-slate-700">
         <Footer />
       </div>
     </div>

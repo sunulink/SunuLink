@@ -251,7 +251,7 @@ const DevisPage = () => {
 
       <main className="pt-24 md:pt-32 pb-20">
         <section className="py-8 sm:py-12 px-4 sm:px-6 bg-gradient-to-b from-white to-sunuGray/20 text-center">
-          <h1 className="text-2xl sm:text-4xl md:text-5xl font-black mb-4 text-gray-800 leading-tight">
+          <h1 className="text-2xl sm:text-4xl md:text-5xl font-black mb-4 text-[#1178B7] leading-tight">
             DEMANDEZ VOTRE <span className="text-sunuOrange">DEVIS PERSONNALISÉ</span>
           </h1>
           <p className="text-base sm:text-lg text-gray-600 max-w-2xl mx-auto px-2">

@@ -77,7 +77,7 @@ const Contact = () => {
           {/* Left Column - Contact Info */}
           <div className="space-y-8">
             <div>
-              <h3 className="text-3xl font-black mb-6 text-gray-800">
+              <h3 className="text-3xl font-black mb-6 text-[#1178B7]">
                 Écrivez-nous,<br />
                 Appelez-nous,<br />
                 <span className="text-sunuOrange">Retrouvez-nous.</span>
@@ -102,7 +102,7 @@ const Contact = () => {
                     <info.icon className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-gray-800 mb-1">{info.title}</h4>
+                    <h4 className="font-bold text-[#1178B7] mb-1">{info.title}</h4>
                     <p className="text-gray-600">{info.value}</p>
                   </div>
                 </a>

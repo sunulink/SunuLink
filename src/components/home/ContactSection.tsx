@@ -75,7 +75,7 @@ export const ContactSection = () => {
               )}
             </div>
             
-            <h3 className="text-2xl font-black text-gray-800 mb-2 uppercase tracking-tight">
+            <h3 className="text-2xl font-black text-[#1178B7] mb-2 uppercase tracking-tight">
               {status.success ? "Merci !" : "Oups..."}
             </h3>
             
@@ -100,7 +100,7 @@ export const ContactSection = () => {
           {/* Colonne Gauche - Infos (Code identique conservé) */}
           <div className="space-y-6 md:space-y-8">
             <div data-aos="fade-right">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black mb-4 md:mb-6 text-gray-800 leading-tight">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black mb-4 md:mb-6 text-[#1178B7] leading-tight">
                 <span className="text-sunuOrange">ÉCRIVEZ-NOUS,</span><br />
                 <span className="text-sunuBlue">APPELEZ-NOUS</span>
               </h2>

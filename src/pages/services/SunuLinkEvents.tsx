@@ -1109,7 +1109,7 @@ export default function SunuLinkEventsPage() {
       </section>
 
       {/* Footer Wrapper */}
-      <div className="w-full bg-white text-gray-800 border-t border-gray-200">
+      <div className="w-full bg-white text-slate-700 border-t border-gray-200">
         <Footer />
       </div>
     </div>

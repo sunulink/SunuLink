@@ -35,7 +35,7 @@ const ArticlePage = () => {
         <Header />
         <main className="pt-32 pb-20 px-6">
           <div className="container mx-auto max-w-4xl text-center">
-            <h1 className="text-4xl font-black mb-6 text-gray-800">Article non trouvé</h1>
+            <h1 className="text-4xl font-black mb-6 text-[#1178B7]">Article non trouvé</h1>
             <Link
               to="/ressources"
               className="inline-flex items-center gap-2 text-sunuOrange hover:text-sunuBlue font-bold"
@@ -71,7 +71,7 @@ const ArticlePage = () => {
         {/* Article Header */}
         <section className="py-12 px-6 bg-gradient-to-b from-sunuOrange/10 to-white">
           <div className="container mx-auto max-w-4xl">
-            <h1 className="text-4xl md:text-5xl font-black mb-6 text-gray-800" data-aos="fade-up">
+            <h1 className="text-4xl md:text-5xl font-black mb-6 text-[#1178B7]" data-aos="fade-up">
               {article.title}
             </h1>
             <p className="text-xl text-gray-600 mb-8" data-aos="fade-up" data-aos-delay="100">
@@ -123,7 +123,7 @@ const ArticlePage = () => {
                     data-aos="fade-up"
                     data-aos-delay={index * 50}
                   >
-                      <h2 className="text-3xl font-black mb-6 text-gray-800 border-b-4 border-sunuOrange pb-3">
+                      <h2 className="text-3xl font-black mb-6 text-[#1178B7] border-b-4 border-sunuOrange pb-3">
                         {section.title}
                       </h2>
 
@@ -132,7 +132,7 @@ const ArticlePage = () => {
                           {section.content.split('\n\n').map((paragraph: string, pIndex: number) => {
                             // Handle bold text
                             const formattedParagraph = paragraph.split('**').map((part, i) =>
-                              i % 2 === 1 ? <strong key={i} className="text-gray-900 font-bold">{part}</strong> : part
+                              i % 2 === 1 ? <strong key={i} className="text-[#1178B7] font-bold">{part}</strong> : part
                             );
 
                             // Check if it's a list item
@@ -159,14 +159,14 @@ const ArticlePage = () => {
                         <div className="space-y-8 pl-6 border-l-4 border-sunuOrange/30">
                           {section.subsections.map((subsection: any, subIndex: number) => (
                             <div key={subIndex} className="pl-4">
-                              <h3 className="text-2xl font-black mb-4 text-gray-800">
+                              <h3 className="text-2xl font-black mb-4 text-[#1178B7]">
                                 {subsection.title}
                               </h3>
                               <div className="text-gray-700 leading-relaxed whitespace-pre-line">
                                 {subsection.content.split('\n').map((line: string, lineIndex: number) => {
                                   // Handle bold text
                                   const formattedLine = line.split('**').map((part, i) =>
-                                    i % 2 === 1 ? <strong key={i} className="text-gray-900 font-bold">{part}</strong> : part
+                                    i % 2 === 1 ? <strong key={i} className="text-[#1178B7] font-bold">{part}</strong> : part
                                   );
 
                                   // Check if it's a list item
