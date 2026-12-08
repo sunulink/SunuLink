@@ -29,7 +29,7 @@ export const TestimonialsSection = () => {
             <span className="mb-3 inline-flex items-center gap-2 rounded-full border border-sunuOrange/20 bg-sunuOrange/10 px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-[0.18em] text-sunuOrange sm:text-xs">
               <Quote className="h-3.5 w-3.5" /> Paroles de clients
             </span>
-            <h2 className="text-2xl font-black leading-tight tracking-tight text-slate-900 sm:text-3xl md:text-4xl lg:text-5xl">
+            <h2 className="text-2xl font-black leading-tight tracking-tight text-[#1178B7] sm:text-3xl md:text-4xl lg:text-5xl">
               CE QU'ILS DISENT <span className="text-sunuOrange">DE NOUS</span>
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base md:text-lg">
@@ -88,7 +88,7 @@ export const TestimonialsSection = () => {
                     </blockquote>
 
                     <div className="mt-auto border-t border-slate-100 pt-4">
-                      <p className="font-extrabold tracking-tight text-slate-900">
+                      <p className="font-extrabold tracking-tight text-[#1178B7]">
                         {testimonial.name}
                       </p>
                       <p className="mt-1 text-xs font-medium text-slate-500 sm:text-sm">

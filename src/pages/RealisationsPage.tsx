@@ -189,7 +189,7 @@ const AnimatedCounter = ({
 
 const RealisationsPage = () => {
   return (
-    <div className="min-h-screen overflow-x-hidden bg-white text-slate-800">
+    <div className="min-h-screen overflow-x-hidden bg-white text-slate-700">
       <Header />
 
       <main className="pt-20">

@@ -172,7 +172,7 @@ const FAQPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-800">
+    <div className="min-h-screen bg-white text-slate-700">
       <Header />
 
       <main className="pt-20 pb-16 md:pb-20">
@@ -305,7 +305,7 @@ const FAQPage = () => {
                           {index + 1}
                         </span>
 
-                        <h3 className="flex-1 pt-1 text-base font-bold leading-relaxed text-slate-800 sm:text-lg">
+                        <h3 className="flex-1 pt-1 text-base font-bold leading-relaxed text-[#1178B7] sm:text-lg">
                           {faq.question}
                         </h3>
                       </div>

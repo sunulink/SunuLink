@@ -699,7 +699,7 @@ const EbookDetailPage = () => {
         <main className="px-6 pb-20 pt-32">
           <div className="container mx-auto max-w-4xl text-center">
             <BookOpen className="mx-auto mb-5 h-16 w-16 text-sunuBlue" />
-            <h1 className="mb-4 text-3xl font-black text-gray-900 sm:text-4xl">E-book non trouvé</h1>
+            <h1 className="mb-4 text-3xl font-black text-[#1178B7] sm:text-4xl">E-book non trouvé</h1>
             <p className="mb-7 text-gray-600">Le guide demandé n’est pas encore référencé dans la bibliothèque SunuLink Insights.</p>
             <Link to="/ressources" className="inline-flex items-center gap-2 rounded-full bg-sunuBlue px-6 py-3 font-bold text-white transition-colors hover:bg-sunuOrange">
               <ArrowLeft className="h-5 w-5" /> Retour aux ressources
@@ -712,7 +712,7 @@ const EbookDetailPage = () => {
   }
 
   return (
-    <div className="min-h-screen bg-white text-gray-800">
+    <div className="min-h-screen bg-white text-slate-700">
       <Header />
       <main className="pb-20">
         {/* Retour */}
@@ -788,14 +788,14 @@ const EbookDetailPage = () => {
           <div className="container mx-auto max-w-7xl">
             <div className="mb-12 max-w-3xl">
               <span className="text-xs font-black uppercase tracking-[0.18em] text-sunuOrange">Lecture stratégique</span>
-              <h2 className="mt-2 text-3xl font-black text-gray-900 sm:text-4xl md:text-5xl">CE QUE VOUS ALLEZ DÉCOUVRIR</h2>
+              <h2 className="mt-2 text-3xl font-black text-[#1178B7] sm:text-4xl md:text-5xl">CE QUE VOUS ALLEZ DÉCOUVRIR</h2>
               <p className="mt-4 text-base leading-relaxed text-gray-600 sm:text-lg">Les principaux chapitres du guide seront présentés ici pour permettre au lecteur de comprendre rapidement sa structure et son intérêt.</p>
             </div>
             <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
               {sections.map((section, index) => (
                 <article key={`${section.title}-${index}`} className="rounded-[1.5rem] border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-7">
                   <div className="mb-6 flex items-center justify-between gap-3"><span className="text-4xl font-black text-sunuOrange/25">{String(index + 1).padStart(2, "0")}</span><div className="flex h-11 w-11 items-center justify-center rounded-xl bg-sunuBlue/10"><FileText className="h-5 w-5 text-sunuBlue" /></div></div>
-                  <h3 className="mb-3 text-xl font-black leading-tight text-gray-900">{section.title}</h3>
+                  <h3 className="mb-3 text-xl font-black leading-tight text-[#1178B7]">{section.title}</h3>
                   <p className="text-sm leading-relaxed text-gray-600 sm:text-base">{section.description}</p>
                 </article>
               ))}
@@ -806,7 +806,7 @@ const EbookDetailPage = () => {
         {/* CE GUIDE EST POUR VOUS SI… */}
         <section className="bg-white px-4 py-16 sm:px-6 md:py-24">
           <div className="container mx-auto max-w-7xl">
-            <div className="mx-auto mb-12 max-w-3xl text-center md:mb-14"><span className="text-xs font-black uppercase tracking-[0.18em] text-sunuBlue">Pour quels profils ?</span><h2 className="mt-2 text-3xl font-black text-gray-900 sm:text-4xl md:text-5xl">CE GUIDE EST POUR VOUS SI…</h2></div>
+            <div className="mx-auto mb-12 max-w-3xl text-center md:mb-14"><span className="text-xs font-black uppercase tracking-[0.18em] text-sunuBlue">Pour quels profils ?</span><h2 className="mt-2 text-3xl font-black text-[#1178B7] sm:text-4xl md:text-5xl">CE GUIDE EST POUR VOUS SI…</h2></div>
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {(EBOOK_AUDIENCES[ebook.slug] ?? DEFAULT_GUIDE_AUDIENCES).map((profile, index) => (
                 <div key={`${profile.title}-${index}`} className="rounded-[1.5rem] border border-slate-200 bg-slate-50 p-6 transition-all hover:border-sunuBlue/30 hover:shadow-lg">
@@ -822,13 +822,13 @@ const EbookDetailPage = () => {
         {/* CE QUE VOUS ALLEZ EN RETIRER */}
         <section className="bg-slate-50 px-4 py-16 sm:px-6 md:py-24">
           <div className="container mx-auto max-w-7xl">
-            <div className="mb-12 max-w-3xl"><span className="text-xs font-black uppercase tracking-[0.18em] text-sunuOrange">Valeur du guide</span><h2 className="mt-2 text-3xl font-black text-gray-900 sm:text-4xl md:text-5xl">CE QUE VOUS ALLEZ EN RETIRER</h2></div>
+            <div className="mb-12 max-w-3xl"><span className="text-xs font-black uppercase tracking-[0.18em] text-sunuOrange">Valeur du guide</span><h2 className="mt-2 text-3xl font-black text-[#1178B7] sm:text-4xl md:text-5xl">CE QUE VOUS ALLEZ EN RETIRER</h2></div>
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
               {(EBOOK_BENEFITS[ebook.slug] ?? DEFAULT_EBOOK_BENEFITS).map((benefit, index) => {
                 const Icon = benefit.icon;
                 return <article key={`${benefit.title}-${index}`} className="group rounded-[1.5rem] border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:shadow-xl sm:p-7">
                   <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-sunuBlue/10 transition-colors group-hover:bg-sunuOrange"><Icon className="h-6 w-6 text-sunuBlue group-hover:text-white" /></div>
-                  <h3 className="mb-2 text-xl font-black text-gray-900">{benefit.title}</h3><p className="text-sm leading-relaxed text-gray-600">{benefit.description}</p>
+                  <h3 className="mb-2 text-xl font-black text-[#1178B7]">{benefit.title}</h3><p className="text-sm leading-relaxed text-gray-600">{benefit.description}</p>
                 </article>;
               })}
             </div>
@@ -866,10 +866,10 @@ const EbookDetailPage = () => {
               <div className="p-6 pt-16 sm:p-9 sm:pt-16">
                 <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-sunuBlue/10"><Mail className="h-7 w-7 text-sunuBlue" /></div>
                 <span className="text-xs font-black uppercase tracking-[0.16em] text-sunuOrange">SUNULINK INSIGHTS</span>
-                <h2 id="ebook-download-title" className="mt-2 text-2xl font-black leading-tight text-gray-900 sm:text-3xl">Recevez votre e-book</h2>
+                <h2 id="ebook-download-title" className="mt-2 text-2xl font-black leading-tight text-[#1178B7] sm:text-3xl">Recevez votre e-book</h2>
                 <p className="mt-3 text-sm leading-relaxed text-gray-600 sm:text-base">Entrez votre adresse e-mail pour accéder au téléchargement de : <strong>{ebook.title}</strong>.</p>
                 <form onSubmit={handleDownloadRequest} className="mt-6 space-y-4">
-                  <div><label className="mb-2 block text-sm font-bold text-gray-700">Votre adresse e-mail</label><input type="email" name="email" autoComplete="email" value={email} onChange={(event) => { setEmail(event.target.value); setDownloadStatus(""); setDownloadStatusType("info"); }} required disabled={isSubmitting} placeholder="exemple@entreprise.com" className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3.5 text-gray-800 outline-none transition-all focus:border-sunuBlue focus:ring-4 focus:ring-sunuBlue/10 disabled:cursor-not-allowed disabled:opacity-60" /></div>
+                  <div><label className="mb-2 block text-sm font-bold text-gray-700">Votre adresse e-mail</label><input type="email" name="email" autoComplete="email" value={email} onChange={(event) => { setEmail(event.target.value); setDownloadStatus(""); setDownloadStatusType("info"); }} required disabled={isSubmitting} placeholder="exemple@entreprise.com" className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3.5 text-slate-700 outline-none transition-all focus:border-sunuBlue focus:ring-4 focus:ring-sunuBlue/10 disabled:cursor-not-allowed disabled:opacity-60" /></div>
                   <button type="submit" disabled={isSubmitting} className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-sunuBlue px-5 py-3.5 font-black text-white shadow-lg transition-all hover:bg-sunuOrange disabled:cursor-wait disabled:opacity-70">
                     {isSubmitting ? <><span className="h-4 w-4 animate-spin rounded-full border-2 border-white/40 border-t-white" /> Enregistrement en cours…</> : <><Download className="h-4 w-4" /> Accéder au téléchargement</>}
                   </button>

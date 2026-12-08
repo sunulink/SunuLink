@@ -158,7 +158,7 @@ function GalleryCard({ image, onOpen }: { image: ImageItem; onOpen: (image: Sele
         </span>
       </div>
       <div className="px-4 py-3 sm:px-5 sm:py-4">
-        <h3 className="text-sm font-extrabold text-slate-800 sm:text-base">{image.title}</h3>
+        <h3 className="text-sm font-extrabold text-[#1178B7] sm:text-base">{image.title}</h3>
         {image.description && <p className="mt-1 text-xs leading-relaxed text-slate-500 sm:text-sm">{image.description}</p>}
       </div>
     </button>
@@ -177,7 +177,7 @@ function WideCollectionCard({ image, label, meta, onOpen }: { image: ImageItem; 
         <img src={image.src} alt={image.alt} loading="lazy" decoding="async" className="max-h-[440px] w-full object-contain transition-transform duration-500 group-hover:scale-[1.015]" />
       </div>
       <div className="flex flex-col gap-1 px-3 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-4">
-        <span className="font-extrabold text-slate-800">{label}</span>
+        <span className="font-extrabold text-[#1178B7]">{label}</span>
         <span className="text-xs font-bold uppercase tracking-wider text-[#1178B7]">{meta} · Voir en grand</span>
       </div>
     </button>
@@ -215,7 +215,7 @@ const DesignPackagingPage = () => {
   const showCategory = (name: string) => activeCategory === "Tous" || activeCategory === name;
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-white text-slate-800">
+    <div className="min-h-screen overflow-x-hidden bg-white text-slate-700">
       <Header />
 
       <main className="pb-16 pt-24 sm:pb-20">
@@ -227,7 +227,7 @@ const DesignPackagingPage = () => {
             <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#F59C27]/30 bg-white/80 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-[#1178B7] shadow-sm">
               <Package size={16} className="text-[#F59C27]" aria-hidden="true" /> Portfolio créatif SunuLink
             </span>
-            <h1 className="mx-auto max-w-5xl text-3xl font-black uppercase leading-tight tracking-tight text-slate-900 sm:text-4xl md:text-5xl lg:text-6xl">
+            <h1 className="mx-auto max-w-5xl text-3xl font-black uppercase leading-tight tracking-tight text-[#1178B7] sm:text-4xl md:text-5xl lg:text-6xl">
               Design produit & <span className="text-[#F59C27]">packaging</span>
             </h1>
             <p className="mx-auto mt-5 max-w-3xl text-base font-medium leading-relaxed text-slate-600 sm:text-lg md:text-xl">
@@ -313,7 +313,7 @@ const DesignPackagingPage = () => {
                 <div className="mb-6 mt-10 flex items-center gap-3 sm:mt-14">
                   <Package size={22} className="shrink-0 text-[#F59C27]" aria-hidden="true" />
                   <div>
-                    <h3 className="text-lg font-black text-slate-900 sm:text-2xl">Packshots avec fonds design</h3>
+                    <h3 className="text-lg font-black text-[#1178B7] sm:text-2xl">Packshots avec fonds design</h3>
                     <p className="mt-1 text-sm text-slate-600">Six présentations graphiques de la gamme Fresh UP.</p>
                   </div>
                 </div>
@@ -370,7 +370,7 @@ const DesignPackagingPage = () => {
                     <div className="mb-6 flex items-center gap-3 sm:mb-8">
                       <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F59C27] text-white shadow-sm"><Package size={22} aria-hidden="true" /></div>
                       <div>
-                        <h3 className="text-xl font-black uppercase tracking-tight text-slate-900 sm:text-2xl">{category.name}</h3>
+                        <h3 className="text-xl font-black uppercase tracking-tight text-[#1178B7] sm:text-2xl">{category.name}</h3>
                         <p className="mt-1 text-xs font-bold uppercase tracking-[0.16em] text-[#1178B7]">Design solutions · {category.count} visuels</p>
                       </div>
                     </div>

@@ -109,7 +109,7 @@ export const About = () => {
           </p>
 
           <div className="mb-8 rounded-2xl border-2 border-sunuOrange bg-white p-6 shadow-lg">
-            <h3 className="mb-4 text-xl font-bold text-gray-800">Notre approche repose sur :</h3>
+            <h3 className="mb-4 text-xl font-bold text-[#1178B7]">Notre approche repose sur :</h3>
             <ul className="space-y-3 text-left text-gray-700">
               <li className="flex items-start">
                 <span className="mr-2 font-bold text-sunuOrange">•</span>
@@ -159,7 +159,7 @@ export const About = () => {
             <p className="mb-3 text-sm font-bold uppercase tracking-[0.2em] text-sunuOrange">
               Ce qui guide nos actions
             </p>
-            <h3 className="text-3xl font-black text-gray-800 md:text-4xl">
+            <h3 className="text-3xl font-black text-[#1178B7] md:text-4xl">
               Nos <span className="text-sunuOrange">Valeurs & engagements</span>
             </h3>
             <p className="mt-4 text-base leading-relaxed text-gray-600 md:text-lg">

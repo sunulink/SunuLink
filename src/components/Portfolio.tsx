@@ -56,7 +56,7 @@ const Portfolio = () => {
 
         {/* NOUVELLE SECTION : CARROUSEL DE RÉALISATIONS */}
         <div className="mb-24">
-          <h3 className="text-3xl font-black text-center mb-10 text-gray-800">
+          <h3 className="text-3xl font-black text-center mb-10 text-[#1178B7]">
             Dernières <span className="text-sunuOrange">Réalisations</span>
           </h3>
           
@@ -91,7 +91,7 @@ const Portfolio = () => {
 
         {/* Domaines d'expertise (Les 6 cartes) */}
         <div className="mb-20">
-          <h3 className="text-3xl font-black text-center mb-10 text-gray-800">
+          <h3 className="text-3xl font-black text-center mb-10 text-[#1178B7]">
             Nos <span className="text-sunuOrange">Domaines d'expertise</span>
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -99,7 +99,7 @@ const Portfolio = () => {
               <Card key={index} className="overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-2 border-gray-100 hover:border-sunuOrange">
                 <div className={`${category.color} h-2`}></div>
                 <div className="p-6">
-                  <h4 className="text-xl font-bold mb-3 text-gray-800">{category.title}</h4>
+                  <h4 className="text-xl font-bold mb-3 text-[#1178B7]">{category.title}</h4>
                   <p className="text-gray-600 leading-relaxed">{category.examples}</p>
                 </div>
               </Card>

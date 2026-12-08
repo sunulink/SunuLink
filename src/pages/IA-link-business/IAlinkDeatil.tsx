@@ -494,7 +494,7 @@ const IAlinkDetail = () => {
       };
 
   return (
-    <div className="min-h-screen bg-white text-slate-800">
+    <div className="min-h-screen bg-white text-slate-700">
       <Header />
 
       <main className="pb-0">

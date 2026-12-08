@@ -118,7 +118,7 @@ const faqJsonLd = {
 
 const AgenceCommunicationDakarPage = () => {
   return (
-    <div className="min-h-screen bg-white text-slate-900">
+    <div className="min-h-screen bg-white text-slate-700">
       <Header />
 
       <main className="pt-20">
@@ -235,7 +235,7 @@ const AgenceCommunicationDakarPage = () => {
                   >
                     <Icon size={22} />
                   </span>
-                  <h3 className="mb-2 text-lg font-extrabold text-slate-800">{title}</h3>
+                  <h3 className="mb-2 text-lg font-extrabold text-[#1178B7]">{title}</h3>
                   <p className="mb-4 flex-1 text-sm leading-relaxed text-slate-600">{text}</p>
                   <span className="inline-flex items-center gap-1 text-sm font-bold text-[#1178B7]">
                     En savoir plus <ArrowRight size={16} />
@@ -334,7 +334,7 @@ const AgenceCommunicationDakarPage = () => {
                   key={item.q}
                   className="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm open:border-[#F59C27]"
                 >
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-extrabold text-slate-800">
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-extrabold text-[#1178B7]">
                     {item.q}
                     <span className="text-xl text-[#F59C27] transition-transform group-open:rotate-45">+</span>
                   </summary>

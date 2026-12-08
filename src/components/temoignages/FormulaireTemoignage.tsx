@@ -162,7 +162,7 @@ const FormulaireTemoignage = ({ onClose }: IFormulaireProps) => {
   };
 
   const inputClass =
-    'w-full rounded-xl border border-[#1178B7]/15 bg-white px-4 py-3 text-xs font-semibold text-slate-900 shadow-inner outline-none transition-all placeholder:font-normal placeholder:text-slate-400 focus:border-[#F59C27] focus:ring-2 focus:ring-[#F59C27]/40 sm:text-sm';
+    'w-full rounded-xl border border-[#1178B7]/15 bg-white px-4 py-3 text-xs font-semibold text-slate-700 shadow-inner outline-none transition-all placeholder:font-normal placeholder:text-slate-400 focus:border-[#F59C27] focus:ring-2 focus:ring-[#F59C27]/40 sm:text-sm';
 
   const labelClass =
     'mb-2 block text-xs font-bold text-white/95 sm:text-sm';

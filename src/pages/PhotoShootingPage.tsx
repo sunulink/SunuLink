@@ -99,7 +99,7 @@ const PhotoShootingPage = () => {
   }, [selectedImageId]);
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-white text-slate-900">
+    <div className="min-h-screen overflow-x-hidden bg-white text-slate-700">
       <Header />
 
       <main>
@@ -115,7 +115,7 @@ const PhotoShootingPage = () => {
                 <Camera size={16} className="text-sunuOrange" />
                 SunuLink Consulting <span className="text-slate-300">/</span> Production visuelle
               </p>
-              <h1 className="text-4xl font-black uppercase leading-[1.04] tracking-tight text-slate-950 sm:text-6xl md:text-7xl">
+              <h1 className="text-4xl font-black uppercase leading-[1.04] tracking-tight text-[#1178B7] sm:text-6xl md:text-7xl">
                 Images &amp;
                 <span className="mt-2 block bg-gradient-to-r from-sunuBlue via-sunuBlue to-sunuOrange bg-clip-text text-transparent">
                   Photographies

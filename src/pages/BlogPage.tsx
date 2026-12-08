@@ -601,7 +601,7 @@ const BlogPage = () => {
                 ÉDITION 2026–2027
               </p>
 
-              <h2 className="mt-3 text-3xl font-black tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+              <h2 className="mt-3 text-3xl font-black tracking-tight text-[#1178B7] sm:text-4xl md:text-5xl">
                 LA BIBLIOTHÈQUE{" "}
                 <span className="text-sunuBlue">STRATÉGIQUE SUNULINK</span>
               </h2>
@@ -664,7 +664,7 @@ const BlogPage = () => {
                           <p className="mb-1 text-[11px] font-black uppercase tracking-[0.18em] text-sunuOrange">
                             Univers {group.number}
                           </p>
-                          <h3 className="text-2xl font-black leading-tight text-gray-900 sm:text-3xl">
+                          <h3 className="text-2xl font-black leading-tight text-[#1178B7] sm:text-3xl">
                             {group.title}
                           </h3>
                           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-gray-500 sm:text-base">
@@ -739,7 +739,7 @@ const BlogPage = () => {
                               </span>
                             </div>
 
-                            <h4 className="mb-3 text-xl font-black leading-tight text-gray-900 transition-colors group-hover:text-sunuBlue">
+                            <h4 className="mb-3 text-xl font-black leading-tight text-[#1178B7] transition-colors group-hover:text-sunuBlue">
                               {ebook.title}
                             </h4>
 
@@ -780,7 +780,7 @@ const BlogPage = () => {
             {filteredEbooks.length === 0 && (
               <div className="rounded-3xl border border-slate-200 bg-white p-10 text-center shadow-sm">
                 <BookOpen className="mx-auto mb-4 h-12 w-12 text-sunuBlue" />
-                <h3 className="text-xl font-black text-gray-900">
+                <h3 className="text-xl font-black text-[#1178B7]">
                   Aucun e-book trouvé
                 </h3>
                 <p className="mt-2 text-gray-500">
@@ -825,7 +825,7 @@ const BlogPage = () => {
                       <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-sunuBlue/10">
                         <CheckCircle className="h-8 w-8 text-sunuBlue" />
                       </div>
-                      <h3 className="text-2xl font-black text-gray-900">
+                      <h3 className="text-2xl font-black text-[#1178B7]">
                         Bienvenue dans SunuLink Insights
                       </h3>
                       <p className="mt-3 max-w-md leading-relaxed text-gray-600">
@@ -838,7 +838,7 @@ const BlogPage = () => {
                         <p className="text-xs font-bold uppercase tracking-[0.15em] text-sunuBlue">
                           Newsletter
                         </p>
-                        <h3 className="mt-2 text-2xl font-black text-gray-900 sm:text-3xl">
+                        <h3 className="mt-2 text-2xl font-black text-[#1178B7] sm:text-3xl">
                           Inscrivez-vous en quelques secondes
                         </h3>
                       </div>
@@ -855,7 +855,7 @@ const BlogPage = () => {
                               onChange={(e) => setEmail(e.target.value)}
                               placeholder="exemple@entreprise.com"
                               required
-                              className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3.5 font-medium text-gray-800 placeholder:text-gray-400 transition-all focus:border-sunuBlue focus:outline-none focus:ring-4 focus:ring-sunuBlue/10"
+                              className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3.5 font-medium text-slate-700 placeholder:text-gray-400 transition-all focus:border-sunuBlue focus:outline-none focus:ring-4 focus:ring-sunuBlue/10"
                             />
                           </div>
 
@@ -869,7 +869,7 @@ const BlogPage = () => {
                               onChange={(e) => setConfirmEmail(e.target.value)}
                               placeholder="Retapez votre email"
                               required
-                              className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3.5 font-medium text-gray-800 placeholder:text-gray-400 transition-all focus:border-sunuBlue focus:outline-none focus:ring-4 focus:ring-sunuBlue/10"
+                              className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3.5 font-medium text-slate-700 placeholder:text-gray-400 transition-all focus:border-sunuBlue focus:outline-none focus:ring-4 focus:ring-sunuBlue/10"
                             />
                           </div>
                         </div>

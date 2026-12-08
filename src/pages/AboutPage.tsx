@@ -216,7 +216,7 @@ const AboutPage = () => {
     "https://images.unsplash.com/photo-1739300293396-9ad79111c8e4?auto=format&fit=crop&fm=jpg&q=80&w=2400";
 
   return (
-    <div className="min-h-screen bg-white text-gray-800">
+    <div className="min-h-screen bg-white text-slate-700">
       <Header />
 
       <main className="pb-20">
@@ -256,7 +256,7 @@ const AboutPage = () => {
         <section className="bg-white px-4 py-8 sm:px-6 md:py-14">
           <div className="container mx-auto max-w-5xl">
             <div className="space-y-6">
-              <p className="text-left text-base font-medium leading-relaxed text-gray-800 sm:text-justify sm:text-xl">
+              <p className="text-left text-base font-medium leading-relaxed text-slate-700 sm:text-justify sm:text-xl">
                 <strong className="font-bold text-sunuBlue">
                   SUNULINK CONSULTING
                 </strong>{" "}
@@ -353,7 +353,7 @@ const AboutPage = () => {
                     passion. J’ai découvert la puissance de la communication,
                     du design et des idées. Mais j’ai également vu une réalité
                     difficile :{" "}
-                    <strong className="font-bold text-gray-900">
+                    <strong className="font-bold text-[#1178B7]">
                       en Afrique, et particulièrement au Sénégal, les métiers
                       de la création sont encore trop souvent sous-estimés
                     </strong>
@@ -363,7 +363,7 @@ const AboutPage = () => {
                   </p>
 
                   <div className="rounded-2xl border border-slate-200 bg-slate-100 px-5 py-4">
-                    <p className="font-bold text-gray-900">
+                    <p className="font-bold text-[#1178B7]">
                       Cette réalité m’a profondément marqué.
                     </p>
                   </div>
@@ -386,7 +386,7 @@ const AboutPage = () => {
                       La technologie transforme nos façons de communiquer, de
                       travailler et de créer. L’intelligence artificielle, le
                       digital et les innovations redessinent le monde.{" "}
-                      <strong className="font-bold text-gray-900">
+                      <strong className="font-bold text-[#1178B7]">
                         Je voulais créer une entreprise capable de connecter
                         cette nouvelle Afrique au reste du monde.
                       </strong>
@@ -444,7 +444,7 @@ const AboutPage = () => {
                     </div>
                   </div>
 
-                  <p className="font-medium text-gray-800">
+                  <p className="font-medium text-slate-700">
                     Le lien du Sénégal avec le monde. Le lien de l’Afrique avec
                     l’innovation. Le lien entre les idées et leur impact. Le
                     lien entre les entreprises et leur croissance. Le lien
@@ -465,7 +465,7 @@ const AboutPage = () => {
                       SUNULINK CONSULTING
                     </strong>{" "}
                     avec une ambition simple mais immense :{" "}
-                    <strong className="font-bold text-gray-900">
+                    <strong className="font-bold text-[#1178B7]">
                       faire de la communication un véritable levier de
                       transformation pour les entreprises africaines.
                     </strong>{" "}
@@ -501,7 +501,7 @@ const AboutPage = () => {
                   </p>
 
                   <div className="space-y-4 border-t border-slate-200 pt-7 text-left sm:pt-8 sm:text-center">
-                    <p className="text-base font-bold text-gray-900 sm:text-lg">
+                    <p className="text-base font-bold text-[#1178B7] sm:text-lg">
                       L’avenir de la communication mondiale ne se construira
                       pas sans l’Afrique.
                     </p>
@@ -621,7 +621,7 @@ const AboutPage = () => {
                       }`}
                     />
 
-                    <h3 className="mb-2 text-xl font-black text-gray-800 sm:text-2xl">
+                    <h3 className="mb-2 text-xl font-black text-[#1178B7] sm:text-2xl">
                       {member.name}
                     </h3>
 

@@ -265,7 +265,7 @@ const ResourcesPage = () => {
         <section className="py-16 px-6 bg-gradient-to-b from-sunuOrange/10 to-white">
           <div className="container mx-auto max-w-7xl">
             <div className="text-center mb-12">
-              <h1 className="text-5xl md:text-6xl font-black mb-6 text-gray-800" data-aos="fade-up">
+              <h1 className="text-5xl md:text-6xl font-black mb-6 text-[#1178B7]" data-aos="fade-up">
                 CENTRE DE <span className="text-sunuOrange">RESSOURCES</span><br />
                 POUR VOTRE COMMUNICATION
               </h1>
@@ -296,7 +296,7 @@ const ResourcesPage = () => {
         {/* Resources Grid */}
         <section className="py-20 px-6 bg-gradient-to-b from-white to-sunuGray/20">
           <div className="container mx-auto max-w-7xl">
-            <h2 className="text-4xl font-black text-center mb-4 text-gray-800" data-aos="fade-up">
+            <h2 className="text-4xl font-black text-center mb-4 text-[#1178B7]" data-aos="fade-up">
               Explorez nos <span className="text-sunuOrange">ressources</span>
             </h2>
             <p className="text-center text-gray-600 mb-16 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">

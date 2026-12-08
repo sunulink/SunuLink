@@ -43,6 +43,8 @@ export const PartnersSection = () => {
                   <img
                     src={collab.logo}
                     alt={collab.name}
+                    loading="lazy"
+                    decoding="async"
                     className="max-w-full max-h-full object-contain"
                   />
                 </div>

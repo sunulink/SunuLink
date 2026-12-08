@@ -110,7 +110,7 @@ const Services = () => {
               <div className={`${service.color} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
                 <service.icon className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-2xl font-black mb-4 text-gray-800 group-hover:text-sunuOrange transition-colors">
+              <h3 className="text-2xl font-black mb-4 text-[#1178B7] group-hover:text-sunuOrange transition-colors">
                 {service.title}
               </h3>
               <ul className="space-y-3">
