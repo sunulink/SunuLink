@@ -2,10 +2,10 @@ import { useEffect, useRef } from "react";
 
 // Logos de partenaires/clients Aller vers le dossier /public/partners... pour en ajouter ici du plus récent au plus ancien
 const partnerLogos = [
-  { name: "Akhmadounah Cafe", logo: "/portfolio/Akhmadounah-Cafe_logo.png" },
-  { name: "Agence Babelle", logo: "/portfolio/Babelle-Logo-violet.png" },
+  { name: "Akhmadounah Cafe", logo: "/opt/partners/Akhmadounah-Cafe_logo.webp" },
+  { name: "Agence Babelle", logo: "/opt/partners/Babelle-Logo-violet.webp" },
   { name: "Vide Boubou", logo: "/opt/partners/logo-vide-boubou.webp" },
-  { name: "BDA SERVICE", logo: "/portfolio/BDA-Logo-couleur.png" },
+  { name: "BDA SERVICE", logo: "/opt/partners/BDA-Logo-couleur.webp" },
   { name: "FREHUP", logo: "/opt/partners/LOGO-FREHUP.webp" },
   { name: "MEER JUS", logo: "/opt/partners/LOGO-MEER-JUS.webp" },
   { name: "NATAA", logo: "/opt/partners/LOGO-NATAA.webp" },
