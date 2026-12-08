@@ -246,7 +246,7 @@ export const collaborateurs = [
   { name: "Miss Mbouracke", logo: "/collaborateurs/LOGO-KING-MOUSSA.png" },
   { name: "Zami", logo: "/collaborateurs/logo-zami.png" },
   { name: "Souffle de Vie", logo: "/collaborateurs/LOGO-SOFFLE-DE-VIE.png" },
-  { name: "SenHorti Group", logo: "/collaborateurs/LOGO-SenHorti-Group.png" },
+  { name: "Le Kossou", logo: "/collaborateurs/LOGO-LE-KOSSOU.png" },
   { name: "FREHUP", logo: "/collaborateurs/LOGO FREHUP.png" }
 ];
 
