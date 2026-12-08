@@ -57,37 +57,37 @@ export const services: Service[] = [
   {
     id: 1,
     title: "Stratégie & Conseil",
-    image: "/img/service-strategie-conseil.jpg",
+    image: "/opt/services/service-strategie-conseil.webp",
     description: "Nous construisons avec vous une vision claire et durable de votre communication. De l'analyse à l'action, nous transformons vos ambitions en plans stratégiques mesurables."
   },
   {
     id: 2,
     title: "Création Visuelle & Contenus",
-    image: "/img/service-creation-visuelle-contenus.jpg",
+    image: "/opt/services/service-creation-visuelle-contenus.webp",
     description: "Nous donnons forme et émotion à vos idées. Chaque visuel, chaque mot et chaque concept sont pensés pour captiver, inspirer et engager."
   },
   {
     id: 3,
     title: "Branding & Positionnement",
-    image: "/img/service-branding-positionnement.jpg",
+    image: "/opt/services/service-branding-positionnement.webp",
     description: "Nous révélons la force émotionnelle et stratégique de votre marque. De la conception à la mise en œuvre, nous façonnons une identité cohérente et différenciante."
   },
   {
     id: 4,
     title: "Digital, Réseaux & SEO",
-    image: "/img/service-digital-reseaux-seo.jpg",
+    image: "/opt/services/service-digital-reseaux-seo.webp",
     description: "Nous façonnons votre présence digitale avec méthode, créativité et performance. De la conception web à la gestion de vos réseaux, nous bâtissons votre empreinte numérique."
   },
   {
     id: 5,
     title: "Développement Commercial & Partenariats",
-    image: "/img/service-developpement-partenariats.jpg",
+    image: "/opt/services/service-developpement-partenariats.webp",
     description: "Nous transformons vos opportunités en résultats concrets. Nos experts développent des stratégies qui renforcent vos ventes et partenariats."
   },
   {
     id: 6,
     title: "Événementiel & Expérientiel",
-    image: "/img/service-evenementiel-experientiel2.jpg",
+    image: "/opt/services/service-evenementiel-experientiel2.webp",
     description: "Nous créons des événements qui racontent votre histoire et laissent une empreinte durable dans les esprits. De la conception à la mise en scène, chaque détail compte."
   }
 ];
@@ -234,20 +234,20 @@ export const testimonials: Testimonial[] = [
 
 export const collaborateurs = [
   // 6 Nouveaux ajouts de la zone jaune
-  { name: "Le Kossou", logo: "/collaborateurs/LOGO-LE-KOSSOU.png" },
-  { name: "Agence Babelle", logo: "/portfolio/Babelle-Logo-violet.png" },
-  { name: "BDA Services", logo: "/portfolio/BDA-Logo-couleur.png" },
-  { name: "Café", logo: "/collaborateurs/LOGO NATAA.png" },
-  { name: "De Bouche Bée", logo: "/collaborateurs/logo-de-bouche-bae.png" },
-  { name: "Faddeco", logo: "/collaborateurs/logo-faddeco.png" },
+  { name: "Le Kossou", logo: "/opt/collaborateurs/LOGO-LE-KOSSOU.webp" },
+  { name: "Agence Babelle", logo: "/opt/collaborateurs/Babelle-Logo-violet.webp" },
+  { name: "BDA Services", logo: "/opt/collaborateurs/BDA-Logo-couleur.webp" },
+  { name: "Café", logo: "/opt/collaborateurs/LOGO-NATAA.webp" },
+  { name: "De Bouche Bée", logo: "/opt/collaborateurs/logo-de-bouche-bae.webp" },
+  { name: "Faddeco", logo: "/opt/collaborateurs/logo-faddeco.webp" },
 
   // 6 Logos existants du dossier
-  { name: "Femezon", logo: "/collaborateurs/femezon-logo.png" },
-  { name: "Miss Mbouracke", logo: "/collaborateurs/LOGO-KING-MOUSSA.png" },
-  { name: "Zami", logo: "/collaborateurs/logo-zami.png" },
-  { name: "Souffle de Vie", logo: "/collaborateurs/LOGO-SOFFLE-DE-VIE.png" },
-  { name: "SenHorti Group", logo: "/collaborateurs/LOGO-SenHorti-Group.png" },
-  { name: "FREHUP", logo: "/collaborateurs/LOGO FREHUP.png" }
+  { name: "Femezon", logo: "/opt/collaborateurs/femezon-logo.webp" },
+  { name: "Miss Mbouracke", logo: "/opt/collaborateurs/LOGO-KING-MOUSSA.webp" },
+  { name: "Zami", logo: "/opt/collaborateurs/logo-zami.webp" },
+  { name: "Souffle de Vie", logo: "/opt/collaborateurs/LOGO-SOFFLE-DE-VIE.webp" },
+  { name: "SenHorti Group", logo: "/opt/collaborateurs/LOGO-SenHorti-Group.webp" },
+  { name: "FREHUP", logo: "/opt/collaborateurs/LOGO-FREHUP.webp" }
 ];
 
 export const portfolioImages = [
