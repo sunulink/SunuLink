@@ -41,7 +41,7 @@ export const HeroSection = () => {
 
   return (
     <section
-      className="relative overflow-hidden pt-[92px] pb-12 sm:pt-[110px]"
+      className="relative overflow-hidden pt-[104px] pb-12 sm:pt-[110px]"
       style={{
         background:
           "linear-gradient(115deg, #1178B7 0%, #1178B7 25%, #F59C27 100%)",
@@ -54,7 +54,7 @@ export const HeroSection = () => {
           {/* CÔTÉ GAUCHE : TEXTES ET BOUTONS */}
           <div className="relative z-10 flex min-w-0 flex-col">
             {/* TEXTES ALTERNÉS — TRANSITION FLUIDE */}
-            <div className="grid min-h-[300px] items-start sm:min-h-[310px] md:items-center lg:min-h-[350px]">
+            <div className="grid min-h-[250px] items-start sm:min-h-[310px] md:items-center lg:min-h-[350px]">
               {/* BLOC 1 : SUNULINK CONSULTING */}
               <div
                 aria-hidden={!showFirstBlock}
@@ -76,7 +76,7 @@ export const HeroSection = () => {
                     </span>
                     <span
                       aria-hidden="true"
-                      className="sl-track mt-2 block text-base font-light uppercase text-[#F59C27] sm:text-xl lg:text-2xl"
+                      className="sl-track mt-2 block text-lg font-normal uppercase text-[#FFB547] sm:text-xl lg:text-2xl"
                       style={fade(520)}
                     >
                       Consulting
