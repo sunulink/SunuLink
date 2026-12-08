@@ -17,7 +17,7 @@ const TYPE_STEP = 38;
 const Typewriter = ({ text, start = 0 }: { text: string; start?: number }) => {
   let index = 0;
   return (
-    <span>
+    <span aria-hidden="true">
       {text.split(" ").map((word, w) => {
         const wordStart = index;
         index += word.length + 1;
@@ -65,7 +65,7 @@ export const HeroSection = () => {
           {/* CÔTÉ GAUCHE : TEXTES ET BOUTONS */}
           <div className="relative z-10 flex min-w-0 flex-col">
             {/* TEXTES ALTERNÉS — TRANSITION FLUIDE */}
-            <div className="grid min-h-[250px] items-start sm:min-h-[310px] md:items-center lg:min-h-[350px]">
+            <div className="grid items-start md:min-h-[310px] md:items-center lg:min-h-[350px]">
               {/* BLOC 1 : SUNULINK CONSULTING */}
               <div
                 aria-hidden={!showFirstBlock}
@@ -81,7 +81,7 @@ export const HeroSection = () => {
                   }`}
               >
                 <div key={`b1-${cycle}`}>
-                  <h1 className="mb-5 text-[2.15rem] font-black leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.6rem]">
+                  <h1 aria-label="SunuLink Consulting : le lien qui transforme vos ambitions en impact." className="mb-5 text-[2.15rem] font-black leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.6rem]">
                     <span className="sr-only">SunuLink Consulting : </span>
                     <Typewriter text="Le lien qui transforme vos ambitions en" />{" "}
                     <span className="text-[#FFB547]">
@@ -117,7 +117,7 @@ export const HeroSection = () => {
                   }`}
               >
                 <div key={`b2-${cycle}`}>
-                  <h2 className="mb-6 text-4xl font-black uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl">
+                  <h2 className="mb-4 text-[2.15rem] font-black uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl">
                     <span className="sl-word block" style={fade(0)}>Stratégie</span>
                     <span className="sl-word block" style={fade(180)}>Créativité</span>
                     <span className="sl-word block text-[#F59C27]" style={fade(360)}>Impact</span>
