@@ -114,13 +114,16 @@ export const HeroSection = () => {
                   }`}
               >
                 <div key={`b2-${cycle}`}>
-                  <h2 className="mb-4 text-[2.15rem] font-black uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl">
-                    <span className="sl-word block" style={fade(0)}>Stratégie</span>
-                    <span className="sl-word block" style={fade(180)}>Créativité</span>
-                    <span className="sl-word block text-[#F59C27]" style={fade(360)}>Impact</span>
+                  <h2 aria-label="Stratégie, créativité, impact" className="mb-4 text-[2.15rem] font-black uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl">
+                    <span className="block"><Typewriter text="Stratégie" /></span>
+                    <span className="block"><Typewriter text="Créativité" start={10 * TYPE_STEP} /></span>
+                    <span className="block text-[#FFB547]">
+                      <Typewriter text="Impact" start={21 * TYPE_STEP} />
+                      <span aria-hidden="true" className="sl-caret" style={fade(27 * TYPE_STEP)} />
+                    </span>
                   </h2>
 
-                  <p className="sl-fade max-w-xl text-[1.125rem] font-medium leading-[1.65] text-white/95 [text-wrap:pretty] sm:text-xl" style={fade(650)}>
+                  <p className="sl-fade max-w-xl text-[1.125rem] font-medium leading-[1.65] text-white/95 [text-wrap:pretty] sm:text-xl" style={fade(27 * TYPE_STEP + 300)}>
                     Nous vous aidons à développer une stratégie marketing
                     complète, de la création de votre identité visuelle à la
                     mise en place d'une stratégie digitale.
