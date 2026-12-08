@@ -95,7 +95,7 @@ export const HeroSection = () => {
                     style={fade(46 * TYPE_STEP + 150)}
                   />
 
-                  <p className="sl-fade max-w-xl text-base font-medium leading-relaxed text-white/90 sm:text-lg" style={fade(46 * TYPE_STEP + 300)}>
+                  <p className="sl-fade max-w-xl text-[1.125rem] font-medium leading-[1.65] text-white/95 [text-wrap:pretty] sm:text-xl" style={fade(46 * TYPE_STEP + 300)}>
                     Nous transformons vos idées en stratégies, vos projets en
                     résultats, et votre présence en véritable impact.
                   </p>
@@ -123,7 +123,7 @@ export const HeroSection = () => {
                     <span className="sl-word block text-[#F59C27]" style={fade(360)}>Impact</span>
                   </h2>
 
-                  <p className="sl-fade max-w-xl text-base font-medium leading-relaxed text-white/90 sm:text-lg" style={fade(650)}>
+                  <p className="sl-fade max-w-xl text-[1.125rem] font-medium leading-[1.65] text-white/95 [text-wrap:pretty] sm:text-xl" style={fade(650)}>
                     Nous vous aidons à développer une stratégie marketing
                     complète, de la création de votre identité visuelle à la
                     mise en place d'une stratégie digitale.
