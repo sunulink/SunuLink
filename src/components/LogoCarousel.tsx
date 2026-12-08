@@ -17,6 +17,7 @@ const partnerLogos = [
   { name: "SCI LA PROMOBILIERE", logo: "/partners/LOGO-SCI-LA-PROMOBILIERE.png" },
   { name: "SOFFLE DE VIE", logo: "/partners/LOGO-SOFFLE-DE-VIE.png" },
   { name: "SenHorti Group", logo: "/partners/LOGO-SenHorti-Group.png" },
+  { name: "Le Kossou", logo: "/partners/LOGO-LE-KOSSOU.png" },
   { name: "ZAL Multiservice", logo: "/partners/LOGO-ZAL-multiservice.png" },
   { name: "Bouche Bae", logo: "/partners/Logo-de-Bouche-Bae.png" },
   { name: "Femezon", logo: "/partners/femezon-logo 1.png" },

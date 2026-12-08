@@ -234,7 +234,7 @@ export const testimonials: Testimonial[] = [
 
 export const collaborateurs = [
   // 6 Nouveaux ajouts de la zone jaune
-  { name: "Akhmadounah Cafe", logo: "/portfolio/Akhmadounah-Cafe_logo.png" },
+  { name: "Le Kossou", logo: "/collaborateurs/LOGO-LE-KOSSOU.png" },
   { name: "Agence Babelle", logo: "/portfolio/Babelle-Logo-violet.png" },
   { name: "BDA Services", logo: "/portfolio/BDA-Logo-couleur.png" },
   { name: "Café", logo: "/collaborateurs/LOGO NATAA.png" },

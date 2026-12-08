@@ -1,19 +1,47 @@
 import { Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 import LogoCarousel from "@/components/LogoCarousel";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-} from "@/components/ui/carousel";
 import { heroImages } from "@/data/homeData";
+
+const fade = (delay: number) => ({ animationDelay: `${delay}ms` });
+
+/** Vitesse d'écriture du slogan (ms par caractère). */
+const TYPE_STEP = 38;
+
+/** Écrit un texte lettre par lettre, sans jamais couper un mot en fin de ligne. */
+const Typewriter = ({ text, start = 0 }: { text: string; start?: number }) => {
+  let index = 0;
+  return (
+    <span aria-hidden="true">
+      {text.split(" ").map((word, w) => {
+        const wordStart = index;
+        index += word.length + 1;
+        return (
+          <span key={w} className="inline-block whitespace-nowrap">
+            {word.split("").map((char, i) => (
+              <span key={i} className="sl-type" style={{ animationDelay: `${start + (wordStart + i) * TYPE_STEP}ms` }}>
+                {char}
+              </span>
+            ))}
+            {w < text.split(" ").length - 1 ? "\u00A0" : null}
+          </span>
+        );
+      })}
+    </span>
+  );
+};
 
 export const HeroSection = () => {
   const [showFirstBlock, setShowFirstBlock] = useState(true);
+  // Incrémenté à chaque changement de bloc pour rejouer l'animation d'entrée.
+  const [cycle, setCycle] = useState(0);
+  // Carte image : se retourne au toucher pour afficher le texte.
+  const [flipped, setFlipped] = useState(false);
 
   useEffect(() => {
     const interval = window.setInterval(() => {
       setShowFirstBlock((previous) => !previous);
+      setCycle((c) => c + 1);
     }, 10000);
 
     return () => window.clearInterval(interval);
@@ -21,7 +49,7 @@ export const HeroSection = () => {
 
   return (
     <section
-      className="relative overflow-hidden pt-[110px] pb-12"
+      className="relative overflow-hidden pt-[104px] pb-12 sm:pt-[110px]"
       style={{
         background:
           "linear-gradient(115deg, #1178B7 0%, #1178B7 25%, #F59C27 100%)",
@@ -34,7 +62,7 @@ export const HeroSection = () => {
           {/* CÔTÉ GAUCHE : TEXTES ET BOUTONS */}
           <div className="relative z-10 flex min-w-0 flex-col">
             {/* TEXTES ALTERNÉS — TRANSITION FLUIDE */}
-            <div className="grid min-h-[340px] items-center sm:min-h-[310px] lg:min-h-[350px]">
+            <div className="grid items-start md:min-h-[310px] md:items-center lg:min-h-[350px]">
               {/* BLOC 1 : SUNULINK CONSULTING */}
               <div
                 aria-hidden={!showFirstBlock}
@@ -49,22 +77,26 @@ export const HeroSection = () => {
                       : "pointer-events-none translate-y-4 scale-[0.985] opacity-0 blur-[2px]"
                   }`}
               >
-                <h1 className="mb-6 text-4xl font-extrabold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
-                  SunuLink
-                  <br />
-                  <span className="text-[#F59C27]">
-                    Consulting
-                  </span>
-                </h1>
+                <div key={`b1-${cycle}`}>
+                  <h1 aria-label="SunuLink Consulting : le lien qui transforme vos ambitions en impact." className="mb-5 text-[2.15rem] font-black leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.6rem]">
+                    <span className="sr-only">SunuLink Consulting : </span>
+                    <Typewriter text="Le lien qui transforme vos ambitions en" />{" "}
+                    <span className="text-[#FFB547]">
+                      <Typewriter text="impact." start={38 * TYPE_STEP} />
+                    </span>
+                    <span aria-hidden="true" className="sl-caret" style={fade(46 * TYPE_STEP)} />
+                  </h1>
+                  <span
+                    aria-hidden="true"
+                    className="sl-line mb-5 block h-[3px] w-24 origin-left rounded-full bg-gradient-to-r from-[#F59C27] to-white/70"
+                    style={fade(46 * TYPE_STEP + 150)}
+                  />
 
-                <p className="mb-4 text-lg font-medium leading-relaxed text-white sm:text-xl">
-                  Le lien qui transforme vos ambitions en impact.
-                </p>
-
-                <p className="max-w-xl text-base font-medium leading-relaxed text-white/95 sm:text-lg">
-                  Nous transformons vos idées en stratégies, vos projets en
-                  résultats, et votre présence en véritable impact.
-                </p>
+                  <p className="sl-fade max-w-xl text-[1.125rem] font-medium leading-[1.65] text-white/95 [text-wrap:pretty] sm:text-xl" style={fade(46 * TYPE_STEP + 300)}>
+                    Nous transformons vos idées en stratégies, vos projets en
+                    résultats, et votre présence en véritable impact.
+                  </p>
+                </div>
               </div>
 
               {/* BLOC 2 : STRATÉGIE, CRÉATIVITÉ, IMPACT */}
@@ -81,19 +113,22 @@ export const HeroSection = () => {
                       : "pointer-events-none translate-y-4 scale-[0.985] opacity-0 blur-[2px]"
                   }`}
               >
-                <h2 className="mb-6 text-4xl font-extrabold uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl">
-                  <span className="block">Stratégie</span>
-                  <span className="block">Créativité</span>
-                  <span className="block text-[#F59C27]">
-                    Impact
-                  </span>
-                </h2>
+                <div key={`b2-${cycle}`}>
+                  <h2 aria-label="Stratégie, créativité, impact" className="mb-4 text-[2.15rem] font-black uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl">
+                    <span className="block"><Typewriter text="Stratégie" /></span>
+                    <span className="block"><Typewriter text="Créativité" start={10 * TYPE_STEP} /></span>
+                    <span className="block text-[#FFB547]">
+                      <Typewriter text="Impact" start={21 * TYPE_STEP} />
+                      <span aria-hidden="true" className="sl-caret" style={fade(27 * TYPE_STEP)} />
+                    </span>
+                  </h2>
 
-                <p className="max-w-xl text-base font-medium leading-relaxed text-white/95 sm:text-lg">
-                  Nous vous aidons à développer une stratégie marketing
-                  complète, de la création de votre identité visuelle à la
-                  mise en place d'une stratégie digitale.
-                </p>
+                  <p className="sl-fade max-w-xl text-[1.125rem] font-medium leading-[1.65] text-white/95 [text-wrap:pretty] sm:text-xl" style={fade(27 * TYPE_STEP + 300)}>
+                    Nous vous aidons à développer une stratégie marketing
+                    complète, de la création de votre identité visuelle à la
+                    mise en place d'une stratégie digitale.
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -121,42 +156,41 @@ export const HeroSection = () => {
 
           {/* CÔTÉ DROIT : CARROUSEL D'IMAGES */}
           <div className="flex min-w-0 w-full items-center justify-center md:justify-end">
-            <div className="w-full max-w-[440px]">
-              <Carousel
-                opts={{
-                  loop: true,
-                  align: "start",
-                }}
-                className="w-full overflow-hidden rounded-3xl"
-              >
-                <CarouselContent className="ml-0">
-                  {heroImages.map((img, index) => (
-                    <CarouselItem
-                      key={index}
-                      className="min-w-0 basis-full pl-0"
-                    >
-                      {/* Ratio 4:5 sur mobile et ordinateur */}
-                      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl">
-                        <img
-                          src={img.src}
-                          alt={img.alt}
-                          loading={index === 0 ? "eager" : "lazy"}
-                          fetchPriority={index === 0 ? "high" : "auto"}
-                          draggable={false}
-                          className="absolute inset-0 block h-full w-full rounded-3xl object-cover object-center"
-                          onError={(event) => {
-                            console.error(
-                              "Impossible de charger l'image du héros :",
-                              img.src
-                            );
-                            event.currentTarget.style.visibility = "hidden";
-                          }}
-                        />
-                      </div>
-                    </CarouselItem>
-                  ))}
-                </CarouselContent>
-              </Carousel>
+            <div
+              className={`sl-frame w-full max-w-[440px] rounded-[1.9rem] p-[4px] ${flipped ? "is-active" : ""}`}
+            >
+              {heroImages.slice(0, 1).map((img) => (
+                <button
+                  key={img.src}
+                  type="button"
+                  onClick={() => setFlipped((f) => !f)}
+                  aria-pressed={flipped}
+                  aria-label={flipped ? "Revoir l'image" : "Découvrir notre approche de l'intelligence artificielle"}
+                  className="sl-flip block w-full cursor-pointer rounded-[calc(1.9rem-4px)] text-left focus:outline-none focus-visible:ring-4 focus-visible:ring-white/50"
+                >
+                  <span className={`sl-flip-inner relative block aspect-[4/5] w-full ${flipped ? "is-flipped" : ""}`}>
+                    {/* Recto : image */}
+                    <span className="sl-flip-face absolute inset-0 overflow-hidden rounded-[calc(1.9rem-4px)]">
+                      <img
+                        src={img.src}
+                        alt={img.alt}
+                        loading="eager"
+                        fetchPriority="high"
+                        draggable={false}
+                        className="block h-full w-full object-cover object-center"
+                      />
+                    </span>
+                    {/* Verso : texte */}
+                    <span className="sl-flip-face sl-flip-back absolute inset-0 flex flex-col items-center justify-center overflow-hidden rounded-[calc(1.9rem-4px)] bg-gradient-to-br from-[#0b5e93] via-[#1178B7] to-[#0a4a75] p-8 text-center text-white">
+                      <span className="mb-4 text-xs font-extrabold uppercase tracking-[0.3em] text-[#FFB547]">
+                        Intelligence artificielle
+                      </span>
+                      <span className="text-xl font-medium leading-relaxed sm:text-2xl">{img.text}</span>
+                      <span className="mt-6 h-[3px] w-16 rounded-full bg-[#F59C27]" />
+                    </span>
+                  </span>
+                </button>
+              ))}
             </div>
           </div>
         </div>
