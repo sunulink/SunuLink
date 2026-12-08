@@ -8,12 +8,32 @@ import {
 } from "@/components/ui/carousel";
 import { heroImages } from "@/data/homeData";
 
+/** Découpe un mot en lettres animées une à une (entrée fluide, sans gêner la lecture). */
+const Letters = ({ text, start = 0, step = 55 }: { text: string; start?: number; step?: number }) => (
+  <span aria-hidden="true" className="inline-block whitespace-nowrap">
+    {text.split("").map((char, i) => (
+      <span
+        key={i}
+        className="sl-letter inline-block"
+        style={{ animationDelay: `${start + i * step}ms` }}
+      >
+        {char === " " ? "\u00A0" : char}
+      </span>
+    ))}
+  </span>
+);
+
+const fade = (delay: number) => ({ animationDelay: `${delay}ms` });
+
 export const HeroSection = () => {
   const [showFirstBlock, setShowFirstBlock] = useState(true);
+  // Incrémenté à chaque changement de bloc pour rejouer l'animation d'entrée.
+  const [cycle, setCycle] = useState(0);
 
   useEffect(() => {
     const interval = window.setInterval(() => {
       setShowFirstBlock((previous) => !previous);
+      setCycle((c) => c + 1);
     }, 10000);
 
     return () => window.clearInterval(interval);
@@ -21,7 +41,7 @@ export const HeroSection = () => {
 
   return (
     <section
-      className="relative overflow-hidden pt-[110px] pb-12"
+      className="relative overflow-hidden pt-[92px] pb-12 sm:pt-[110px]"
       style={{
         background:
           "linear-gradient(115deg, #1178B7 0%, #1178B7 25%, #F59C27 100%)",
@@ -34,7 +54,7 @@ export const HeroSection = () => {
           {/* CÔTÉ GAUCHE : TEXTES ET BOUTONS */}
           <div className="relative z-10 flex min-w-0 flex-col">
             {/* TEXTES ALTERNÉS — TRANSITION FLUIDE */}
-            <div className="grid min-h-[340px] items-center sm:min-h-[310px] lg:min-h-[350px]">
+            <div className="grid min-h-[300px] items-start sm:min-h-[310px] md:items-center lg:min-h-[350px]">
               {/* BLOC 1 : SUNULINK CONSULTING */}
               <div
                 aria-hidden={!showFirstBlock}
@@ -49,22 +69,34 @@ export const HeroSection = () => {
                       : "pointer-events-none translate-y-4 scale-[0.985] opacity-0 blur-[2px]"
                   }`}
               >
-                <h1 className="mb-6 text-4xl font-extrabold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
-                  SunuLink
-                  <br />
-                  <span className="text-[#F59C27]">
-                    Consulting
-                  </span>
-                </h1>
+                <div key={`b1-${cycle}`}>
+                  <h1 aria-label="SunuLink Consulting" className="mb-5 text-white">
+                    <span className="block text-[3.25rem] font-black leading-[0.95] tracking-tight sm:text-7xl lg:text-[5.5rem]">
+                      <Letters text="SunuLink" />
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="sl-track mt-2 block text-base font-light uppercase text-[#F59C27] sm:text-xl lg:text-2xl"
+                      style={fade(520)}
+                    >
+                      Consulting
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="sl-line mt-4 block h-[3px] w-24 origin-left rounded-full bg-gradient-to-r from-[#F59C27] to-white/70"
+                      style={fade(900)}
+                    />
+                  </h1>
 
-                <p className="mb-4 text-lg font-medium leading-relaxed text-white sm:text-xl">
-                  Le lien qui transforme vos ambitions en impact.
-                </p>
+                  <p className="sl-fade mb-3 text-lg font-semibold leading-relaxed text-white sm:text-xl" style={fade(1050)}>
+                    Le lien qui transforme vos ambitions en impact.
+                  </p>
 
-                <p className="max-w-xl text-base font-medium leading-relaxed text-white/95 sm:text-lg">
-                  Nous transformons vos idées en stratégies, vos projets en
-                  résultats, et votre présence en véritable impact.
-                </p>
+                  <p className="sl-fade max-w-xl text-base font-medium leading-relaxed text-white/90 sm:text-lg" style={fade(1250)}>
+                    Nous transformons vos idées en stratégies, vos projets en
+                    résultats, et votre présence en véritable impact.
+                  </p>
+                </div>
               </div>
 
               {/* BLOC 2 : STRATÉGIE, CRÉATIVITÉ, IMPACT */}
@@ -81,19 +113,19 @@ export const HeroSection = () => {
                       : "pointer-events-none translate-y-4 scale-[0.985] opacity-0 blur-[2px]"
                   }`}
               >
-                <h2 className="mb-6 text-4xl font-extrabold uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl">
-                  <span className="block">Stratégie</span>
-                  <span className="block">Créativité</span>
-                  <span className="block text-[#F59C27]">
-                    Impact
-                  </span>
-                </h2>
+                <div key={`b2-${cycle}`}>
+                  <h2 className="mb-6 text-4xl font-black uppercase leading-[1.05] text-white sm:text-5xl lg:text-6xl">
+                    <span className="sl-word block" style={fade(0)}>Stratégie</span>
+                    <span className="sl-word block" style={fade(180)}>Créativité</span>
+                    <span className="sl-word block text-[#F59C27]" style={fade(360)}>Impact</span>
+                  </h2>
 
-                <p className="max-w-xl text-base font-medium leading-relaxed text-white/95 sm:text-lg">
-                  Nous vous aidons à développer une stratégie marketing
-                  complète, de la création de votre identité visuelle à la
-                  mise en place d'une stratégie digitale.
-                </p>
+                  <p className="sl-fade max-w-xl text-base font-medium leading-relaxed text-white/90 sm:text-lg" style={fade(650)}>
+                    Nous vous aidons à développer une stratégie marketing
+                    complète, de la création de votre identité visuelle à la
+                    mise en place d'une stratégie digitale.
+                  </p>
+                </div>
               </div>
             </div>
 

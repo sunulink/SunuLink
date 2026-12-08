@@ -187,3 +187,38 @@ html {
     background: linear-gradient(135deg, hsl(203 100% 37%), hsl(195 100% 50%));
   }
 }
+/* ───────── Accueil : animation d'entrée du titre (premium, fluide, lisible) ───────── */
+@keyframes sl-letter-in {
+  0% { opacity: 0; transform: translateY(0.55em) rotateX(-70deg); filter: blur(10px); }
+  60% { opacity: 1; filter: blur(0); }
+  100% { opacity: 1; transform: translateY(0) rotateX(0); filter: blur(0); }
+}
+@keyframes sl-track-in {
+  0% { opacity: 0; letter-spacing: 0.08em; filter: blur(6px); }
+  100% { opacity: 1; letter-spacing: 0.42em; filter: blur(0); }
+}
+@keyframes sl-line-in {
+  0% { opacity: 0; transform: scaleX(0); }
+  100% { opacity: 1; transform: scaleX(1); }
+}
+@keyframes sl-fade-up {
+  0% { opacity: 0; transform: translateY(16px); filter: blur(4px); }
+  100% { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+@keyframes sl-word-in {
+  0% { opacity: 0; transform: translateY(0.6em) skewY(4deg); clip-path: inset(0 0 100% 0); }
+  100% { opacity: 1; transform: translateY(0) skewY(0); clip-path: inset(0 0 0 0); }
+}
+.sl-letter {
+  opacity: 0;
+  transform-origin: 50% 100%;
+  animation: sl-letter-in 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity, filter;
+}
+.sl-track { opacity: 0; letter-spacing: 0.42em; animation: sl-track-in 1100ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+.sl-line { opacity: 0; animation: sl-line-in 800ms cubic-bezier(0.65, 0, 0.35, 1) both; }
+.sl-fade { opacity: 0; animation: sl-fade-up 900ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+.sl-word { opacity: 0; animation: sl-word-in 850ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .sl-letter, .sl-track, .sl-line, .sl-fade, .sl-word { animation: none; opacity: 1; transform: none; filter: none; clip-path: none; }
+}
