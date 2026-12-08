@@ -153,13 +153,13 @@ export const HeroSection = () => {
 
           {/* CÔTÉ DROIT : CARROUSEL D'IMAGES */}
           <div className="flex min-w-0 w-full items-center justify-center md:justify-end">
-            <div className="w-full max-w-[440px]">
+            <div className="sl-frame w-full max-w-[440px] rounded-[1.85rem] p-[3px]">
               <Carousel
                 opts={{
                   loop: true,
                   align: "start",
                 }}
-                className="w-full overflow-hidden rounded-3xl"
+                className="w-full overflow-hidden rounded-3xl ring-1 ring-white/30"
               >
                 <CarouselContent className="ml-0">
                   {heroImages.map((img, index) => (

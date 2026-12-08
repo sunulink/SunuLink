@@ -222,3 +222,20 @@ html {
 @media (prefers-reduced-motion: reduce) {
   .sl-letter, .sl-track, .sl-line, .sl-fade, .sl-word { animation: none; opacity: 1; transform: none; filter: none; clip-path: none; }
 }
+
+/* Cadre premium de l'image du haut de page : liseré dégradé SunuLink en mouvement lent + halo */
+@keyframes sl-frame-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.sl-frame {
+  background: linear-gradient(135deg, #F59C27, #ffffff 30%, #009CDE 55%, #1178B7 70%, #F59C27);
+  background-size: 300% 300%;
+  animation: sl-frame-shift 9s ease-in-out infinite;
+  box-shadow:
+    0 0 0 6px rgba(255, 255, 255, 0.10),
+    0 24px 60px -12px rgba(8, 40, 70, 0.55),
+    0 0 40px -6px rgba(245, 156, 39, 0.45);
+}
+@media (prefers-reduced-motion: reduce) { .sl-frame { animation: none; } }
