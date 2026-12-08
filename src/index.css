@@ -223,22 +223,35 @@ html {
   .sl-letter, .sl-track, .sl-line, .sl-fade, .sl-word { animation: none; opacity: 1; transform: none; filter: none; clip-path: none; }
 }
 
-/* Cadre premium de l'image du haut de page : liseré dégradé SunuLink en mouvement lent + halo */
-@keyframes sl-frame-shift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
+/* Cadre premium de l'image du haut de page :
+   liseré dégradé SunuLink qui tourne lentement en continu ;
+   au toucher ou au survol, un liseré plus lumineux tourne autour de l'image, plus vite. */
+@property --sl-r { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes sl-frame-spin { to { --sl-r: 360deg; } }
 .sl-frame {
-  background: linear-gradient(135deg, #F59C27, #ffffff 30%, #009CDE 55%, #1178B7 70%, #F59C27);
-  background-size: 300% 300%;
-  animation: sl-frame-shift 9s ease-in-out infinite;
-  box-shadow:
-    0 0 0 6px rgba(255, 255, 255, 0.10),
-    0 24px 60px -12px rgba(8, 40, 70, 0.55),
-    0 0 40px -6px rgba(245, 156, 39, 0.45);
+  position: relative;
+  isolation: isolate;
+  background: conic-gradient(from var(--sl-r), #F59C27, #FFD08A, #FFFFFF, #00B4F0, #0071BC, #F59C27);
+  animation: sl-frame-spin 10s linear infinite;
+  box-shadow: 0 24px 50px -16px rgba(4, 30, 55, 0.6), 0 0 34px -8px rgba(245, 156, 39, 0.55);
+  -webkit-tap-highlight-color: transparent;
 }
-@media (prefers-reduced-motion: reduce) { .sl-frame { animation: none; } }
+.sl-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: -1;
+  background: conic-gradient(from var(--sl-r), transparent 0deg, #FFB547 40deg, #FFFFFF 70deg, #00B4F0 110deg, transparent 160deg, transparent 360deg);
+  opacity: 0;
+  transition: opacity 500ms ease;
+  animation: sl-frame-spin 1.6s linear infinite;
+}
+.sl-frame > * { position: relative; z-index: 1; }
+.sl-frame:hover::before,
+.sl-frame:active::before,
+.sl-frame:focus-within::before { opacity: 1; z-index: 0; }
+@media (prefers-reduced-motion: reduce) { .sl-frame, .sl-frame::before { animation: none; } }
 
 /* ───────── Logo animé de la barre de menu ───────── */
 @property --sl-a { syntax: "<angle>"; inherits: false; initial-value: 360deg; }

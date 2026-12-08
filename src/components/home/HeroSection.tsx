@@ -156,7 +156,7 @@ export const HeroSection = () => {
 
           {/* CÔTÉ DROIT : CARROUSEL D'IMAGES */}
           <div className="flex min-w-0 w-full items-center justify-center md:justify-end">
-            <div className="sl-frame w-full max-w-[440px] rounded-[1.85rem] p-[3px]">
+            <div className="sl-frame w-full max-w-[440px] rounded-[1.9rem] p-[4px]">
               <Carousel
                 opts={{
                   loop: true,
