@@ -256,6 +256,10 @@ html {
 .sl-flip { perspective: 1400px; -webkit-tap-highlight-color: transparent; }
 .sl-flip-inner { transform-style: preserve-3d; transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1); }
 .sl-flip-inner.is-flipped { transform: rotateY(180deg); }
+@media (hover: hover) {
+  .sl-flip:hover .sl-flip-inner, .sl-flip:focus-visible .sl-flip-inner { transform: rotateY(180deg); }
+  .sl-frame:hover::before { opacity: 1; z-index: 0; }
+}
 .sl-flip-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
 .sl-flip-back { transform: rotateY(180deg); }
 @media (prefers-reduced-motion: reduce) { .sl-flip-inner { transition: none; } }

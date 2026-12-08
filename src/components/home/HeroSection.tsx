@@ -163,10 +163,14 @@ export const HeroSection = () => {
                 <button
                   key={img.src}
                   type="button"
-                  onClick={() => setFlipped((f) => !f)}
+                  onClick={() => {
+                    // Sur ordinateur, la carte se retourne au survol ; le toucher reste pour les téléphones.
+                    if (window.matchMedia("(hover: hover)").matches) return;
+                    setFlipped((f) => !f);
+                  }}
                   aria-pressed={flipped}
                   aria-label={flipped ? "Revoir l'image" : "Découvrir notre approche de l'intelligence artificielle"}
-                  className="sl-flip block w-full cursor-pointer rounded-[calc(1.9rem-4px)] text-left focus:outline-none focus-visible:ring-4 focus-visible:ring-white/50"
+                  className="sl-flip block w-full cursor-pointer [@media(hover:hover)]:cursor-default rounded-[calc(1.9rem-4px)] text-left focus:outline-none focus-visible:ring-4 focus-visible:ring-white/50"
                 >
                   <span className={`sl-flip-inner relative block aspect-[4/5] w-full ${flipped ? "is-flipped" : ""}`}>
                     {/* Recto : image */}
@@ -181,12 +185,11 @@ export const HeroSection = () => {
                       />
                     </span>
                     {/* Verso : texte */}
-                    <span className="sl-flip-face sl-flip-back absolute inset-0 flex flex-col items-center justify-center overflow-hidden rounded-[calc(1.9rem-4px)] bg-gradient-to-br from-[#0b5e93] via-[#1178B7] to-[#0a4a75] p-8 text-center text-white">
-                      <span className="mb-4 text-xs font-extrabold uppercase tracking-[0.3em] text-[#FFB547]">
+                    <span className="sl-flip-face sl-flip-back absolute inset-0 flex flex-col items-center justify-center overflow-hidden rounded-[calc(1.9rem-4px)] bg-[#0071BC] p-4 text-center text-white sm:p-6">
+                      <span className="mb-3 block text-xl font-bold text-white sm:mb-4 sm:text-2xl">
                         Intelligence artificielle
                       </span>
-                      <span className="text-xl font-medium leading-relaxed sm:text-2xl">{img.text}</span>
-                      <span className="mt-6 h-[3px] w-16 rounded-full bg-[#F59C27]" />
+                      <span className="block text-sm leading-relaxed text-white/90 sm:text-base">{img.text}</span>
                     </span>
                   </span>
                 </button>
