@@ -46,8 +46,14 @@ export interface Pack {
 
 export const heroImages: HeroImage[] = [
   {
-    src: "/portfolio/link-ia.JPG",
-    alt: "Intelligence Artificielle",
+    // Ancienne image conservée temporairement
+    // src: "/portfolio/link-ia.JPG",
+    // alt: "Intelligence Artificielle",
+    // type: "cover",
+    // text: "Nous intégrons l'IA au service de votre efficacité et créativité. Nos solutions intelligentes optimisent vos performances et enrichissent votre stratégie.",
+
+    src: "/portfolio/nouvelle-image.jpg",
+    alt: "Nouvelle image du Hero",
     type: "cover",
     text: "Nous intégrons l'IA au service de votre efficacité et créativité. Nos solutions intelligentes optimisent vos performances et enrichissent votre stratégie.",
   },
