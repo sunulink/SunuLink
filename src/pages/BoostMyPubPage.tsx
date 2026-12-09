@@ -89,19 +89,20 @@ const BoostMyPubPage = () => {
 
       <main className="pt-0 pb-0">
         {/* HERO BOOST MY PUB */}
-        <section
-          className="relative isolate w-full overflow-hidden bg-[#0B4D78] bg-cover bg-center"
-          style={{
-            backgroundImage:
-              "linear-gradient(180deg, rgba(5, 48, 83, 0.08) 0%, rgba(5, 48, 83, 0.12) 48%, rgba(5, 48, 83, 0.88) 100%), url('/img/hero-boost-my-pub.png')",
-            backgroundSize: "cover",
-            backgroundPosition: "center 42%",
-          }}
-        >
-          {/* L’image est désormais le fond de toute la zone Hero */}
-          <div className="relative min-h-[390px] sm:min-h-[470px] md:min-h-[540px] lg:min-h-[620px] xl:min-h-[680px]">
+        <section className="relative isolate w-full overflow-hidden bg-[#1268B0]">
+          {/* Visuel des 3 packs, recadré au plus près pour rester lisible */}
+          <div className="relative w-full pt-[76px] sm:pt-20">
+            <img
+              src="/opt/hero-boost-my-pub-packs.webp"
+              alt="Les trois packs Boost My Pub : Teranga, Xeewal et Buur"
+              loading="eager"
+              fetchPriority="high"
+              width={1760}
+              height={790}
+              className="mx-auto block h-auto w-full max-w-[1760px]"
+            />
             {/* Badge en haut à gauche */}
-            <div className="absolute left-3 top-3 z-10 sm:left-5 sm:top-5 lg:left-8 lg:top-6">
+            <div className="absolute left-3 top-[88px] z-10 sm:left-5 sm:top-24 lg:left-8 lg:top-[100px]">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#1178B7]/20 bg-white/95 px-2.5 py-1.5 text-[9px] font-extrabold uppercase tracking-[0.06em] text-[#1178B7] shadow-sm min-[380px]:text-[10px] sm:gap-2 sm:px-4 sm:py-2 sm:text-xs lg:text-sm">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F59C27] sm:h-2 sm:w-2" />
                 Publicité digitale & acquisition
