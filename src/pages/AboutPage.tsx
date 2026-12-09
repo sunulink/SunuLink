@@ -18,6 +18,10 @@ import {
   RefreshCw,
   Handshake,
   Flag,
+  Briefcase,
+  MapPin,
+  MessageCircle,
+  ArrowRight,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -219,7 +223,7 @@ const AboutPage = () => {
     <div className="min-h-screen bg-white text-slate-700">
       <Header />
 
-      <main className="pb-20">
+      <main className="overflow-x-hidden pb-20">
         {/* HERO À PROPOS */}
         <section className="relative isolate h-[520px] w-full overflow-hidden bg-[#1178B7] sm:h-[580px] lg:h-[640px]">
           <img
@@ -916,52 +920,79 @@ const AboutPage = () => {
           </div>
         </section>
 
-        {/* CTA FINAL — HAUTEUR RÉDUITE ET DISPOSITION OPTIMISÉE */}
+        {/* CTA FINAL — preuves, contact direct et accès aux services */}
         <section className="px-4 py-5 sm:px-6 sm:py-7 md:py-8">
           <div className="mx-auto max-w-6xl">
             <div
-              className="grain-texture relative isolate overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-r from-[#1178B7] to-[#0E679B] px-5 py-5 text-white shadow-lg sm:rounded-3xl sm:px-7 sm:py-6 lg:px-9 lg:py-7"
+              className="grain-texture relative isolate overflow-hidden rounded-2xl border border-white/15 bg-gradient-to-r from-[#1178B7] to-[#0E679B] px-5 py-7 text-white shadow-lg sm:rounded-3xl sm:px-8 sm:py-8 lg:px-10 lg:py-9"
               data-aos="fade-up"
             >
-              {/* DÉCORATIONS DISCRÈTES */}
+              {/* DÉCORATIONS DISCRÈTES (forcées en absolu : elles ne prennent aucune place) */}
               <div
-                className="pointer-events-none absolute -right-10 -top-12 -z-10 h-36 w-36 rounded-full border-[16px] border-white/[0.07] sm:h-44 sm:w-44"
+                className="pointer-events-none !absolute -right-10 -top-12 !z-0 h-36 w-36 rounded-full border-[16px] border-white/[0.07] sm:h-44 sm:w-44"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none !absolute -bottom-16 -left-10 !z-0 h-36 w-36 rounded-full bg-[#F59C27]/15 blur-2xl"
                 aria-hidden="true"
               />
 
-              <div
-                className="pointer-events-none absolute -bottom-16 -left-10 -z-10 h-36 w-36 rounded-full bg-[#F59C27]/10 blur-2xl"
-                aria-hidden="true"
-              />
-
-              <div className="flex flex-col items-center gap-5 text-center lg:flex-row lg:justify-between lg:gap-8 lg:text-left">
-                {/* TITRE ET DESCRIPTION */}
+              <div className="flex flex-col items-center gap-7 text-center lg:flex-row lg:items-center lg:justify-between lg:gap-10 lg:text-left">
+                {/* TITRE, TEXTE ET REPÈRES */}
                 <div className="min-w-0 flex-1">
-                  <h2 className="mb-2 text-xl font-extrabold leading-tight text-white sm:text-2xl md:text-3xl">
+                  <p className="mb-2 text-xs font-extrabold uppercase tracking-[0.18em] text-[#FFB547]">
+                    Plus qu'un lien : un levier de Progrès, d'Impact et de Confiance.
+                  </p>
+                  <h2 className="mb-3 text-2xl font-extrabold leading-tight text-white sm:text-3xl md:text-[2rem]">
                     Prêt à transformer votre communication ?
                   </h2>
-
                   <p className="mx-auto max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base lg:mx-0">
-                    Contactez-nous dès aujourd'hui pour discuter de vos
-                    besoins et découvrir comment nous pouvons vous accompagner
-                    vers le succès.
+                    Parlez-nous de votre projet : nous vous proposons une démarche
+                    claire, adaptée à vos objectifs et à votre budget.
                   </p>
+
+                  <ul className="mt-5 flex flex-wrap justify-center gap-2.5 lg:justify-start">
+                    {[
+                      { icon: Briefcase, text: "350+ projets réalisés" },
+                      { icon: Award, text: "7 ans d'expérience" },
+                      { icon: MapPin, text: "Basés à Dakar" },
+                    ].map(({ icon: Icon, text }) => (
+                      <li
+                        key={text}
+                        className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-xs font-bold text-white sm:text-sm"
+                      >
+                        <Icon className="h-4 w-4 text-[#FFB547]" aria-hidden="true" />
+                        {text}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
 
-                {/* BOUTONS D'ACTION */}
-                <div className="flex w-full shrink-0 flex-col justify-center gap-2.5 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-3 lg:flex-nowrap">
-                  <Link
-                    to="/devis"
-                    className="inline-flex min-h-10 items-center justify-center whitespace-nowrap rounded-full bg-[#F59C27] px-5 py-2.5 text-sm font-bold text-white transition-colors duration-300 hover:bg-white hover:text-[#1178B7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#1178B7] motion-reduce:transition-none sm:px-6"
-                  >
-                    Demander un devis
-                  </Link>
-
+                {/* ACTIONS */}
+                <div className="flex w-full shrink-0 flex-col items-center gap-3 sm:w-auto">
+                  <div className="flex w-full flex-col gap-2.5 sm:w-auto sm:flex-row sm:gap-3">
+                    <Link
+                      to="/devis"
+                      className="inline-flex min-h-11 items-center justify-center whitespace-nowrap rounded-full bg-[#F59C27] px-6 py-2.5 text-sm font-bold text-white shadow-md transition-colors duration-300 hover:bg-white hover:text-[#1178B7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#1178B7] motion-reduce:transition-none"
+                    >
+                      Demander un devis
+                    </Link>
+                    <a
+                      href="https://wa.me/221710085915?text=Bonjour%20SunuLink%20Consulting%2C%20j%27aimerais%20parler%20de%20mon%20projet."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-white px-6 py-2.5 text-sm font-bold text-[#1178B7] shadow-md transition-colors duration-300 hover:bg-[#F59C27] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#1178B7] motion-reduce:transition-none"
+                    >
+                      <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                      Écrire sur WhatsApp
+                    </a>
+                  </div>
                   <Link
                     to="/services"
-                    className="inline-flex min-h-10 items-center justify-center whitespace-nowrap rounded-full border border-white/80 px-5 py-2.5 text-sm font-bold text-white transition-colors duration-300 hover:border-white hover:bg-white hover:text-[#1178B7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#1178B7] motion-reduce:transition-none sm:px-6"
+                    className="group inline-flex items-center gap-1.5 text-sm font-bold text-white/90 underline-offset-4 hover:text-white hover:underline"
                   >
                     Découvrir nos services
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                   </Link>
                 </div>
               </div>
