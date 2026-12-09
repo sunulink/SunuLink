@@ -15,6 +15,7 @@ import Seo from "@/components/Seo";
 
 // Bannière de consentement (mesure d'audience)
 import CookieConsent from "@/components/CookieConsent";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 // =========================================================
 // IMPORTS DES PAGES STANDARDS
@@ -99,6 +100,7 @@ const App = () => {
           <ScrollToTop />
           <Seo />
           <CookieConsent />
+          <WhatsAppButton />
 
           <Routes>
             {/* =====================================================

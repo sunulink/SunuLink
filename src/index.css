@@ -300,3 +300,35 @@ html {
 .sl-logo-frame:hover::before, .sl-logo-frame:active::before { opacity: 1; }
 .sl-logo-frame:hover > * { box-shadow: 0 14px 30px -10px rgba(0, 113, 188, 0.55); }
 @media (prefers-reduced-motion: reduce) { .sl-logo-frame::before { animation: none; } }
+
+/* Bouton WhatsApp flottant */
+.sl-wa-btn {
+  background: radial-gradient(circle at 30% 25%, #4BE27F 0%, #25D366 45%, #128C7E 100%);
+  box-shadow: 0 12px 28px -8px rgba(18, 140, 126, 0.65), inset 0 0 0 3px rgba(255, 255, 255, 0.9);
+  animation: sl-wa-float 3.2s ease-in-out infinite;
+  transition: transform 300ms cubic-bezier(.2,.8,.2,1), box-shadow 300ms ease;
+}
+.sl-wa:hover .sl-wa-btn, .sl-wa:focus-visible .sl-wa-btn {
+  transform: scale(1.08) rotate(-8deg);
+  box-shadow: 0 16px 34px -8px rgba(18, 140, 126, 0.8), inset 0 0 0 3px #fff, 0 0 0 5px rgba(0, 113, 188, 0.25);
+  animation-play-state: paused;
+}
+.sl-wa-ring {
+  position: absolute; inset: 0; border-radius: 9999px;
+  border: 2px solid rgba(37, 211, 102, 0.55);
+  animation: sl-wa-ripple 2.6s cubic-bezier(.2,.6,.3,1) infinite;
+}
+.sl-wa-ring--2 { animation-delay: 1.3s; }
+.sl-wa-label {
+  opacity: 0; transform: translateX(12px) scale(.96);
+  transition: opacity 280ms ease, transform 380ms cubic-bezier(.2,.8,.2,1);
+}
+.sl-wa:hover .sl-wa-label, .sl-wa:focus-visible .sl-wa-label { opacity: 1; transform: none; }
+.sl-wa-bubble { animation: sl-wa-pop 520ms cubic-bezier(.2,.9,.25,1.2) both; transform-origin: bottom right; }
+@keyframes sl-wa-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes sl-wa-ripple { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(1.7); opacity: 0; } }
+@keyframes sl-wa-pop { 0% { opacity: 0; transform: translateY(10px) scale(.9); } 100% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .sl-wa-btn, .sl-wa-ring, .sl-wa-bubble { animation: none; }
+  .sl-wa-ring { display: none; }
+}
