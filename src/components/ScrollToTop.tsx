@@ -37,7 +37,7 @@ export const ScrollToTop = () => {
   return (
     <>
       {isVisible && (
-        <div className="fixed bottom-6 right-6 z-50" data-aos="fade-up" data-aos-duration="300">
+        <div className="fixed bottom-[88px] right-5 z-50 sm:bottom-[104px] sm:right-8" data-aos="fade-up" data-aos-duration="300">
           <Button
             onClick={scrollToTop}
             size="icon"
