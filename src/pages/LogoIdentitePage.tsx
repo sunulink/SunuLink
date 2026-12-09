@@ -63,9 +63,9 @@ const LogoIdentitePage = () => {
   ];
 
   const mainShowcase = [
-    { id: 1, img: "/portfolio/1.png", title: "Branding industriel", category: "Identité & marque" },
-    { id: 2, img: "/portfolio/2.png", title: "Identité corporate", category: "Image professionnelle" },
-    { id: 3, img: "/portfolio/3.png", title: "Packaging design", category: "Design produit" },
+    { id: 1, img: "/opt/pages/portfolio_1.webp", title: "Branding industriel", category: "Identité & marque" },
+    { id: 2, img: "/opt/pages/portfolio_2.webp", title: "Identité corporate", category: "Image professionnelle" },
+    { id: 3, img: "/opt/pages/portfolio_3.webp", title: "Packaging design", category: "Design produit" },
     { id: 4, img: "/portfolio/MOCKUP 1 EMBALLAGE PRO.png", title: "Concept produit", category: "Packaging & création" },
   ];
 
@@ -74,7 +74,7 @@ const LogoIdentitePage = () => {
     "/portfolio/BRANDING PUB4.png",
     "/portfolio/BRANDING PUB5.png",
     "/portfolio/FLYERS 2.png",
-    "/portfolio/FLYERS.png",
+    "/opt/pages/portfolio_FLYERS.webp",
     "/portfolio/MOCKUP 2 EMBALLAGES PRO.png",
     "/portfolio/MOCKUP SACHET.png",
     "/portfolio/BOUTEILLE 2.png",
@@ -87,10 +87,10 @@ const LogoIdentitePage = () => {
     { name: "Babelle", logo: "/portfolio/Babelle-Logo-violet.png" },
     { name: "BDA Service", logo: "/portfolio/BDA-Logo-couleur.png" },
     { name: "FreshUP", logo: "/portfolio/FreshUP-Logo-couleur.png" },
-    { name: "Linguere Oil", logo: "/portfolio/Linguere_couleur.png" },
+    { name: "Linguere Oil", logo: "/opt/pages/portfolio_Linguere_couleur.webp" },
     { name: "Dykha", logo: "/portfolio/logo_couleur_dykha.png" },
     { name: "Identité originale", logo: "/portfolio/logo_or_original.png" },
-    { name: "Soso", logo: "/portfolio/Soso_logo.png" },
+    { name: "Soso", logo: "/opt/pages/portfolio_Soso_logo.webp" },
     { name: "Welli", logo: "/portfolio/Welli_logo_vert.png" },
     { name: "Zami", logo: "/portfolio/Zami_logo.png" },
     { name: "SunuLink", logo: "/portfolio/logo-sunulink.png" },

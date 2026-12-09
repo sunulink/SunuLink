@@ -237,13 +237,13 @@ export const collaborateurs = [
   { name: "Le Kossou", logo: "/opt/collaborateurs/LOGO-LE-KOSSOU.webp" },
   { name: "Agence Babelle", logo: "/opt/collaborateurs/Babelle-Logo-violet.webp" },
   { name: "BDA Services", logo: "/opt/collaborateurs/BDA-Logo-couleur.webp" },
-  { name: "Café", logo: "/opt/collaborateurs/LOGO-NATAA.webp" },
+  { name: "NATAA", logo: "/opt/collaborateurs/LOGO-NATAA.webp" },
   { name: "De Bouche Bée", logo: "/opt/collaborateurs/logo-de-bouche-bae.webp" },
   { name: "Faddeco", logo: "/opt/collaborateurs/logo-faddeco.webp" },
 
   // 6 Logos existants du dossier
   { name: "Femezon", logo: "/opt/collaborateurs/femezon-logo.webp" },
-  { name: "Miss Mbouracke", logo: "/opt/collaborateurs/LOGO-KING-MOUSSA.webp" },
+  { name: "Royal Baobab", logo: "/opt/collaborateurs/LOGO-KING-MOUSSA.webp" },
   { name: "Zami", logo: "/opt/collaborateurs/logo-zami.webp" },
   { name: "Souffle de Vie", logo: "/opt/collaborateurs/LOGO-SOFFLE-DE-VIE.webp" },
   { name: "SenHorti Group", logo: "/opt/collaborateurs/LOGO-SenHorti-Group.webp" },

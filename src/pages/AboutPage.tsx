@@ -161,7 +161,7 @@ const AboutPage = () => {
       role: "Manager & Consultante Stratégique",
       expertise: "Marketing · Communication · Développement commercial",
       image: "/img/Lena_Manager_Consultante_Strategique.PHG",
-      fallbackImage: "/img/Lena_Manager_Consultante_Strategique.PNG",
+      fallbackImage: "/opt/pages/img_Lena_Manager_Consultante_Strategique.webp",
       accent: "sunuOrange",
     },
     {
@@ -176,14 +176,14 @@ const AboutPage = () => {
       role: "Responsable Marketing & Communication",
       expertise: "Marketing · Communication",
       image: "/img/Edwige_Responsable_Marketing.png",
-      fallbackImage: "/img/Edwige_Responsable_Marketing.PNG",
+      fallbackImage: "/opt/pages/img_Edwige_Responsable_Marketing.webp",
       accent: "sunuOrange",
     },
     {
       name: "Ibrahima DIOUSSE",
       role: "Graphiste & Motion Designer",
       expertise: "Design graphique · Identité visuelle",
-      image: "/img/Ibrahima_Diousse_Designer.png",
+      image: "/opt/pages/img_Ibrahima_Diousse_Designer.webp",
       accent: "sunuBlue",
     },
     {
@@ -284,7 +284,7 @@ const AboutPage = () => {
             <div className="mb-5 flex justify-center">
               <span className="inline-flex items-center gap-2 rounded-full border border-sunuBlue/20 bg-sunuBlue/10 px-4 py-2 text-xs font-bold uppercase tracking-wider text-sunuBlue">
                 <Quote className="h-4 w-4 text-sunuOrange" />
-                Vision & Inception
+                Vision & Genèse
               </span>
             </div>
 
@@ -953,8 +953,8 @@ const AboutPage = () => {
 
                   <ul className="mt-5 flex flex-wrap justify-center gap-2.5 lg:justify-start">
                     {[
-                      { icon: Briefcase, text: "350+ projets réalisés" },
-                      { icon: Award, text: "7 ans d'expérience" },
+                      { icon: Briefcase, text: "50+ projets réalisés" },
+                      { icon: Award, text: "Approche 360°" },
                       { icon: MapPin, text: "Basés à Dakar" },
                     ].map(({ icon: Icon, text }) => (
                       <li

@@ -63,7 +63,7 @@ const mockups: MockupVisual[] = [
     id: "badge",
     title: "Badge hôtesse",
     category: "Accueil événementiel",
-    src: "/portfolio/05_Babelle-Badge-hotesse.jpg",
+    src: "/opt/pages/portfolio_05_Babelle-Badge-hotesse.webp",
     alt: "Mockup du badge hôtesse de l’Agence Babelle",
     description: "Une déclinaison de l’identité visuelle pour l’identification du personnel d’accueil.",
   },

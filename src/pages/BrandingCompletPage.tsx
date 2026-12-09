@@ -72,8 +72,8 @@ const projects: PrintProject[] = [
       "/portfolio/Linguere-oil-Post-02.jpg",
       "/portfolio/Linguere-oil-Post-03.jpg",
       "/portfolio/Linguere-oil-Post-04.jpg",
-      "/portfolio/Linguere-oil-Post-05.jpg",
-      "/portfolio/Linguere-oil-Post-06.jpg",
+      "/opt/pages/portfolio_Linguere-oil-Post-05.webp",
+      "/opt/pages/portfolio_Linguere-oil-Post-06.webp",
     ],
   },
   {
@@ -82,13 +82,13 @@ const projects: PrintProject[] = [
     category: "Soins & cosmétiques",
     description:
       "Des créations produit autour de plusieurs références de la gamme, du soin ciblé à la présentation de l’ensemble, avec une identité visuelle homogène.",
-    cover: "/portfolio/Nataa-ad1_pure-shea.jpg",
+    cover: "/opt/pages/portfolio_Nataa-ad1_pure-shea.webp",
     images: [
-      "/portfolio/Nataa-ad1_pure-shea.jpg",
-      "/portfolio/Nataa-ad2_hibiscus-glow.jpg",
-      "/portfolio/Nataa-ad3_silk-body.jpg",
-      "/portfolio/Nataa-ad4_moringa-elixir.jpg",
-      "/portfolio/Nataa-ad5_la-gamme.jpg",
+      "/opt/pages/portfolio_Nataa-ad1_pure-shea.webp",
+      "/opt/pages/portfolio_Nataa-ad2_hibiscus-glow.webp",
+      "/opt/pages/portfolio_Nataa-ad3_silk-body.webp",
+      "/opt/pages/portfolio_Nataa-ad4_moringa-elixir.webp",
+      "/opt/pages/portfolio_Nataa-ad5_la-gamme.webp",
     ],
   },
   {
@@ -120,7 +120,7 @@ const projects: PrintProject[] = [
       "/portfolio/Welli-Post-03.jpg",
       "/portfolio/Welli-Post-04.jpg",
       "/portfolio/Welli-Post-05.jpg",
-      "/portfolio/Welli-Post-06.jpg",
+      "/opt/pages/portfolio_Welli-Post-06.webp",
     ],
   },
   {
@@ -136,21 +136,21 @@ const projects: PrintProject[] = [
       "/portfolio/Zami-Post-03.jpg",
       "/portfolio/Zami-Post-04.jpg",
       "/portfolio/Zami-Post-05.jpg",
-      "/portfolio/Zami-Post-06.jpg",
+      "/opt/pages/portfolio_Zami-Post-06.webp",
     ],
   },
 ];
 
 const heroPreview = [
   { image: "/portfolio/Face-avant_Banane.jpg", title: "Packaging", note: "Banane · Moringa · Sorgho" },
-  { image: "/portfolio/Nataa-ad1_pure-shea.jpg", title: "Nataa", note: "Soins & cosmétiques" },
+  { image: "/opt/pages/portfolio_Nataa-ad1_pure-shea.webp", title: "Nataa", note: "Soins & cosmétiques" },
   { image: "/portfolio/Soso-01.jpg", title: "Soso", note: "Communication de marque" },
   { image: "/portfolio/Linguere-oil-Post-01.jpg", title: "Linguere Oil", note: "Campagne produit" },
 ];
 
 const featuredProjects = [
   { id: "packaging", image: "/portfolio/Face-avant_Moringa.jpg", title: "Packaging produit", tag: "Design packaging" },
-  { id: "nataa", image: "/portfolio/Nataa-ad1_pure-shea.jpg", title: "Nataa", tag: "Soins & cosmétiques" },
+  { id: "nataa", image: "/opt/pages/portfolio_Nataa-ad1_pure-shea.webp", title: "Nataa", tag: "Soins & cosmétiques" },
   { id: "soso", image: "/portfolio/Soso-01.jpg", title: "Soso", tag: "Communication de marque" },
   { id: "linguere-oil", image: "/portfolio/Linguere-oil-Post-01.jpg", title: "Linguere Oil", tag: "Supports de communication" },
   { id: "welli", image: "/portfolio/Welli-Post-01.jpg", title: "Welli", tag: "Campagne de marque" },

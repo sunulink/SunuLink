@@ -37,10 +37,10 @@ const projects: PrintProject[] = [
       "Une présentation de l’univers de marque d’Akhmadounah Café, de son manifeste aux différentes applications de son identité sur les tenues, le point de vente mobile et la façade.",
     images: [
       "/portfolio/Akhmadounah-Cafe_01_Ouverture.jpg",
-      "/portfolio/Akhmadounah-Cafe_02_Manifeste.jpg",
-      "/portfolio/Akhmadounah-Cafe_15_Tablier.jpg",
-      "/portfolio/Akhmadounah-Cafe_16_Charrette.jpg",
-      "/portfolio/Akhmadounah-Cafe_17_Facade.jpg",
+      "/opt/pages/portfolio_Akhmadounah-Cafe_02_Manifeste.webp",
+      "/opt/pages/portfolio_Akhmadounah-Cafe_15_Tablier.webp",
+      "/opt/pages/portfolio_Akhmadounah-Cafe_16_Charrette.webp",
+      "/opt/pages/portfolio_Akhmadounah-Cafe_17_Facade.webp",
       "/portfolio/Akhmadounah-Cafe_19_Fin.jpg",
     ],
   },
@@ -82,8 +82,8 @@ const projects: PrintProject[] = [
       "/portfolio/Linguere-oil-Post-02.jpg",
       "/portfolio/Linguere-oil-Post-03.jpg",
       "/portfolio/Linguere-oil-Post-04.jpg",
-      "/portfolio/Linguere-oil-Post-05.jpg",
-      "/portfolio/Linguere-oil-Post-06.jpg",
+      "/opt/pages/portfolio_Linguere-oil-Post-05.webp",
+      "/opt/pages/portfolio_Linguere-oil-Post-06.webp",
     ],
   },
   {
@@ -93,11 +93,11 @@ const projects: PrintProject[] = [
     description:
       "Des créations produit autour de plusieurs références de la gamme, du soin ciblé à la présentation de l’ensemble.",
     images: [
-      "/portfolio/Nataa-ad1_pure-shea.jpg",
-      "/portfolio/Nataa-ad2_hibiscus-glow.jpg",
-      "/portfolio/Nataa-ad3_silk-body.jpg",
-      "/portfolio/Nataa-ad4_moringa-elixir.jpg",
-      "/portfolio/Nataa-ad5_la-gamme.jpg",
+      "/opt/pages/portfolio_Nataa-ad1_pure-shea.webp",
+      "/opt/pages/portfolio_Nataa-ad2_hibiscus-glow.webp",
+      "/opt/pages/portfolio_Nataa-ad3_silk-body.webp",
+      "/opt/pages/portfolio_Nataa-ad4_moringa-elixir.webp",
+      "/opt/pages/portfolio_Nataa-ad5_la-gamme.webp",
     ],
   },
   {
@@ -126,7 +126,7 @@ const projects: PrintProject[] = [
       "/portfolio/Welli-Post-03.jpg",
       "/portfolio/Welli-Post-04.jpg",
       "/portfolio/Welli-Post-05.jpg",
-      "/portfolio/Welli-Post-06.jpg",
+      "/opt/pages/portfolio_Welli-Post-06.webp",
     ],
   },
   {
@@ -141,7 +141,7 @@ const projects: PrintProject[] = [
       "/portfolio/Zami-Post-03.jpg",
       "/portfolio/Zami-Post-04.jpg",
       "/portfolio/Zami-Post-05.jpg",
-      "/portfolio/Zami-Post-06.jpg",
+      "/opt/pages/portfolio_Zami-Post-06.webp",
     ],
   },
 ];
@@ -155,7 +155,7 @@ const bentoItems = [
       "col-span-2 row-span-1 min-h-0 lg:col-start-1 lg:row-start-1 lg:row-span-2",
   },
   {
-    image: "/portfolio/Nataa-ad1_pure-shea.jpg",
+    image: "/opt/pages/portfolio_Nataa-ad1_pure-shea.webp",
     title: "Nataa",
     subtitle: "Soins & cosmétiques",
     className:

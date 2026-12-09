@@ -34,31 +34,31 @@ const existingCategories: ExistingCategory[] = [
 ];
 
 const bdaImages: ImageItem[] = [
-  { src: "/portfolio/BDA-Service-01_Showroom.png", title: "Showroom", alt: "Identité BDA Service appliquée au showroom" },
-  { src: "/portfolio/BDA-Service-02_Enseigne.png", title: "Enseigne", alt: "Enseigne BDA Service" },
-  { src: "/portfolio/BDA-Service-03_Coussin.png", title: "Coussin", alt: "Application BDA Service sur un coussin" },
-  { src: "/portfolio/BDA-Service-04_Packaging.png", title: "Packaging", alt: "Packaging BDA Service" },
-  { src: "/portfolio/BDA-Service-05_Papeterie.png", title: "Papeterie", alt: "Supports de papeterie BDA Service" },
-  { src: "/portfolio/BDA-Service-06_Vehicule.png", title: "Habillage de véhicule", alt: "Habillage de véhicule BDA Service" },
-  { src: "/portfolio/BDA-Service-07_Objets-de-marque.png", title: "Objets de marque", alt: "Objets de marque BDA Service" },
-  { src: "/portfolio/BDA-Service-08_Instagram.png", title: "Communication Instagram", alt: "Déclinaison Instagram BDA Service" },
+  { src: "/opt/pages/portfolio_BDA-Service-01_Showroom.webp", title: "Showroom", alt: "Identité BDA Service appliquée au showroom" },
+  { src: "/opt/pages/portfolio_BDA-Service-02_Enseigne.webp", title: "Enseigne", alt: "Enseigne BDA Service" },
+  { src: "/opt/pages/portfolio_BDA-Service-03_Coussin.webp", title: "Coussin", alt: "Application BDA Service sur un coussin" },
+  { src: "/opt/pages/portfolio_BDA-Service-04_Packaging.webp", title: "Packaging", alt: "Packaging BDA Service" },
+  { src: "/opt/pages/portfolio_BDA-Service-05_Papeterie.webp", title: "Papeterie", alt: "Supports de papeterie BDA Service" },
+  { src: "/opt/pages/portfolio_BDA-Service-06_Vehicule.webp", title: "Habillage de véhicule", alt: "Habillage de véhicule BDA Service" },
+  { src: "/opt/pages/portfolio_BDA-Service-07_Objets-de-marque.webp", title: "Objets de marque", alt: "Objets de marque BDA Service" },
+  { src: "/opt/pages/portfolio_BDA-Service-08_Instagram.webp", title: "Communication Instagram", alt: "Déclinaison Instagram BDA Service" },
 ];
 
 const akhmadounaCafeImages: ImageItem[] = [
   {
-    src: "/portfolio/Akhmadounah-Cafe_11_Mug.jpg",
+    src: "/opt/pages/portfolio_Akhmadounah-Cafe_11_Mug.webp",
     title: "Mug personnalisé",
     alt: "Mug personnalisé Akhmadouna Café",
     description: "Produit dérivé : mug personnalisé",
   },
   {
-    src: "/portfolio/Akhmadounah-Cafe_13_Sachet.jpg",
+    src: "/opt/pages/portfolio_Akhmadounah-Cafe_13_Sachet.webp",
     title: "Sachet de café",
     alt: "Sachet de café Akhmadouna Café",
     description: "Packaging : sachet de café",
   },
   {
-    src: "/portfolio/Akhmadounah-Cafe_14_Gobelet.jpg",
+    src: "/opt/pages/portfolio_Akhmadounah-Cafe_14_Gobelet.webp",
     title: "Gobelet personnalisé",
     alt: "Gobelet personnalisé Akhmadouna Café",
     description: "Packaging : gobelet personnalisé",
@@ -66,12 +66,12 @@ const akhmadounaCafeImages: ImageItem[] = [
 ];
 
 const freshUpPackshots: ImageItem[] = [
-  { src: "/portfolio/FreshUP-Packshot_Ananas.jpg", title: "Ananas", alt: "Packshot Fresh UP saveur ananas", description: "Packshot sur fond design" },
-  { src: "/portfolio/FreshUP-Packshot_Ananas-Gingembre.jpg", title: "Ananas–Gingembre", alt: "Packshot Fresh UP ananas et gingembre", description: "Packshot sur fond design" },
-  { src: "/portfolio/FreshUP-Packshot_Bissap.jpg", title: "Bissap", alt: "Packshot Fresh UP saveur bissap", description: "Packshot sur fond design" },
-  { src: "/portfolio/FreshUP-Packshot_Fraise.jpg", title: "Fraise", alt: "Packshot Fresh UP saveur fraise", description: "Packshot sur fond design" },
+  { src: "/opt/pages/portfolio_FreshUP-Packshot_Ananas.webp", title: "Ananas", alt: "Packshot Fresh UP saveur ananas", description: "Packshot sur fond design" },
+  { src: "/opt/pages/portfolio_FreshUP-Packshot_Ananas-Gingembre.webp", title: "Ananas–Gingembre", alt: "Packshot Fresh UP ananas et gingembre", description: "Packshot sur fond design" },
+  { src: "/opt/pages/portfolio_FreshUP-Packshot_Bissap.webp", title: "Bissap", alt: "Packshot Fresh UP saveur bissap", description: "Packshot sur fond design" },
+  { src: "/opt/pages/portfolio_FreshUP-Packshot_Fraise.webp", title: "Fraise", alt: "Packshot Fresh UP saveur fraise", description: "Packshot sur fond design" },
   { src: "/portfolio/FreshUP-Packshot_Mangue.jpg", title: "Mangue", alt: "Packshot Fresh UP saveur mangue", description: "Packshot sur fond design" },
-  { src: "/portfolio/FreshUP-Packshot_Orange.jpg", title: "Orange", alt: "Packshot Fresh UP saveur orange", description: "Packshot sur fond design" },
+  { src: "/opt/pages/portfolio_FreshUP-Packshot_Orange.webp", title: "Orange", alt: "Packshot Fresh UP saveur orange", description: "Packshot sur fond design" },
 ];
 
 const freshUpFlavors = [
@@ -93,19 +93,19 @@ const freshUpFlavors = [
       { src: "/portfolio/FreshUP-Fraise_face.png", title: "Face", alt: "Fresh UP fraise — vue de face", transparent: true },
       { src: "/portfolio/FreshUP-Fraise_dos.png", title: "Dos", alt: "Fresh UP fraise — vue arrière", transparent: true },
       { src: "/portfolio/FreshUP-Fraise_face_givree.png", title: "Face givrée", alt: "Fresh UP fraise — face givrée", transparent: true },
-      { src: "/portfolio/FreshUP-Fraise_trois-quarts-droite.png", title: "Trois-quarts droite", alt: "Fresh UP fraise — vue trois-quarts droite", transparent: true },
-      { src: "/portfolio/FreshUP-Fraise_trois-quarts-gauche.png", title: "Trois-quarts gauche", alt: "Fresh UP fraise — vue trois-quarts gauche", transparent: true },
+      { src: "/opt/pages/portfolio_FreshUP-Fraise_trois-quarts-droite.webp", title: "Trois-quarts droite", alt: "Fresh UP fraise — vue trois-quarts droite", transparent: true },
+      { src: "/opt/pages/portfolio_FreshUP-Fraise_trois-quarts-gauche.webp", title: "Trois-quarts gauche", alt: "Fresh UP fraise — vue trois-quarts gauche", transparent: true },
     ],
   },
   {
     id: "mangue",
     label: "Mangue",
     images: [
-      { src: "/portfolio/FreshUP-Mangue_face.png", title: "Face", alt: "Fresh UP mangue — vue de face", transparent: true },
-      { src: "/portfolio/FreshUP-Mangue_dos.png", title: "Dos", alt: "Fresh UP mangue — vue arrière", transparent: true },
-      { src: "/portfolio/FreshUP-Mangue_face_givree.png", title: "Face givrée", alt: "Fresh UP mangue — face givrée", transparent: true },
-      { src: "/portfolio/FreshUP-Mangue_trois-quarts-droite.png", title: "Trois-quarts droite", alt: "Fresh UP mangue — vue trois-quarts droite", transparent: true },
-      { src: "/portfolio/FreshUP-Mangue_trois-quarts-gauche.png", title: "Trois-quarts gauche", alt: "Fresh UP mangue — vue trois-quarts gauche", transparent: true },
+      { src: "/opt/pages/portfolio_FreshUP-Mangue_face.webp", title: "Face", alt: "Fresh UP mangue — vue de face", transparent: true },
+      { src: "/opt/pages/portfolio_FreshUP-Mangue_dos.webp", title: "Dos", alt: "Fresh UP mangue — vue arrière", transparent: true },
+      { src: "/opt/pages/portfolio_FreshUP-Mangue_face_givree.webp", title: "Face givrée", alt: "Fresh UP mangue — face givrée", transparent: true },
+      { src: "/opt/pages/portfolio_FreshUP-Mangue_trois-quarts-droite.webp", title: "Trois-quarts droite", alt: "Fresh UP mangue — vue trois-quarts droite", transparent: true },
+      { src: "/opt/pages/portfolio_FreshUP-Mangue_trois-quarts-gauche.webp", title: "Trois-quarts gauche", alt: "Fresh UP mangue — vue trois-quarts gauche", transparent: true },
     ],
   },
 ] as const;
