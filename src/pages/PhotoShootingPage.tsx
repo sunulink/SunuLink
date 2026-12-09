@@ -162,7 +162,7 @@ const PhotoShootingPage = () => {
                   <img src="/portfolio/image-photographie3.jpg" alt="Réalisation photographique SunuLink" className="h-full w-full object-cover" loading="eager" />
                 </div>
                 <div className="col-span-5 overflow-hidden rounded-2xl border-4 border-white bg-slate-100 shadow-lg ring-1 ring-sunuOrange/30">
-                  <img src="/portfolio/image-photographie10.jpg" alt="Shooting lifestyle et corporate" className="h-full w-full object-cover" loading="eager" />
+                  <img src="/opt/pages/portfolio_image-photographie10.webp" alt="Shooting lifestyle et corporate" className="h-full w-full object-cover" loading="eager" />
                 </div>
                 <div className="col-span-5 overflow-hidden rounded-2xl border-4 border-white bg-slate-100 shadow-lg ring-1 ring-sunuBlue/20">
                   <img src="/portfolio/image-photographie14.jpg" alt="Photographie de la galerie SunuLink" className="h-full w-full object-cover" loading="eager" />

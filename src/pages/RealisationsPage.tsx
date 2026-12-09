@@ -226,7 +226,7 @@ const RealisationsPage = () => {
               </div>
 
               <h1 className="mb-5 text-3xl font-black leading-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
-                Des projets variés,
+                Des projets variés,{" "}
                 <br className="hidden sm:block" />
                 <span className="text-[#F59C27]">
                   une passion commune.
@@ -449,13 +449,17 @@ const RealisationsPage = () => {
                 </h2>
 
                 <blockquote className="text-lg italic leading-relaxed text-slate-700 sm:text-xl">
-                  « La qualité, la rapidité et le professionnalisme sont les
-                  forces les plus souvent citées. »
+                  « Leur approche professionnelle, leur écoute et leur
+                  compréhension de nos besoins nous ont permis de mieux
+                  valoriser notre identité et notre positionnement. »
                 </blockquote>
+                <p className="mt-4 text-sm font-extrabold uppercase tracking-wider text-[#1178B7]">
+                  BDA Service · Client de SunuLink Consulting
+                </p>
 
                 <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                   <Link
-                    to="/contact"
+                    to="/temoignages/nouveau"
                     className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#1178B7] px-7 py-3 font-extrabold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-[#F59C27] focus:outline-none focus:ring-4 focus:ring-[#F59C27]/40"
                   >
                     <Quote size={18} />

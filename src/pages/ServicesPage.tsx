@@ -24,7 +24,7 @@ const SUNU_ORANGE = "#F59C27";
 const services = [
   {
     icon: Briefcase,
-    title: "Stratégie & Consulting",
+    title: "Stratégie & Conseil",
     description:
       "Clarifiez votre positionnement, vos priorités et votre plan d’action pour faire avancer votre activité avec méthode.",
     offerings: [

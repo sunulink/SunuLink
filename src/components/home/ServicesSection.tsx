@@ -9,7 +9,7 @@ export const ServicesSection = () => {
       <div
         className="pointer-events-none absolute inset-0 z-0 h-full w-full mix-blend-overlay opacity-10"
         style={{
-          backgroundImage: `url("/noise.png")`,
+          backgroundImage: `url("/opt/noise.webp")`,
           backgroundRepeat: "repeat",
           backgroundSize: "200px",
         }}
