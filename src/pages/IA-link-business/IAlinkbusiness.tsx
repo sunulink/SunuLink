@@ -171,17 +171,19 @@ const IAlinkbusiness = () => {
 
       <main className="pt-0">
         {/* HERO LINK IA BUSINESS */}
-        <section className="relative w-full overflow-hidden bg-[#0B4D78]">
+        <section className="relative w-full overflow-hidden bg-[#1268B0]">
           <div className="relative w-full pt-10 sm:pt-0">
             <img
-              src="/img/hero-link-ia-business-officiel.PNG"
-              alt="Présentation des offres Link IA Business"
+              src="/opt/hero-link-ia-business-packs.webp"
+              alt="Les trois packs Link IA Business : Start, Growth et Transformation"
+              width={1390}
+              height={620}
               loading="eager"
               fetchPriority="high"
-              className="block h-auto w-full object-contain object-center"
+              className="mx-auto block h-auto w-full max-w-[1760px] object-contain object-center"
               onError={() => {
                 console.error(
-                  "Impossible de charger /img/hero-link-ia-business-officiel.PNG"
+                  "Impossible de charger /opt/hero-link-ia-business-packs.webp"
                 );
               }}
             />
