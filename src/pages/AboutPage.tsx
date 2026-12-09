@@ -193,6 +193,13 @@ const AboutPage = () => {
       image: "/img/Marietou_Diouf_Assistante_Admi_Comm.JPG",
       accent: "sunuOrange",
     },
+    {
+      name: "Alassane Ibrahima SAM",
+      role: "Community Manager",
+      expertise: "Analyse et reporting · Publicité et visibilité digitale",
+      image: "/img/profil_alassane.jpg",
+      accent: "sunuBlue",
+    },
   ];
 
   const whyChooseUs = [
