@@ -175,7 +175,7 @@ const AboutPage = () => {
       name: "Edwige Aimée DIATTA",
       role: "Responsable Marketing & Communication",
       expertise: "Marketing · Communication",
-      image: "/img/Edwige_Responsable_Marketing.png",
+      image: "/opt/pages/img_Edwige_Responsable_Marketing.webp",
       fallbackImage: "/opt/pages/img_Edwige_Responsable_Marketing.webp",
       accent: "sunuOrange",
     },

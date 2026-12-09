@@ -76,28 +76,6 @@ const freshUpPackshots: ImageItem[] = [
 
 const freshUpFlavors = [
   {
-    id: "ananas",
-    label: "Ananas",
-    images: [
-      { src: "/portfolio/FreshUP-Ananas_face.png", title: "Face", alt: "Fresh UP ananas — vue de face", transparent: true },
-      { src: "/portfolio/FreshUP-Ananas_dos.png", title: "Dos", alt: "Fresh UP ananas — vue arrière", transparent: true },
-      { src: "/portfolio/FreshUP-Ananas_face_givree.png", title: "Face givrée", alt: "Fresh UP ananas — face givrée", transparent: true },
-      { src: "/portfolio/FreshUP-Ananas_trois-quarts-droite.png", title: "Trois-quarts droite", alt: "Fresh UP ananas — vue trois-quarts droite", transparent: true },
-      { src: "/portfolio/FreshUP-Ananas_trois-quarts-gauche.png", title: "Trois-quarts gauche", alt: "Fresh UP ananas — vue trois-quarts gauche", transparent: true },
-    ],
-  },
-  {
-    id: "fraise",
-    label: "Fraise",
-    images: [
-      { src: "/portfolio/FreshUP-Fraise_face.png", title: "Face", alt: "Fresh UP fraise — vue de face", transparent: true },
-      { src: "/portfolio/FreshUP-Fraise_dos.png", title: "Dos", alt: "Fresh UP fraise — vue arrière", transparent: true },
-      { src: "/portfolio/FreshUP-Fraise_face_givree.png", title: "Face givrée", alt: "Fresh UP fraise — face givrée", transparent: true },
-      { src: "/opt/pages/portfolio_FreshUP-Fraise_trois-quarts-droite.webp", title: "Trois-quarts droite", alt: "Fresh UP fraise — vue trois-quarts droite", transparent: true },
-      { src: "/opt/pages/portfolio_FreshUP-Fraise_trois-quarts-gauche.webp", title: "Trois-quarts gauche", alt: "Fresh UP fraise — vue trois-quarts gauche", transparent: true },
-    ],
-  },
-  {
     id: "mangue",
     label: "Mangue",
     images: [
@@ -108,10 +86,18 @@ const freshUpFlavors = [
       { src: "/opt/pages/portfolio_FreshUP-Mangue_trois-quarts-gauche.webp", title: "Trois-quarts gauche", alt: "Fresh UP mangue — vue trois-quarts gauche", transparent: true },
     ],
   },
+  {
+    id: "fraise",
+    label: "Fraise",
+    images: [
+      { src: "/opt/pages/portfolio_FreshUP-Fraise_trois-quarts-droite.webp", title: "Trois-quarts droite", alt: "Fresh UP fraise — vue trois-quarts droite", transparent: true },
+      { src: "/opt/pages/portfolio_FreshUP-Fraise_trois-quarts-gauche.webp", title: "Trois-quarts gauche", alt: "Fresh UP fraise — vue trois-quarts gauche", transparent: true },
+    ],
+  },
 ] as const;
 
 const freshUpRange: ImageItem = {
-  src: "/portfolio/FreshUP-Gamme_complete.jpg",
+  src: "/opt/pages/portfolio_FreshUP-Gamme_complete.webp",
   title: "Fresh UP — gamme complète",
   alt: "Visuel horizontal présentant les six canettes Fresh UP",
   description: "Les six canettes de la gamme réunies dans un seul visuel.",
@@ -187,7 +173,7 @@ function WideCollectionCard({ image, label, meta, onOpen }: { image: ImageItem; 
 const DesignPackagingPage = () => {
   const [selectedImg, setSelectedImg] = useState<SelectedImage>(null);
   const [activeCategory, setActiveCategory] = useState("Tous");
-  const [activeFlavor, setActiveFlavor] = useState<(typeof freshUpFlavors)[number]["id"]>("ananas");
+  const [activeFlavor, setActiveFlavor] = useState<(typeof freshUpFlavors)[number]["id"]>("mangue");
 
   const allCategories = useMemo(
     () => ["Tous", "Akhmadouna Café", ...existingCategories.map((category) => category.name), "BDA Service", "Fresh UP", "GIE Telemack"],
@@ -325,7 +311,7 @@ const DesignPackagingPage = () => {
                   <div className="mb-6 max-w-3xl">
                     <span className="mb-2 inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.16em] text-[#F59C27]"><Layers3 size={15} aria-hidden="true" /> Vues produit détaillées</span>
                     <h3 id="freshup-title" className="text-xl font-black leading-tight text-[#1178B7] sm:text-2xl">Explorer chaque canette sous différents angles</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">Ces PNG détourés présentent les canettes sans arrière-plan. Choisissez une saveur pour découvrir les cinq vues disponibles : face, dos, face givrée et vues trois-quarts.</p>
+                    <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">Ces PNG détourés présentent les canettes sans arrière-plan. Choisissez une saveur pour découvrir ses vues : face, dos, face givrée et trois-quarts.</p>
                   </div>
                   <div className="mb-6 flex flex-wrap gap-2" role="group" aria-label="Choisir une saveur Fresh UP">
                     {freshUpFlavors.map((flavor) => (
