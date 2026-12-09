@@ -27,7 +27,7 @@ const BoostMyPubPage = () => {
       duration: "Engagement : 3 mois recommandé",
       price: "450 000 FCFA",
       period: "/ mois",
-      tagline: "Lancer sa communication proprement et efficacement.",
+      tagline: "Lancer sa communication avec méthode et efficacité.",
       description:
         "Le Pack Teranga accompagne les entreprises souhaitant construire une présence digitale professionnelle avec une communication claire, régulière et cohérente.",
       icon: Sparkles,
@@ -35,7 +35,7 @@ const BoostMyPubPage = () => {
       recommended: false,
       features: [
         "Mini stratégie digitale",
-        "Création contenus premium",
+        "Création de contenus",
         "Gestion Facebook & Instagram",
         "Calendrier éditorial",
         "Reporting mensuel",
@@ -52,13 +52,13 @@ const BoostMyPubPage = () => {
         "Une solution destinée aux entreprises souhaitant développer leur visibilité, renforcer leur image et construire une audience engagée.",
       icon: Star,
       recommended: true,
-      badge: "Le plus choisi",
+      badge: "Recommandé",
       features: [
         "Stratégie marketing avancée",
-        "Création contenus premium",
+        "Production de contenus premium",
         "Gestion multi-réseaux",
-        "Shooting contenu",
-        "Publicité digitale",
+        "Shooting photo & vidéo",
+        "Campagnes sponsorisées",
       ],
     },
     {
@@ -74,11 +74,11 @@ const BoostMyPubPage = () => {
       badge: "Premium",
       recommended: false,
       features: [
-        "Direction marketing",
-        "Production intensive",
-        "Gestion complète réseaux sociaux",
-        "Automatisation",
-        "KPI avancés",
+        "Direction marketing externalisée",
+        "Production de contenus intensive",
+        "Gestion complète des réseaux sociaux",
+        "Automatisation marketing",
+        "Tableau de bord KPI",
       ],
     },
   ];

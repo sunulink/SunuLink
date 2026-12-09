@@ -18,9 +18,9 @@ const PackpubIA = () => {
       features: [
         "Audit IA",
         "CRM simple",
-        "Automatisation tâches",
+        "Automatisation des tâches",
         "Assistant IA",
-        "Formation équipe",
+        "Formation de l'équipe",
       ],
     },
     {
@@ -38,8 +38,8 @@ const PackpubIA = () => {
         "CRM avancé",
         "Marketing automation",
         "Chatbot intelligent",
-        "Analyse données",
-        "Process automatisés",
+        "Analyse des données",
+        "Processus automatisés",
       ],
     },
     {
@@ -56,9 +56,9 @@ const PackpubIA = () => {
       features: [
         "Audit IA 360°",
         "Stratégie IA",
-        "Transformation processus",
+        "Transformation des processus",
         "Data & KPI",
-        "Accompagnement direction",
+        "Accompagnement de la direction",
       ],
     },
   ];

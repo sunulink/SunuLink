@@ -21,7 +21,7 @@ const packsData = [
     name: "PACK TERANGA",
     duration: "Engagement : 3 mois recommandé",
     price: "450 000 FCFA / mois",
-    tagline: "Lancer sa communication proprement et efficacement.",
+    tagline: "Lancer sa communication avec méthode et efficacité.",
     description:
       "Le Pack Teranga accompagne les entreprises souhaitant construire une présence digitale professionnelle avec une communication claire, régulière et cohérente.",
     icon: Sparkles,
@@ -153,7 +153,7 @@ const BoostMyPubDetailPage = () => {
                 {pack.recommended && (
                   <span className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#F59C27]/50 bg-[#F59C27]/15 px-3 py-1.5 text-xs font-bold text-white sm:text-sm">
                     <Star className="h-3.5 w-3.5 fill-[#FFC36E] text-[#FFC36E]" />
-                    Le plus choisi
+                    Recommandé
                   </span>
                 )}
 

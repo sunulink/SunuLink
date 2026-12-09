@@ -121,7 +121,7 @@ export const packsPub: Pack[] = [
     duration: "Engagement recommandé : 3 mois",
     price: "450 000 FCFA",
     period: "/ mois",
-    tagline: "Lancer sa communication proprement et efficacement.",
+    tagline: "Lancer sa communication avec méthode et efficacité.",
     description: "Le Pack Teranga accompagne les entreprises souhaitant construire une présence digitale professionnelle avec une communication claire, régulière et cohérente.",
     icon: "sparkles",
     gradient: "from-blue-500 to-cyan-500",
@@ -129,7 +129,7 @@ export const packsPub: Pack[] = [
     badge: "Débuter",
     features: [
       "Mini stratégie digitale",
-      "Création de contenus premium",
+      "Création de contenus",
       "Gestion Facebook & Instagram",
       "Calendrier éditorial",
       "Reporting mensuel"
@@ -147,13 +147,13 @@ export const packsPub: Pack[] = [
     gradient: "from-orange-500 to-yellow-500",
     buttonColor: "bg-orange-500 hover:bg-orange-600",
     recommended: true,
-    badge: "Le plus choisi",
+    badge: "Recommandé",
     features: [
       "Stratégie marketing avancée",
-      "Création de contenus premium",
+      "Production de contenus premium",
       "Gestion multi-réseaux",
-      "Shooting contenu",
-      "Publicité digitale"
+      "Shooting photo & vidéo",
+      "Campagnes sponsorisées"
     ]
   },
   {
@@ -169,11 +169,11 @@ export const packsPub: Pack[] = [
     buttonColor: "bg-purple-600 hover:bg-purple-700",
     badge: "Premium",
     features: [
-      "Direction marketing",
-      "Production intensive",
-      "Gestion complète réseaux sociaux",
-      "Automatisation",
-      "KPI avancés"
+      "Direction marketing externalisée",
+      "Production de contenus intensive",
+      "Gestion complète des réseaux sociaux",
+      "Automatisation marketing",
+      "Tableau de bord KPI"
     ]
   }
 ];
@@ -295,7 +295,7 @@ export const packsIA: Pack[] = [
       "CRM simple",
       "Automatisation des tâches",
       "Assistant IA",
-      "Formation équipe"
+      "Formation de l'équipe"
     ]
   },
   {
@@ -335,9 +335,9 @@ export const packsIA: Pack[] = [
     features: [
       "Audit IA 360°",
       "Stratégie IA",
-      "Transformation processus",
+      "Transformation des processus",
       "Data & KPI",
-      "Accompagnement direction"
+      "Accompagnement de la direction"
     ]
   }
 ];
