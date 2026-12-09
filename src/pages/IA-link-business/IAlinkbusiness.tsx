@@ -172,7 +172,7 @@ const IAlinkbusiness = () => {
       <main className="pt-0">
         {/* HERO LINK IA BUSINESS */}
         <section className="relative w-full overflow-hidden bg-[#1268B0]">
-          <div className="relative w-full pt-10 sm:pt-0">
+          <div className="relative w-full pt-[76px] sm:pt-20">
             <img
               src="/opt/hero-link-ia-business-packs.webp"
               alt="Les trois packs Link IA Business : Start, Growth et Transformation"
@@ -189,7 +189,7 @@ const IAlinkbusiness = () => {
             />
 
             {/* Badge en haut à gauche */}
-            <div className="absolute left-3 top-2 z-10 sm:left-5 sm:top-5 md:left-6 md:top-6 lg:left-8 lg:top-7">
+            <div className="absolute left-3 top-[88px] z-10 sm:left-5 sm:top-24 md:left-6 lg:left-8 lg:top-[100px]">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-[#1178B7]/20 bg-white/95 px-2.5 py-1.5 text-[9px] font-extrabold uppercase tracking-[0.06em] text-[#1178B7] shadow-sm min-[380px]:text-[10px] sm:gap-2 sm:px-4 sm:py-2 sm:text-xs md:text-sm">
                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F59C27] sm:h-2 sm:w-2" />
                 Intelligence artificielle & automatisation
