@@ -52,7 +52,7 @@ export const heroImages: HeroImage[] = [
     // type: "cover",
     // text: "Nous intégrons l'IA au service de votre efficacité et créativité. Nos solutions intelligentes optimisent vos performances et enrichissent votre stratégie.",
 
-    src: "/portfolio/Portrait_festif_au_bureau.png",
+    src: "/portfolio/festive_portrait_scene.png",
     alt: "Nouvelle image du Hero",
     type: "cover",
     text: "Nous intégrons l'IA au service de votre efficacité et créativité. Nos solutions intelligentes optimisent vos performances et enrichissent votre stratégie.",
