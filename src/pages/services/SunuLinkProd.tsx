@@ -495,7 +495,7 @@ const SunuLinkProd = () => {
     {
       id: 1,
       title: "Corporate Showcase & Branding",
-      client: "SunuLink",
+      client: "SunuLink Consulting",
       category: "Corporate",
       thumbnail: `https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&q=80&w=800&v=${cacheBuster}`,
       videoPath: `/portfolio/video-corporate.mp4?v=${cacheBuster}`
