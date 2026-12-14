@@ -93,7 +93,7 @@ const LogoIdentitePage = () => {
     { name: "Soso", logo: "/opt/pages/portfolio_Soso_logo.webp" },
     { name: "Welli", logo: "/portfolio/Welli_logo_vert.png" },
     { name: "Zami", logo: "/portfolio/Zami_logo.png" },
-    { name: "SunuLink", logo: "/portfolio/logo-sunulink.png" },
+    { name: "SunuLink Consulting", logo: "/portfolio/logo-sunulink.png" },
     { name: "Sarataa", logo: "/portfolio/logo-sarataa.png" },
     { name: "Telemarck", logo: "/portfolio/logo-telemarck.png" },
     { name: "Café Délices", logo: "/portfolio/logo-cafe.png" },
