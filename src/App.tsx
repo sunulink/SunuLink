@@ -3,6 +3,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import type { ComponentType, ReactNode } from "react";
 import { useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
@@ -80,7 +81,13 @@ import FormulaireTemoignage from "@/components/temoignages/FormulaireTemoignage"
 
 const queryClient = new QueryClient();
 
-const App = () => {
+type RouterLike = ComponentType<{ children?: ReactNode } & Record<string, unknown>>;
+
+// Le routeur est injectable : BrowserRouter dans le navigateur,
+// StaticRouter au build (src/entry-server.tsx) pour pré-rendre le HTML de chaque page.
+type AppProps = { router?: RouterLike; routerProps?: Record<string, unknown> };
+
+const App = ({ router: Router = BrowserRouter as RouterLike, routerProps = {} }: AppProps) => {
   useEffect(() => {
     AOS.init({
       duration: 800,
@@ -96,7 +103,7 @@ const App = () => {
         <Toaster />
         <Sonner />
 
-        <BrowserRouter>
+        <Router {...routerProps}>
           <ScrollToTop />
           <Seo />
           <CookieConsent />
@@ -292,7 +299,7 @@ const App = () => {
               element={<NotFound />}
             />
           </Routes>
-        </BrowserRouter>
+        </Router>
       </TooltipProvider>
     </QueryClientProvider>
   );

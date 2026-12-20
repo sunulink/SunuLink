@@ -253,7 +253,7 @@ export const collaborateurs = [
   { name: "Zami", logo: "/opt/collaborateurs/logo-zami.webp" },
   { name: "Souffle de Vie", logo: "/opt/collaborateurs/LOGO-SOFFLE-DE-VIE.webp" },
   { name: "SenHorti Group", logo: "/opt/collaborateurs/LOGO-SenHorti-Group.webp" },
-  { name: "FREHUP", logo: "/opt/collaborateurs/LOGO-FREHUP.webp" }
+  { name: "FreshUP", logo: "/opt/collaborateurs/LOGO-FREHUP.webp" }
 ];
 
 export const portfolioImages = [
