@@ -378,7 +378,7 @@ const RealisationsPage = () => {
                                 : "bg-white"
                             }`}
                           />
-                          Portfolio SunuLink
+                          Portfolio SunuLink Consulting
                         </span>
                       </div>
 

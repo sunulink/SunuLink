@@ -252,7 +252,7 @@ const SunuLinkProd = () => {
       resetForm();
       setSubmitStatus({
         type: "success",
-        message: "Votre demande a bien été envoyée. Un conseiller SunuLink vous répondra sous 24h à 48h ouvrées.",
+        message: "Votre demande a bien été envoyée. Un conseiller SunuLink Consulting vous répondra sous 24h à 48h ouvrées.",
       });
     } catch (error: any) {
       console.error("❌ ERREUR EMAILJS SUNULINK PROD");
@@ -1081,7 +1081,7 @@ const SunuLinkProd = () => {
                     <option value="dynamique">Dynamique</option>
                     <option value="emotionnel">Émotionnel</option>
                     <option value="storytelling">Storytelling</option>
-                    <option value="recommander">À recommander par SunuLink</option>
+                    <option value="recommander">À recommander par SunuLink Consulting</option>
                   </select>
                 </div>
 

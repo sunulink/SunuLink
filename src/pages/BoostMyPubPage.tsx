@@ -337,7 +337,7 @@ const BoostMyPubPage = () => {
                 Votre prochain défi
               </p>
               <h2 className="mx-auto mb-4 max-w-4xl text-2xl font-black leading-tight sm:text-3xl">
-                Transformez votre communication et votre croissance avec SunuLink.
+                Transformez votre communication et votre croissance avec SunuLink Consulting.
               </h2>
               <p className="mx-auto mb-7 max-w-2xl text-sm leading-relaxed text-white/85 sm:text-base md:text-lg">
                 Choisissez la solution adaptée à vos objectifs et bénéficiez

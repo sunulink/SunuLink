@@ -211,7 +211,7 @@ const DesignPackagingPage = () => {
           <div className="pointer-events-none absolute -bottom-24 left-[8%] h-56 w-56 rounded-full bg-[#F59C27]/10 blur-3xl" aria-hidden="true" />
           <div className="relative mx-auto max-w-7xl text-center">
             <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#F59C27]/30 bg-white/80 px-4 py-2 text-xs font-extrabold uppercase tracking-[0.18em] text-[#1178B7] shadow-sm">
-              <Package size={16} className="text-[#F59C27]" aria-hidden="true" /> Portfolio créatif SunuLink
+              <Package size={16} className="text-[#F59C27]" aria-hidden="true" /> Portfolio créatif SunuLink Consulting
             </span>
             <h1 className="mx-auto max-w-5xl text-3xl font-black uppercase leading-tight tracking-tight text-[#1178B7] sm:text-4xl md:text-5xl lg:text-6xl">
               Design produit & <span className="text-[#F59C27]">packaging</span>

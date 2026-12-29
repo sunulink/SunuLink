@@ -151,7 +151,7 @@ const ServicesPage = () => {
 
               <p className="mb-5 max-w-2xl text-sm leading-relaxed text-white/95 sm:text-base md:text-lg">
                 De la stratégie à la création, du digital à l’événementiel et
-                à la production audiovisuelle : SunuLink vous accompagne avec
+                à la production audiovisuelle : SunuLink Consulting vous accompagne avec
                 des solutions adaptées à vos objectifs.
               </p>
 
@@ -563,7 +563,7 @@ const ServicesPage = () => {
           <div className="mx-auto max-w-7xl">
             <div className="mx-auto mb-12 max-w-2xl text-center">
               <p className="mb-3 text-sm font-extrabold uppercase tracking-[0.2em] text-[#F59C27]">
-                Pourquoi SunuLink ?
+                Pourquoi SunuLink Consulting ?
               </p>
 
               <h2 className="text-3xl font-black text-[#1178B7] md:text-4xl">

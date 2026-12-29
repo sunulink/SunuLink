@@ -603,7 +603,7 @@ const BlogPage = () => {
 
               <h2 className="mt-3 text-3xl font-black tracking-tight text-[#1178B7] sm:text-4xl md:text-5xl">
                 LA BIBLIOTHÈQUE{" "}
-                <span className="text-sunuBlue">STRATÉGIQUE SUNULINK</span>
+                <span className="text-sunuBlue">STRATÉGIQUE SUNULINK CONSULTING</span>
               </h2>
 
               <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-gray-600 sm:text-lg">

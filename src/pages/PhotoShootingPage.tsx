@@ -172,7 +172,7 @@ const PhotoShootingPage = () => {
                 </div>
                 <div className="col-span-7 flex items-center justify-between gap-4 rounded-2xl border-2 border-sunuBlue/15 bg-white p-4 shadow-lg sm:p-5">
                   <div>
-                    <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-sunuBlue">Le regard SunuLink</p>
+                    <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-sunuBlue">Le regard SunuLink Consulting</p>
                     <p className="mt-1 text-sm font-semibold text-slate-600 sm:text-base">L’image au service de votre histoire.</p>
                   </div>
                   <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-sunuOrange text-white shadow-md shadow-sunuOrange/25">

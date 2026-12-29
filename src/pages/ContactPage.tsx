@@ -63,7 +63,7 @@ const ContactPage = () => {
 
               <p className="max-w-2xl text-base leading-relaxed text-white/95 sm:text-lg md:text-xl">
                 Une question, une idée, un besoin en communication ou un
-                projet à concrétiser ? Parlons-en. L’équipe SunuLink est
+                projet à concrétiser ? Parlons-en. L’équipe SunuLink Consulting est
                 prête à échanger avec vous pour identifier la solution
                 adaptée à vos objectifs.
               </p>

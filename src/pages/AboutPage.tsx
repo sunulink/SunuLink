@@ -567,7 +567,7 @@ const AboutPage = () => {
             <div className="mx-auto mb-12 max-w-4xl md:mb-16">
               <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-sunuBlue/20 bg-sunuBlue/10 px-4 py-2 text-xs font-bold uppercase tracking-wider text-sunuBlue">
                 <Users className="h-4 w-4 text-sunuOrange" />
-                Équipe SunuLink
+                Équipe SunuLink Consulting
               </span>
 
               <h2
@@ -579,7 +579,7 @@ const AboutPage = () => {
 
               <p className="text-base leading-relaxed text-gray-600 sm:text-xl">
                 Derrière chaque mission, des expertises et des personnalités.
-                Chez SunuLink, nous réunissons des profils complémentaires
+                Chez SunuLink Consulting, nous réunissons des profils complémentaires
                 autour d’une même ambition : transformer les enjeux de nos
                 clients en solutions concrètes, pertinentes et durables.
               </p>
@@ -861,7 +861,7 @@ const AboutPage = () => {
           <div className="container relative z-10 mx-auto max-w-7xl text-center">
             <span className="mb-4 inline-flex items-center gap-2 rounded-full border border-[#1178B7]/15 bg-white px-4 py-2 text-xs font-extrabold uppercase tracking-[0.16em] text-[#1178B7] shadow-sm">
               <CheckCircle className="h-4 w-4 text-[#F59C27]" />
-              La différence SunuLink
+              La différence SunuLink Consulting
             </span>
 
             <h2

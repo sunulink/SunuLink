@@ -25,13 +25,13 @@ const youtubeVideos: YouTubeVideo[] = [
   { title: "Identité visuelle et univers de marque", client: "Cas client · NATAA", url: "https://www.youtube.com/shorts/z_wX4tXqE-c", vertical: true },
   { title: "La fraîcheur qui suit ton rythme", client: "Spot publicitaire · FreshUP", url: "https://www.youtube.com/shorts/RVuSIJHn_GM", vertical: true },
   { title: "Octobre rose", client: "Campagne de sensibilisation", url: "https://www.youtube.com/shorts/9rx2wN20fKQ", vertical: true },
-  { title: "Plus qu'un lien : un levier de Progrès, d'Impact et de Confiance", client: "Film de marque · SunuLink", url: "https://www.youtube.com/shorts/rao_B4uOEHc", vertical: true },
-  { title: "Découvrez les 6 services de SunuLink Consulting", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/rAWVxxwvgqc", vertical: true },
-  { title: "Branding & identité visuelle", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/4RIvCcVhzrE", vertical: true },
-  { title: "Digital, web & référencement", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/dkoBrLf8WJw", vertical: true },
-  { title: "Création visuelle & contenus publicitaires", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/4BWryKjCU88", vertical: true },
-  { title: "Link IA Business", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/o3OGxB09wcw", vertical: true },
-  { title: "Boost My Pub", client: "Motion design · SunuLink", url: "https://www.youtube.com/shorts/kQYqjJNMG5U", vertical: true },
+  { title: "Plus qu'un lien : un levier de Progrès, d'Impact et de Confiance", client: "Film de marque · SunuLink Consulting", url: "https://www.youtube.com/shorts/rao_B4uOEHc", vertical: true },
+  { title: "Découvrez les 6 services de SunuLink Consulting", client: "Motion design · SunuLink Consulting", url: "https://www.youtube.com/shorts/rAWVxxwvgqc", vertical: true },
+  { title: "Branding & identité visuelle", client: "Motion design · SunuLink Consulting", url: "https://www.youtube.com/shorts/4RIvCcVhzrE", vertical: true },
+  { title: "Digital, web & référencement", client: "Motion design · SunuLink Consulting", url: "https://www.youtube.com/shorts/dkoBrLf8WJw", vertical: true },
+  { title: "Création visuelle & contenus publicitaires", client: "Motion design · SunuLink Consulting", url: "https://www.youtube.com/shorts/4BWryKjCU88", vertical: true },
+  { title: "Link IA Business", client: "Motion design · SunuLink Consulting", url: "https://www.youtube.com/shorts/o3OGxB09wcw", vertical: true },
+  { title: "Boost My Pub", client: "Motion design · SunuLink Consulting", url: "https://www.youtube.com/shorts/kQYqjJNMG5U", vertical: true },
 ];
 
 function getYouTubeId(url: string): string | null {

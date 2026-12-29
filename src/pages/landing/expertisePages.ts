@@ -112,7 +112,7 @@ export const expertisePages: ExpertisePage[] = [
       },
       {
         q: "En quoi un cabinet de conseil est-il différent d'une agence ?",
-        a: "Le conseil définit la direction : stratégie, priorités et organisation. L'agence produit les actions. SunuLink réunit les deux pour éviter les plans qui restent sur le papier.",
+        a: "Le conseil définit la direction : stratégie, priorités et organisation. L'agence produit les actions. SunuLink Consulting réunit les deux pour éviter les plans qui restent sur le papier.",
       },
       {
         q: "Intervenez-vous en dehors du Sénégal ?",
@@ -389,7 +389,7 @@ export const expertisePages: ExpertisePage[] = [
       },
       {
         q: "How is a consulting firm different from an agency?",
-        a: "Consulting sets the direction: strategy, priorities and organisation. An agency delivers the actions. SunuLink combines both so plans do not stay on paper.",
+        a: "Consulting sets the direction: strategy, priorities and organisation. An agency delivers the actions. SunuLink Consulting combines both so plans do not stay on paper.",
       },
       {
         q: "Do you work outside Senegal?",

@@ -61,7 +61,7 @@ export const WhatsAppButton = () => {
           </button>
           <p className="text-sm font-extrabold text-[#1178B7]">Un projet en tête ?</p>
           <p className="mt-1 text-[13px] leading-snug text-slate-600">
-            Écrivez-nous sur WhatsApp, l'équipe SunuLink vous répond.
+            Écrivez-nous sur WhatsApp, l'équipe SunuLink Consulting vous répond.
           </p>
           <a
             href={WHATSAPP_URL}
