@@ -114,6 +114,9 @@ const App = () => {
             <Route path="/services" element={<ServicesPage />} />
 
             <Route path="/agence-communication-dakar" element={<AgenceCommunicationDakarPage />} />
+            <Route path="/agence-marketing-dakar" element={<LocalLandingPage />} />
+            <Route path="/agence-marketing-communication-dakar" element={<LocalLandingPage />} />
+            <Route path="/agence-digitale-dakar" element={<LocalLandingPage />} />
             <Route path="/creation-logo-dakar" element={<LocalLandingPage />} />
             <Route path="/creation-site-web-dakar" element={<LocalLandingPage />} />
             <Route path="/community-management-dakar" element={<LocalLandingPage />} />

@@ -28,13 +28,28 @@
       "description": "Stratégie, branding, digital et événementiel : une seule équipe à Dakar pour votre communication. Diagnostic offert de 30 min.",
       "priority": "0.9"
     },
+    "/agence-marketing-dakar": {
+      "title": "Agence de marketing à Dakar · SunuLink Consulting",
+      "description": "Positionnement, offre, campagnes et acquisition de clients : un plan marketing clair pour votre entreprise à Dakar. Diagnostic offert de 30 min.",
+      "priority": "0.8"
+    },
+    "/agence-marketing-communication-dakar": {
+      "title": "Agence de marketing et communication à Dakar · SunuLink Consulting",
+      "description": "Un seul plan pour votre marketing et votre communication : message, image, campagnes et suivi des résultats à Dakar. Diagnostic offert de 30 min.",
+      "priority": "0.8"
+    },
+    "/agence-digitale-dakar": {
+      "title": "Agence digitale à Dakar : web, réseaux, IA · SunuLink Consulting",
+      "description": "Agence de communication digitale à Dakar : site web, réseaux sociaux, référencement, publicité en ligne et IA. Diagnostic offert de 30 min.",
+      "priority": "0.8"
+    },
     "/creation-logo-dakar": {
       "title": "Création de logo et identité visuelle à Dakar · SunuLink Consulting",
       "description": "Création de logo, charte graphique et identité visuelle à Dakar. SunuLink Consulting conçoit des marques cohérentes et durables, en 7 à 15 jours ouvrés.",
       "priority": "0.8"
     },
     "/creation-site-web-dakar": {
-      "title": "Création de site web à Dakar en 2 à 4 semaines · SunuLink Consulting",
+      "title": "Agence de création de site web à Dakar · SunuLink Consulting",
       "description": "Un site rapide, adapté au mobile et pensé pour Google. SunuLink Consulting le livre en 2 à 4 semaines. Diagnostic offert de 30 min.",
       "priority": "0.8"
     },
@@ -44,7 +59,7 @@
       "priority": "0.8"
     },
     "/marketing-digital-senegal": {
-      "title": "Agence de marketing digital au Sénégal · SunuLink Consulting",
+      "title": "Agence de marketing digital à Dakar, Sénégal · SunuLink Consulting",
       "description": "Stratégie digitale, publicité en ligne, référencement et automatisation par l'IA. SunuLink Consulting développe la visibilité des entreprises au Sénégal.",
       "priority": "0.8"
     },

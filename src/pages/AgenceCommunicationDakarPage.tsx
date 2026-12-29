@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Link } from "react-router-dom";
 import { localLinks } from "./landing/localPages";
+import HeroBackdrop from "./landing/HeroBackdrop";
 import {
   ArrowRight,
   Briefcase,
@@ -124,17 +125,7 @@ const AgenceCommunicationDakarPage = () => {
       <main className="pt-20">
         {/* HERO */}
         <section className="relative isolate flex min-h-[320px] items-center overflow-hidden bg-[#1178B7] lg:min-h-[520px]">
-          <img
-            src="/img/Hero_Blog_SunuLink_Pub_01_Strategie-Communication.jpg"
-            alt=""
-            aria-hidden="true"
-            loading="eager"
-            className="absolute inset-0 z-0 h-full w-full object-cover object-center"
-          />
-          <div
-            className="absolute inset-0 z-10 bg-gradient-to-r from-[#1178B7]/95 via-[#1178B7]/85 to-[#1178B7]/30"
-            aria-hidden="true"
-          />
+          <HeroBackdrop />
           <div className="container relative z-20 mx-auto w-full max-w-7xl px-5 py-10 sm:px-6 lg:py-16">
             <div className="max-w-3xl" data-aos="fade-up">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#F59C27] backdrop-blur">
@@ -165,6 +156,9 @@ const AgenceCommunicationDakarPage = () => {
                   Parler à un expert
                 </Link>
               </div>
+              <p className="mt-5 flex items-center gap-2 font-semibold text-white">
+                <CheckCircle className="shrink-0 text-[#F6A61A]" size={20} /> Diagnostic offert de 30 min
+              </p>
             </div>
           </div>
         </section>
@@ -185,7 +179,7 @@ const AgenceCommunicationDakarPage = () => {
                 une image floue et des efforts qui ne se cumulent pas.
               </p>
               <p className="text-base leading-relaxed text-slate-600 md:text-lg">
-                Chez SunuLink, nous partons de vos objectifs, puis nous construisons une
+                Chez SunuLink Consulting, nous partons de vos objectifs, puis nous construisons une
                 communication cohérente sur tous les canaux : identité de marque, digital,
                 contenus, événements et image. Chaque action a une fonction et se mesure.
               </p>

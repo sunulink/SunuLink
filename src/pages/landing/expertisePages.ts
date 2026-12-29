@@ -19,7 +19,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "l'international",
     intro:
       "SunuLink Consulting est une agence de communication 360° basée à Dakar. Nous accompagnons les entreprises et les institutions qui veulent une image solide au Sénégal, en Afrique francophone et auprès de partenaires internationaux.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_01_Strategie-Communication.jpg",
     problemTitle: "Une communication éclatée ne porte pas loin.",
     problem: [
       "Un prestataire pour le logo, un autre pour les réseaux, un troisième pour l'événement : les messages se contredisent et la marque perd en crédibilité, surtout face à des partenaires étrangers qui jugent sur la cohérence.",
@@ -75,7 +74,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "Afrique",
     intro:
       "SunuLink Consulting accompagne les dirigeants qui veulent structurer leur entreprise, clarifier leur stratégie et développer leurs ventes. Un cabinet de conseil basé à Dakar, tourné vers l'Afrique et l'international.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_04_Innovation-Action.jpg",
     problemTitle: "Grandir sans cap, c'est s'épuiser.",
     problem: [
       "Beaucoup d'entreprises ont un bon produit mais avancent sans stratégie écrite : des offres floues, une prospection au coup par coup et un dirigeant qui porte tout seul.",
@@ -131,7 +129,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "entreprises",
     intro:
       "Avec Link IA Business, SunuLink Consulting aide les entreprises à intégrer l'intelligence artificielle et l'automatisation dans leur quotidien : moins de tâches répétitives, plus de temps pour vos clients.",
-    heroImage: "/img/hero-link-ia-business-officiel.PNG",
     problemTitle: "L'IA n'est utile que si elle sert votre activité.",
     problem: [
       "Beaucoup d'entreprises testent des outils d'IA sans résultat concret, faute de méthode : pas de processus clair, pas de formation, pas de mesure.",
@@ -187,7 +184,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "l'international",
     intro:
       "Être trouvé sur Google par les bons clients, dans la bonne langue et dans le bon pays. SunuLink Consulting optimise votre site et vos contenus pour le référencement local et international.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_02_Marketing-Visibilite.jpg",
     problemTitle: "Un beau site invisible ne vend rien.",
     problem: [
       "Titres identiques, pages mal structurées, contenu en une seule langue : beaucoup de sites africains passent à côté des recherches de leurs futurs clients.",
@@ -245,7 +241,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "Africa",
     intro:
       "SunuLink Consulting is an integrated marketing communications agency based in Dakar, Senegal. We help companies grow their visibility and generate leads in West Africa and beyond, through websites, SEO, social media and online advertising.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_02_Marketing-Visibilite.jpg",
     problemTitle: "Being online is not the same as being visible.",
     problem: [
       "Many companies post on social media and run a website without a clear plan, so the effort rarely turns into new clients.",
@@ -301,7 +296,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "Africa",
     intro:
       "SunuLink Consulting designs brand identities and brand strategies for companies in Senegal, West Africa and beyond. From logo design to complete corporate branding, we build brands that look credible and stay consistent.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_03_Marque-Creation.jpg",
     problemTitle: "Your brand is your first proof of trust.",
     problem: [
       "A rushed logo and inconsistent materials make a company look smaller than it is, especially to international partners.",
@@ -357,7 +351,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "Africa",
     intro:
       "SunuLink Consulting is a strategic consulting firm based in Dakar. We help business leaders clarify their strategy, structure their organisation and grow their sales in Africa and internationally.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_04_Innovation-Action.jpg",
     problemTitle: "Growth needs a clear direction.",
     problem: [
       "Many companies have a strong product but grow without a written strategy: unclear offers, ad hoc prospecting and a CEO carrying everything alone.",
@@ -413,7 +406,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "Africa",
     intro:
       "Through Link IA Business, SunuLink Consulting helps companies adopt artificial intelligence and business process automation: fewer repetitive tasks, more time for your clients.",
-    heroImage: "/img/hero-link-ia-business-officiel.PNG",
     problemTitle: "AI only matters if it serves your business.",
     problem: [
       "Many companies try AI tools without real results, because there is no clear process, no training and no measurement.",
@@ -469,7 +461,6 @@ export const expertisePages: ExpertisePage[] = [
     h1Accent: "Africa",
     intro:
       "With SunuLink Prod and SunuLink Events, SunuLink Consulting produces corporate videos, motion design and brand experiences in Senegal: content and events that tell your story and leave a lasting impression.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_01_Strategie-Communication.jpg",
     problemTitle: "People remember what they see and experience.",
     problem: [
       "A product launch, a conference or a brand film is a rare chance to make an impression. Poor organisation or weak visuals waste it.",

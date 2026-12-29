@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowRight, CheckCircle, Mail, MapPin } from "lucide-react";
 import { localLinks, localPages } from "./localPages";
+import HeroBackdrop from "./HeroBackdrop";
 import { expertiseLinksEn, expertiseLinksFr, expertisePages, type ExpertisePage } from "./expertisePages";
 
 const LABELS = {
@@ -63,17 +64,7 @@ const LocalLandingPage = () => {
       <main className="pt-20">
         {/* HERO */}
         <section className="relative isolate flex min-h-[320px] items-center overflow-hidden bg-[#1178B7] lg:min-h-[480px]">
-          <img
-            src={page.heroImage}
-            alt=""
-            aria-hidden="true"
-            loading="eager"
-            className="absolute inset-0 z-0 h-full w-full object-cover object-center"
-          />
-          <div
-            className="absolute inset-0 z-10 bg-gradient-to-r from-[#1178B7]/95 via-[#1178B7]/85 to-[#1178B7]/30"
-            aria-hidden="true"
-          />
+          <HeroBackdrop />
           <div className="container relative z-20 mx-auto w-full max-w-7xl px-5 py-10 sm:px-6 lg:py-16">
             <div className="max-w-3xl">
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#F59C27] backdrop-blur">
@@ -98,6 +89,11 @@ const LocalLandingPage = () => {
                   <Mail size={18} /> {t.expert}
                 </Link>
               </div>
+              {page.heroNote && (
+                <p className="mt-5 flex items-center gap-2 font-semibold text-white">
+                  <CheckCircle className="shrink-0 text-[#F6A61A]" size={20} /> {page.heroNote}
+                </p>
+              )}
             </div>
           </div>
         </section>

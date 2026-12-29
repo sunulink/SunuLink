@@ -10,7 +10,8 @@ export type LocalPage = {
   h1: string;
   h1Accent: string;
   intro: string;
-  heroImage: string;
+  /** Offre d'appel affichée sous les boutons. */
+  heroNote?: string;
   problemTitle: string;
   problem: string[];
   promise: string[];
@@ -31,7 +32,6 @@ export const localPages: LocalPage[] = [
     h1Accent: "Dakar",
     intro:
       "Un logo n'est pas un dessin : c'est la première preuve de sérieux que voient vos clients. SunuLink Consulting conçoit à Dakar des logos et des identités visuelles pensés pour durer, cohérents sur tous vos supports.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_03_Marque-Creation.jpg",
     problemTitle: "Une image floue coûte des clients.",
     problem: [
       "Beaucoup d'entreprises démarrent avec un logo fait dans l'urgence, qui ne fonctionne ni en petit, ni en noir et blanc, ni sur une enseigne. Résultat : des supports qui ne se ressemblent pas et une marque qu'on ne reconnaît pas.",
@@ -86,11 +86,11 @@ export const localPages: LocalPage[] = [
   {
     slug: "/creation-site-web-dakar",
     badge: "Web · Dakar",
-    h1: "Création de site web à",
+    h1: "Agence de création de site web à",
     h1Accent: "Dakar",
     intro:
       "Votre site est souvent le premier contact avec un client. SunuLink Consulting crée à Dakar des sites vitrines rapides, clairs et pensés pour être trouvés sur Google et transformer les visiteurs en demandes de devis.",
-    heroImage: "/img/service-digital-reseaux-seo.jpg",
+    heroNote: "Diagnostic offert de 30 min",
     problemTitle: "Un site que personne ne trouve ne rapporte rien.",
     problem: [
       "Un site lent, peu lisible sur téléphone ou absent de Google donne une impression d'entreprise inactive. Et sans appel à l'action clair, même les visiteurs intéressés repartent sans vous contacter.",
@@ -149,7 +149,6 @@ export const localPages: LocalPage[] = [
     h1Accent: "Dakar",
     intro:
       "Publier ne suffit pas : il faut publier juste, régulièrement, et pour des objectifs clairs. SunuLink Consulting gère les réseaux sociaux des entreprises à Dakar avec une stratégie, des contenus de qualité et un suivi des résultats.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_04_Innovation-Action.jpg",
     problemTitle: "Être présent ne veut pas dire être visible.",
     problem: [
       "Des pages qui publient au hasard, des visuels irréguliers, des messages sans réponse : vos réseaux peuvent nuire à votre image au lieu de la servir.",
@@ -204,11 +203,10 @@ export const localPages: LocalPage[] = [
   {
     slug: "/marketing-digital-senegal",
     badge: "Marketing digital · Sénégal",
-    h1: "Agence de marketing digital au",
+    h1: "Agence de marketing digital à Dakar et au",
     h1Accent: "Sénégal",
     intro:
       "SunuLink Consulting aide les entreprises au Sénégal à être visibles en ligne et à transformer cette visibilité en clients : stratégie digitale, référencement, publicité en ligne et réseaux sociaux.",
-    heroImage: "/img/Hero_Blog_SunuLink_Pub_02_Marketing-Visibilite.jpg",
     problemTitle: "Dépenser en publicité sans stratégie, c'est perdre de l'argent.",
     problem: [
       "Booster une publication au hasard ou multiplier les canaux sans plan donne peu de résultats. Ce qui compte : savoir qui vous visez, avec quel message, et comment vous mesurez le retour.",
@@ -260,11 +258,191 @@ export const localPages: LocalPage[] = [
     ],
     ctaTitle: "Prêt à développer votre visibilité en ligne ?",
   },
+  {
+    slug: "/agence-marketing-dakar",
+    badge: "Marketing · Dakar",
+    h1: "Agence de marketing à",
+    h1Accent: "Dakar",
+    intro:
+      "Avant de communiquer, il faut savoir à qui l'on vend, quoi, et pourquoi le client vous choisirait. SunuLink Consulting aide les entreprises de Dakar à clarifier leur offre, à cibler les bons clients et à structurer leurs ventes.",
+    heroNote: "Diagnostic offert de 30 min",
+    problemTitle: "Un bon produit ne se vend pas tout seul.",
+    problem: [
+      "Prix difficile à défendre, offre qui ressemble à celle du voisin, clients qui viennent surtout par le bouche-à-oreille : le problème n'est pas toujours la publicité. Il se trouve souvent plus haut, dans le positionnement.",
+      "Nous commençons par là. Une fois la cible et la promesse claires, chaque campagne a une raison d'être et un résultat à atteindre.",
+    ],
+    promise: [
+      "Une cible définie avec précision",
+      "Une offre expliquée en une phrase",
+      "Un plan d'action classé par priorité",
+      "Des indicateurs choisis avant de dépenser",
+    ],
+    offerTitle: "Ce que nous prenons en charge",
+    offer: [
+      { title: "Étude et positionnement", text: "Votre marché, vos concurrents et la place à prendre." },
+      { title: "Construction de l'offre", text: "Promesse, contenu et arguments de vente." },
+      { title: "Plan marketing", text: "Canaux, calendrier, budget et indicateurs." },
+      { title: "Développement commercial", text: "Prospection, suivi des contacts et fidélisation." },
+    ],
+    stepsTitle: "Du diagnostic aux premières ventes",
+    steps: [
+      { title: "Diagnostic", text: "Ce qui marche, ce qui bloque et ce qui manque." },
+      { title: "Choix", text: "La cible, le message et les actions prioritaires." },
+      { title: "Lancement", text: "Mise en œuvre des campagnes et des outils de vente." },
+      { title: "Bilan", text: "Lecture des résultats et décisions pour la suite." },
+    ],
+    proof: {
+      title: "Des projets menés au Sénégal.",
+      text: "Marques, campagnes, packagings et supports de vente : découvrez le travail de nos équipes.",
+      link: "/realisations",
+      cta: "Voir les réalisations",
+    },
+    faq: [
+      {
+        q: "Que fait une agence de marketing ?",
+        a: "Elle vous aide à choisir vos clients, à construire une offre qui leur correspond et à organiser les actions qui amènent les ventes. La publicité n'est qu'une partie de ce travail.",
+      },
+      {
+        q: "Mon entreprise est petite : est-ce utile ?",
+        a: "Oui. Avec un budget limité, choisir la bonne cible et les bons canaux compte encore plus. Nous accompagnons start-ups, PME, entreprises et institutions.",
+      },
+      {
+        q: "Combien coûte une agence de marketing à Dakar ?",
+        a: "Le tarif dépend de vos objectifs et de l'ampleur du travail. Vous recevez un devis après un premier échange.",
+      },
+      {
+        q: "Pouvez-vous aussi réaliser les supports ?",
+        a: "Oui. Identité visuelle, site web, contenus, vidéos et événements peuvent être pris en charge par nos équipes.",
+      },
+    ],
+    ctaTitle: "On regarde ensemble ce qui freine vos ventes ?",
+  },
+  {
+    slug: "/agence-marketing-communication-dakar",
+    badge: "Marketing et communication · Dakar",
+    h1: "Agence de marketing et communication à",
+    h1Accent: "Dakar",
+    intro:
+      "Le marketing décide quoi vendre et à qui. La communication le fait savoir. SunuLink Consulting réunit les deux à Dakar, pour que votre stratégie et votre image avancent dans le même sens.",
+    heroNote: "Diagnostic offert de 30 min",
+    problemTitle: "Quand l'un promet ce que l'autre n'a pas prévu.",
+    problem: [
+      "Un prestataire pour la stratégie, un autre pour les visuels, un troisième pour les réseaux : chacun fait sa partie, et personne ne porte le résultat. Le client, lui, reçoit trois messages différents.",
+      "Nous travaillons à partir d'un seul plan. Le même message se retrouve sur votre site, vos affiches, vos réseaux et dans la bouche de vos commerciaux.",
+    ],
+    promise: [
+      "Un seul interlocuteur pour les deux métiers",
+      "Un message identique sur tous les supports",
+      "Un calendrier commun aux ventes et aux campagnes",
+      "Un bilan qui relie les actions aux résultats",
+    ],
+    offerTitle: "Quand faire appel à nous",
+    offer: [
+      { title: "Lancer un produit", text: "Offre, nom, visuels et campagne de lancement." },
+      { title: "Relancer une marque", text: "Nouveau positionnement et nouvelle image." },
+      { title: "Réussir un événement", text: "Organisation, invitations, contenus et relais." },
+      { title: "Tenir l'année", text: "Un plan annuel et une équipe pour le réaliser." },
+    ],
+    stepsTitle: "Une campagne, étape par étape",
+    steps: [
+      { title: "Brief", text: "Votre objectif, votre cible, votre délai et votre budget." },
+      { title: "Concept", text: "L'idée et le message qui guideront tous les supports." },
+      { title: "Production", text: "Visuels, vidéos, pages web et supports imprimés." },
+      { title: "Diffusion et bilan", text: "Mise en ligne, suivi et enseignements." },
+    ],
+    proof: {
+      title: "Voyez nos campagnes et nos supports.",
+      text: "Affiches, supports imprimés et campagnes réalisés pour nos clients.",
+      link: "/realisations/print-affiches",
+      cta: "Voir les réalisations",
+    },
+    faq: [
+      {
+        q: "Quelle est la différence entre marketing et communication ?",
+        a: "Le marketing étudie le marché et construit l'offre : cible, prix, distribution. La communication transmet le message : image, contenus, campagnes. L'un sans l'autre perd en efficacité.",
+      },
+      {
+        q: "Peut-on vous confier seulement une partie ?",
+        a: "Oui. Vous pouvez commencer par une campagne, une identité visuelle ou un plan, puis élargir si le travail vous convient.",
+      },
+      {
+        q: "Travaillez-vous avec une équipe interne déjà en place ?",
+        a: "Oui. Nous pouvons compléter votre équipe, l'aider sur la stratégie ou prendre en charge la production.",
+      },
+      {
+        q: "Intervenez-vous en dehors de Dakar ?",
+        a: "Oui, partout au Sénégal et à l'international, en présentiel ou à distance.",
+      },
+    ],
+    ctaTitle: "Un lancement ou une campagne en préparation ?",
+  },
+  {
+    slug: "/agence-digitale-dakar",
+    badge: "Digital · Dakar",
+    h1: "Agence digitale à",
+    h1Accent: "Dakar",
+    intro:
+      "Site web, réseaux sociaux, Google, automatisation : SunuLink Consulting est une agence de communication digitale basée à Dakar. Nous relions vos outils en ligne pour qu'un visiteur puisse devenir un contact, puis un client.",
+    heroNote: "Diagnostic offert de 30 min",
+    problemTitle: "Votre communication digitale tient-elle ensemble ?",
+    problem: [
+      "Une page Facebook active, un site oublié, des messages WhatsApp sans suivi : beaucoup d'entreprises ont les outils, mais pas le chemin qui les relie. Le client s'intéresse, puis se perd.",
+      "Nous dessinons ce parcours avec vous, du premier contact à la demande de devis, puis nous construisons ou corrigeons chaque étape.",
+    ],
+    promise: [
+      "Un parcours client simple, du réseau social au devis",
+      "Un site qui s'affiche bien sur téléphone",
+      "Des demandes qui ne se perdent plus",
+      "Des chiffres lisibles pour décider",
+    ],
+    offerTitle: "Nos métiers du digital",
+    offer: [
+      { title: "Sites web", text: "Création et refonte de sites vitrines." },
+      { title: "Réseaux sociaux", text: "Stratégie, contenus et animation de vos pages." },
+      { title: "Google et publicité", text: "Référencement naturel et campagnes en ligne." },
+      { title: "IA et automatisation", text: "Réponses, relances et tâches répétitives allégées." },
+    ],
+    stepsTitle: "Par où commencer",
+    steps: [
+      { title: "État des lieux", text: "Site, réseaux, fiche Google et suivi des contacts." },
+      { title: "Parcours", text: "Le chemin que doit suivre votre futur client." },
+      { title: "Mise en place", text: "Création, corrections et connexion des outils." },
+      { title: "Suivi", text: "Mesure des contacts reçus et améliorations." },
+    ],
+    proof: {
+      title: "Découvrez nos projets digitaux.",
+      text: "Sites et projets web réalisés par nos équipes.",
+      link: "/realisations/web-digital",
+      cta: "Voir les réalisations",
+    },
+    faq: [
+      {
+        q: "Que fait une agence digitale ?",
+        a: "Elle crée et relie les outils en ligne d'une entreprise : site, réseaux sociaux, référencement, publicité et automatisation. Le but est d'obtenir des contacts, pas seulement des vues.",
+      },
+      {
+        q: "Faut-il un site web si j'ai déjà une page Facebook ?",
+        a: "Les deux se complètent. La page fait connaître votre activité ; le site vous appartient, apparaît sur Google et rassure les clients professionnels.",
+      },
+      {
+        q: "L'IA est-elle accessible à une PME ?",
+        a: "Oui. On peut commencer par une tâche précise, comme répondre aux questions fréquentes ou relancer des devis. C'est l'objet de Link IA Business.",
+      },
+      {
+        q: "Formez-vous les équipes ?",
+        a: "Oui, nous proposons des formations pour rendre vos équipes autonomes sur le digital et l'IA.",
+      },
+    ],
+    ctaTitle: "Faisons le point sur votre présence en ligne.",
+  },
 ];
 
 /** Liens croisés entre pages locales (maillage interne). */
 export const localLinks = [
   { to: "/agence-communication-dakar", label: "Agence de communication à Dakar" },
+  { to: "/agence-marketing-dakar", label: "Agence de marketing à Dakar" },
+  { to: "/agence-marketing-communication-dakar", label: "Marketing et communication à Dakar" },
+  { to: "/agence-digitale-dakar", label: "Agence digitale à Dakar" },
   { to: "/creation-logo-dakar", label: "Création de logo à Dakar" },
   { to: "/creation-site-web-dakar", label: "Création de site web à Dakar" },
   { to: "/community-management-dakar", label: "Community management à Dakar" },
