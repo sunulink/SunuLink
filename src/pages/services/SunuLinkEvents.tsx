@@ -4,9 +4,7 @@ import {
   Award, 
   Calendar, 
   CheckCircle, 
-  ChevronDown, 
-  ChevronLeft, 
-  ChevronRight, 
+  ChevronDown,   
   ChevronUp, 
   Clock, 
   Compass, 
@@ -20,8 +18,7 @@ import {
   Play, 
   Send, 
   ShieldCheck, 
-  Sparkles, 
-  Star, 
+  Sparkles,  
   Target, 
   Upload, 
   Users, 
@@ -58,7 +55,6 @@ export default function SunuLinkEventsPage() {
   // États de l'application
   const [selectedGalleryImg, setSelectedGalleryImg] = useState<string | null>(null);
   const [activeGalleryFilter, setActiveGalleryFilter] = useState<string>('Tous');
-  const [currentTestimonial, setCurrentTestimonial] = useState<number>(0);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   // États du traitement de l'envoi d'email
@@ -263,28 +259,6 @@ export default function SunuLinkEventsPage() {
   const filteredGallery = activeGalleryFilter === 'Tous' 
     ? galleryItems 
     : galleryItems.filter(item => item.category === activeGalleryFilter);
-
-  // Témoignages
-  const testimonials = [
-    {
-      name: 'Fatou Sow',
-      role: 'Directrice Communication',
-      company: 'TechCorp Africa',
-      text: 'SunuLink a métamorphosé notre vision en une réalité époustouflante. L’organisation était d’une précision chirurgicale.'
-    },
-    {
-      name: 'Ousmane Diallo',
-      role: 'Chef de Projet Événementiel',
-      company: 'Banque Régionale',
-      text: 'Un partenaire de confiance absolu. La régie technique et la scénographie ont impressionné l’ensemble de nos invités VIP.'
-    },
-    {
-      name: 'Aïssatou Ba',
-      role: 'Responsable RSE',
-      company: 'Groupement Industriel',
-      text: 'Excellence, réactivité et créativité. SunuLink Events a su gérer notre forum international avec un professionnalisme remarquable.'
-    }
-  ];
 
   // FAQ
   const faqs = [
@@ -758,54 +732,6 @@ export default function SunuLinkEventsPage() {
               <source src="https://assets.mixkit.co/videos/preview/mixkit-stage-lights-and-a-crowd-at-a-concert-42828-large.mp4" type="video/mp4" />
               Votre navigateur ne supporte pas le lecteur vidéo.
             </video>
-          </div>
-        </div>
-      </section>
-
-      {/* ==========================================
-          SECTION : TÉMOIGNAGES
-      ========================================== */}
-      <section className="py-24 px-6 bg-[#0B1220]">
-        <div className="container mx-auto max-w-4xl text-center">
-          <span className="text-[#009CDE] font-bold text-xs uppercase tracking-widest block mb-2">Avis Clients</span>
-          <h2 className="text-3xl sm:text-5xl font-['Balgor',serif] font-black uppercase text-white mb-16">
-            ILS NOUS FONT CONFIANCE
-          </h2>
-
-          <div className="relative bg-[#111827] border border-white/10 rounded-3xl p-8 sm:p-12 shadow-2xl">
-            <div className="flex flex-col items-center text-center space-y-6">
-              <div className="flex gap-1 text-[#F6A61A]">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 fill-current" />
-                ))}
-              </div>
-
-              <p className="text-lg sm:text-2xl italic text-gray-200 leading-relaxed font-serif max-w-2xl">
-                "{testimonials[currentTestimonial].text}"
-              </p>
-
-              <div>
-                <h4 className="text-xl font-bold text-white font-['Balgor',serif]">{testimonials[currentTestimonial].name}</h4>
-                <p className="text-sm text-[#009CDE] font-medium">
-                  {testimonials[currentTestimonial].role} — <span className="text-gray-400">{testimonials[currentTestimonial].company}</span>
-                </p>
-              </div>
-            </div>
-
-            <div className="flex justify-between items-center absolute inset-x-4 top-1/2 -translate-y-1/2 pointer-events-none">
-              <button
-                onClick={() => setCurrentTestimonial(prev => (prev === 0 ? testimonials.length - 1 : prev - 1))}
-                className="pointer-events-auto p-3 bg-white/10 hover:bg-[#0071BC] text-white rounded-full backdrop-blur-md transition-all"
-              >
-                <ChevronLeft className="w-6 h-6" />
-              </button>
-              <button
-                onClick={() => setCurrentTestimonial(prev => (prev === testimonials.length - 1 ? 0 : prev + 1))}
-                className="pointer-events-auto p-3 bg-white/10 hover:bg-[#0071BC] text-white rounded-full backdrop-blur-md transition-all"
-              >
-                <ChevronRight className="w-6 h-6" />
-              </button>
-            </div>
           </div>
         </div>
       </section>

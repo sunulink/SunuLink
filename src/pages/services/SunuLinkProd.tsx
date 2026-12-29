@@ -548,24 +548,6 @@ const SunuLinkProd = () => {
     ? portfolioItems 
     : portfolioItems.filter(item => item.category === activeCategory);
 
-  // Témoignages
-  const testimonials = [
-    {
-      name: "Amadou Diallo",
-      function: "Directeur de Communication",
-      company: "Senegal Tech Group",
-      photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200",
-      text: "SunuLink Prod a su capter l'essence même de notre vision d'entreprise. Leur professionnalisme sur le plateau et la qualité cinématographique du film corporate livré dépassent largement nos attentes."
-    },
-    {
-      name: "Fatou Sow",
-      function: "Fondatrice & CEO",
-      company: "Moda Eco",
-      photo: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=200",
-      text: "Grâce aux spots pub et aux déclinaisons pour réseaux sociaux réalisées par SunuLink Prod, notre dernière campagne digitale a généré un engagement record. Une direction artistique exceptionnelle."
-    }
-  ];
-
   // FAQ Items
   const faqItems = [
     {
@@ -907,31 +889,6 @@ const SunuLinkProd = () => {
                 </div>
                 <span className="text-white font-bold text-xl uppercase tracking-widest">Voir le Showreel (90 sec)</span>
               </div>
-            </div>
-          </div>
-        </section>
-
-        {/* ================= 15. SECTION TÉMOIGNAGES ================= */}
-        <section className="py-24 px-6 bg-[#0B1220]">
-          <div className="container mx-auto max-w-5xl">
-            <div className="text-center max-w-3xl mx-auto mb-16">
-              <span className="text-[#009CDE] font-bold text-sm tracking-widest uppercase block mb-2">Avis clients</span>
-              <h2 className="text-4xl md:text-5xl font-black text-white uppercase">Ce qu'ils disent de nous</h2>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {testimonials.map((t, idx) => (
-                <div key={idx} className="bg-[#111827] p-8 rounded-3xl border border-white/5 relative flex flex-col justify-between">
-                  <p className="text-gray-300 italic text-base leading-relaxed mb-6">"{t.text}"</p>
-                  <div className="flex items-center gap-4">
-                    {/* Les images ont été retirées ici si besoin inserer les ici directement */}
-                    <div>
-                      <h3 className="text-white font-bold">{t.name}</h3>
-                      <p className="text-xs text-gray-400">{t.function} — <span className="text-[#009CDE]">{t.company}</span></p>
-                    </div>
-                  </div>
-                </div>
-              ))}
             </div>
           </div>
         </section>
