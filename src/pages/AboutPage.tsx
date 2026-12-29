@@ -159,7 +159,7 @@ const AboutPage = () => {
     {
       name: "Ndéye Léna KAMARA",
       role: "Manager & Consultante Stratégique",
-      expertise: "Marketing · Communication · Développement commercial",
+      expertise: "Marketing | Communication | Développement commercial",
       image: "/img/Lena_Manager_Consultante_Strategique.PHG",
       fallbackImage: "/opt/pages/img_Lena_Manager_Consultante_Strategique.webp",
       accent: "sunuOrange",
@@ -167,14 +167,14 @@ const AboutPage = () => {
     {
       name: "Djibril ANNE",
       role: "Développeur",
-      expertise: "Développement web · Solutions digitales",
+      expertise: "Développement web | Solutions digitales",
       image: "/img/Djibril_ANNE_developpeur.jpg",
       accent: "sunuBlue",
     },
     {
       name: "Edwige Aimée DIATTA",
       role: "Responsable Marketing & Communication",
-      expertise: "Marketing · Communication",
+      expertise: "Marketing | Communication",
       image: "/opt/pages/img_Edwige_Responsable_Marketing.webp",
       fallbackImage: "/opt/pages/img_Edwige_Responsable_Marketing.webp",
       accent: "sunuOrange",
@@ -182,23 +182,30 @@ const AboutPage = () => {
     {
       name: "Ibrahima DIOUSSE",
       role: "Graphiste & Motion Designer",
-      expertise: "Design graphique · Identité visuelle",
+      expertise: "Design graphique | Identité visuelle",
       image: "/opt/pages/img_Ibrahima_Diousse_Designer.webp",
       accent: "sunuBlue",
     },
     {
       name: "Mariétou DIOUF",
       role: "Assistante Administrative & Commerciale",
-      expertise: "Administration · Coordination",
+      expertise: "Administration | Coordination",
       image: "/img/Marietou_Diouf_Assistante_Admi_Comm.JPG",
       accent: "sunuOrange",
     },
     {
       name: "Alassane Ibrahima SAM",
       role: "Community Manager",
-      expertise: "Analyse et reporting · Publicité et visibilité digitale",
+      expertise: "Analyse et reporting | Publicité et visibilité digitale",
       image: "/img/profil_alassane.jpg",
       accent: "sunuBlue",
+    },
+    {
+      name: "Khadija GUEYE",
+      role: "Chargée de clientèle & Marketing commercial",
+      expertise: "Gestion de la relation client | Marketing opérationnel",
+      image: "/img/Profil_Khadija.png",
+      accent: "sunuOrange",
     },
   ];
 
